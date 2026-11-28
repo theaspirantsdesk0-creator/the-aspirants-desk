@@ -1750,7 +1750,7 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
 <p>These terms follow the laws of India. Courts in Puducherry, India have jurisdiction, subject to any law that says otherwise.</p>
 <h3 style="margin:1.3rem 0 .4rem">12. Contact</h3>
 <p>Questions about these terms: <a href="mailto:theaspirantsdesk0@gmail.com">theaspirantsdesk0@gmail.com</a>.</p>
-</section><hr style="border:0;border-top:1px solid var(--line);margin:1.2rem 0"><h2>Privacy Policy</h2>
+<hr style="border:0;border-top:1px solid var(--line);margin:1.2rem 0"><h2>Privacy Policy</h2>
 <p class="muted">Last updated: 17 November 2026</p>
 <h3 style="margin:1.3rem 0 .4rem">1. Who we are</h3>
 <p>The Aspirant’s Desk is run by Anbuchelvan M S, Puducherry, India. Contact: <a href="mailto:theaspirantsdesk0@gmail.com">theaspirantsdesk0@gmail.com</a>.</p>
@@ -1776,7 +1776,7 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
 <p>We will change this policy when our practices change and update the date above.</p>
 <h3 style="margin:1.3rem 0 .4rem">12. Grievance contact</h3>
 <p>Anbuchelvan M S, <a href="mailto:theaspirantsdesk0@gmail.com">theaspirantsdesk0@gmail.com</a>. Please include the email address linked to your account and describe your concern.</p>
-</section><hr style="border:0;border-top:1px solid var(--line);margin:1.2rem 0"><h2>Disclaimer</h2>
+<hr style="border:0;border-top:1px solid var(--line);margin:1.2rem 0"><h2>Disclaimer</h2>
 <p class="muted">Last updated: 17 November 2026</p>
 <h3 style="margin:1.3rem 0 .4rem">Not an official source</h3>
 <p>The Aspirant’s Desk is not affiliated with the Union Public Service Commission, the Government of India, the Press Information Bureau or any coaching institute.</p>
@@ -1798,7 +1798,7 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
 <p>Nothing here is legal, financial or professional advice.</p>
 <h3 style="margin:1.3rem 0 .4rem">Report a mistake</h3>
 <p>Found an error? Email <a href="mailto:theaspirantsdesk0@gmail.com?subject=Correction">theaspirantsdesk0@gmail.com</a> with the subject, chapter and the line to change.</p>
-</section></div></section>
+</div></section>
 
 <section id="directory" class="view-sec"><div class="card gold-top" style="margin-bottom:1.2rem"><h2>Exam Directory</h2><p class="muted">Eligibility, stages and syllabus focus for government exams. Always confirm details in the official notification.</p><input id="exSearch" type="search" placeholder="Search exams, bodies or subjects…" aria-label="Search exams"><div class="table-wrap" style="margin-top:.8rem"><table><thead><tr><th>Exam</th><th>Conducting body</th><th>Eligibility</th><th>Stages</th><th>Subjects</th><th>Official site</th></tr></thead><tbody id="exTable"></tbody></table></div></div><div class="card"><h2>State Exam Notifications</h2><p class="muted">State Public Service Commissions and their official portals.</p><div class="table-wrap" style="margin-top:.8rem"><table><thead><tr><th>State / UT</th><th>Commission</th><th>Website</th></tr></thead><tbody id="stTable"></tbody></table></div></div></section>
 <section id="library" class="view-sec"><div class="card gold-top" style="margin-bottom:1.2rem"><h2>Study Library</h2><p class="muted">Recommended standard sources for each area. Open an exam, then a subject, for books, free sources, a study plan and a common mistake to avoid.</p><div id="libDeep"></div><h3 style="margin:1.3rem 0 .5rem">Quick table</h3><div class="table-wrap" style="margin-top:.8rem"><table><thead><tr><th>Exam</th><th>Area</th><th>Recommended sources</th></tr></thead><tbody id="libTable"></tbody></table></div><h3 style="margin:1.3rem 0 .5rem">Official and useful links</h3><div class="grid-3" id="linkGrid"></div></div><div class="card"><h2>A to Z Topic Index</h2><p class="muted">Quick list of high-yield topics. Search any of them in Chapter Notes.</p><div class="azg" id="azGrid"></div></div></section>
@@ -4377,6 +4377,7 @@ Only publish after verifying every question, key and source.</p>
       confidence:row.attempts>=2&&row.correct+row.wrong>=10?"repeat-evidence":"early-signal"}))
       .sort((a,b)=>a.accuracy-b.accuracy||b.answered-a.answered);
   }
+  window.tadBuildMockSectionEvidence=tadBuildMockSectionEvidence;
 
   let tadRevisionEngineRun = 0;
   async function renderWeaknessEngine() {
