@@ -298,10 +298,11 @@ try {
       if (!response.ok) throw new Error(path + ' returned HTTP ' + response.status);
       return response.json();
     };
-    const [manifest, questions, inventory] = await Promise.all([
+    const [manifest, questions, inventory, discovery] = await Promise.all([
       read('data/pyq/verified-documents.json'),
       read('data/pyq/questions.json'),
       read('data/pyq/documents.json'),
+      read('data/pyq/2025-source-discovery.json'),
     ]);
     const docs = Array.isArray(manifest.documents) ? manifest.documents : [];
     const rows = Array.isArray(inventory.documents) ? inventory.documents : [];
@@ -328,6 +329,28 @@ try {
       return matches.length !== 1 || !['verified', 'published'].includes(matches[0]?.status) ||
         matches[0]?.document_url !== doc.document_url;
     });
+    const candidates = Array.isArray(discovery.documents) ? discovery.documents : [];
+    const candidateIds = candidates.map(doc => doc.id);
+    const invalidCandidates = candidates.filter(doc =>
+      !doc || doc.status !== 'source_found' || doc.year !== 2025 ||
+      doc.content_checked !== false || doc.source_index_link_confirmed !== true ||
+      !Number.isInteger(doc.source_index_link_id) || !official(doc.source_url) ||
+      !official(doc.source_index_url)
+    );
+    const unmatchedCandidates = candidates.filter(doc => {
+      const subject = ['Optional', 'Literature'].includes(doc.category)
+        ? (doc.optional_subject || doc.subject || '') : '';
+      const matches = rows.filter(row =>
+        row.year === doc.year && row.stage === doc.stage && row.paper === doc.paper &&
+        (row.optional_subject || '') === subject && row.candidate_source_id === doc.id &&
+        row.candidate_source_url === doc.source_url
+      );
+      return matches.length !== 1;
+    });
+    const invalidSourceFoundRows = rows.filter(row =>
+      row.status === 'source_found' &&
+      (!official(row.candidate_source_url) || !!row.document_url || !row.candidate_source_id)
+    );
     const invalidQuestions = (Array.isArray(questions) ? questions : []).filter(row =>
       !row || row.status !== 'published' || row.verification?.status !== 'verified' ||
       !row.question || !official(row.source?.document_url)
@@ -339,6 +362,13 @@ try {
       unmatchedDocs: unmatchedDocs.length,
       trackerVerifiedCount: rows.filter(row => ['verified', 'published'].includes(row.status)).length,
       trackerPublishedCount: rows.filter(row => row.status === 'published').length,
+      sourceDiscoveryCount: candidates.length,
+      sourceDiscoveryUniqueIds: new Set(candidateIds).size,
+      invalidCandidates: invalidCandidates.length,
+      unmatchedCandidates: unmatchedCandidates.length,
+      trackerSourceFoundCount: rows.filter(row => row.status === 'source_found').length,
+      trackerCandidateCount: rows.filter(row => !!row.candidate_source_id).length,
+      invalidSourceFoundRows: invalidSourceFoundRows.length,
       questionRows: Array.isArray(questions) ? questions.length : -1,
       invalidQuestions: invalidQuestions.length,
     };
@@ -346,6 +376,12 @@ try {
   if (!pyqAudit.manifestCount || pyqAudit.uniqueIds !== pyqAudit.manifestCount ||
       pyqAudit.invalidDocs || pyqAudit.unmatchedDocs ||
       pyqAudit.trackerVerifiedCount !== pyqAudit.manifestCount ||
+      pyqAudit.sourceDiscoveryCount !== 91 ||
+      pyqAudit.sourceDiscoveryUniqueIds !== pyqAudit.sourceDiscoveryCount ||
+      pyqAudit.invalidCandidates || pyqAudit.unmatchedCandidates ||
+      pyqAudit.trackerSourceFoundCount !== 81 ||
+      pyqAudit.trackerCandidateCount !== 91 ||
+      pyqAudit.invalidSourceFoundRows ||
       pyqAudit.invalidQuestions) {
     throw new Error('Published PYQ provenance audit failed: ' + JSON.stringify(pyqAudit));
   }
@@ -366,6 +402,15 @@ try {
   const trackerTotal = await page.locator('#pyqExplorerTotal').innerText();
   if (!trackerTotal.includes('2,575')) throw new Error('PYQ coverage explorer did not load the expected paper inventory: ' + trackerTotal);
   const trackerRows = page.locator('#pyqTrackerRows tr');
+  await page.locator('#pyqTrackerYear').selectOption('2025');
+  await page.locator('#pyqTrackerStage').selectOption('Mains');
+  await page.locator('#pyqTrackerStatus').selectOption('source_found');
+  if (await trackerRows.count() < 1 || await trackerRows.count() > 25) throw new Error('PYQ source-found tracker filter returned an unexpected row count');
+  const sourceFoundLabels = await page.locator('#pyqTrackerRows .pyq-status').allTextContents();
+  if (sourceFoundLabels.some(value => value.trim() !== 'Source found · not verified')) throw new Error('Source-found tracker filter displayed an incorrect verification label');
+  await page.locator('#pyqTrackerYear').selectOption('ALL');
+  await page.locator('#pyqTrackerStage').selectOption('ALL');
+  await page.locator('#pyqTrackerStatus').selectOption('ALL');
   await page.locator('#pyqTrackerYear').selectOption('2024');
   if (await trackerRows.count() < 1 || await trackerRows.count() > 25) throw new Error('PYQ tracker year filter or pagination returned an unexpected row count');
   await page.locator('#pyqTrackerStatus').selectOption('verified');
