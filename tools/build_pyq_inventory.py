@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COVERAGE = ROOT / "data" / "pyq" / "coverage.json"
 VERIFIED = ROOT / "data" / "pyq" / "verified-documents.json"
 OUTPUT = ROOT / "data" / "pyq" / "documents.json"
+DISCOVERY = ROOT / "data" / "pyq" / "2025-source-discovery.json"
 
 
 def slug(value: str) -> str:
@@ -40,6 +41,7 @@ def verified_key(document: dict) -> tuple[str, str]:
 def build_inventory() -> dict:
     coverage = json.loads(COVERAGE.read_text(encoding="utf-8"))
     verified_payload = json.loads(VERIFIED.read_text(encoding="utf-8"))
+    discovery_payload = json.loads(DISCOVERY.read_text(encoding="utf-8"))
     first_year = coverage.get("scope", {}).get("from_year")
     last_year = coverage.get("scope", {}).get("to_year")
     if first_year != 2001 or last_year != 2025:
@@ -90,6 +92,57 @@ def build_inventory() -> dict:
         seen_ids.add(row["id"])
         seen_keys.add(key)
 
+    discovery_documents = discovery_payload.get("documents", [])
+    if not isinstance(discovery_documents, list):
+        raise ValueError("2025 source-discovery manifest must contain a documents array")
+    source_positions = set()
+    source_ids = set()
+    for document in discovery_documents:
+        if not isinstance(document, dict) or document.get("status") != "source_found":
+            raise ValueError("Discovery entries must remain explicitly source_found")
+        for field in ("id", "year", "stage", "paper", "source_url", "source_index_url", "source_index_link_id"):
+            if document.get(field) in (None, ""):
+                raise ValueError(f"Source-discovery entry is missing {field}")
+        if document.get("year") != 2025 or document.get("content_checked") is not False:
+            raise ValueError(f"{document['id']} must remain a 2025 index-only discovery record")
+        if document.get("source_index_link_confirmed") is not True:
+            raise ValueError(f"{document['id']} has no confirmed official index link")
+        source_url = urlparse(document["source_url"])
+        index_url = urlparse(document["source_index_url"])
+        if (source_url.scheme != "https" or source_url.hostname not in {"upsc.gov.in", "www.upsc.gov.in"}
+                or index_url.scheme != "https" or index_url.hostname not in {"upsc.gov.in", "www.upsc.gov.in"}):
+            raise ValueError(f"{document['id']} must use official UPSC HTTPS links")
+        if document.get("category") in {"Optional", "Literature"}:
+            paper = document.get("paper")
+            subject = document.get("optional_subject") or document.get("subject") or ""
+        else:
+            paper = document.get("paper")
+            subject = ""
+        key = (document["year"], document["stage"], paper, subject)
+        if key in source_positions:
+            raise ValueError(f"Duplicate source-discovery paper position: {key}")
+        source_positions.add(key)
+        if document["id"] in source_ids:
+            raise ValueError(f"Duplicate source-discovery ID: {document['id']}")
+        source_ids.add(document["id"])
+        matches = [
+            row for row in rows
+            if row["year"] == document["year"] and row["stage"] == document["stage"]
+            and row["paper"] == paper and row["optional_subject"] == subject
+        ]
+        if len(matches) != 1:
+            raise ValueError(f"{document['id']} must match exactly one inventory row; found {len(matches)}")
+        row = matches[0]
+        row.update({
+            "status": "source_found",
+            "candidate_source_url": document["source_url"],
+            "candidate_source_id": document["id"],
+            "source_index_link_id": document["source_index_link_id"],
+            "source_index_label": document.get("source_index_label", ""),
+            "source_discovered_at": document.get("discovered_at", ""),
+            "source_discovery_note": document.get("verification_note", ""),
+        })
+
     verified_documents = verified_payload.get("documents", [])
     if not isinstance(verified_documents, list):
         raise ValueError("Verified source manifest must contain a documents array")
@@ -130,17 +183,19 @@ def build_inventory() -> dict:
         "schema_version": 1,
         "scope": coverage["scope"],
         "note": (
-            "A planned paper row is not evidence that a PDF is available. Only rows marked "
-            "verified have an exact UPSC-hosted PDF and recorded metadata verification. "
+            "not_checked means no source inspection is recorded. source_found means an exact "
+            "PDF link appears on the official UPSC index but its PDF heading and contents have "
+            "not been checked. verified means the official PDF metadata was checked. "
             "Question-level publication is tracked separately."
         ),
-        "generated_from": "coverage.json + verified-documents.json",
+        "generated_from": "coverage.json + 2025-source-discovery.json + verified-documents.json",
         "official_indexes": coverage.get("official_indexes", []),
         "inventory_summary": {
             "planned_entries": len(rows),
-            "verified_entries": updated,
-            "published_entries": 0,
-            "not_checked_entries": len(rows) - updated,
+            "verified_entries": sum(row["status"] in {"verified", "published"} for row in rows),
+            "source_found_entries": sum(row["status"] == "source_found" for row in rows),
+            "published_entries": sum(row["status"] == "published" for row in rows),
+            "not_checked_entries": sum(row["status"] == "not_checked" for row in rows),
         },
         "documents": rows,
     }
@@ -164,6 +219,8 @@ def main() -> int:
             print("PASS: PYQ paper inventory matches its source manifests")
         print(f"Paper rows: {len(expected_inventory['documents'])}")
         print(f"Verified UPSC PDFs: {expected_inventory['inventory_summary']['verified_entries']}")
+        print(f"Official index links found: {expected_inventory['inventory_summary']['source_found_entries']}")
+        print(f"Not checked: {expected_inventory['inventory_summary']['not_checked_entries']}")
         return 0
     except (OSError, json.JSONDecodeError, ValueError) as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
