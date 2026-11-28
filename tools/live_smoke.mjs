@@ -408,6 +408,22 @@ try {
   if (await trackerRows.count() < 1 || await trackerRows.count() > 25) throw new Error('PYQ source-found tracker filter returned an unexpected row count');
   const sourceFoundLabels = await page.locator('#pyqTrackerRows .pyq-status').allTextContents();
   if (sourceFoundLabels.some(value => value.trim() !== 'Source found · not verified')) throw new Error('Source-found tracker filter displayed an incorrect verification label');
+  const candidatePdfLinks = page.locator('#pyqTrackerRows a').filter({ hasText: 'Open candidate PDF' });
+  if (await candidatePdfLinks.count() < 1) throw new Error('Source-found tracker rows do not offer their official candidate PDF links');
+  const candidateLinkAudit = await candidatePdfLinks.first().evaluate(link => ({
+    href: link.href,
+    target: link.target,
+    rel: link.rel,
+    label: link.getAttribute('aria-label'),
+    cellText: link.parentElement?.innerText || ''
+  }));
+  if (!candidateLinkAudit.href.startsWith('https://www.upsc.gov.in/') ||
+      candidateLinkAudit.target !== '_blank' ||
+      !candidateLinkAudit.rel.includes('noopener') ||
+      !candidateLinkAudit.label?.includes('not verified') ||
+      !candidateLinkAudit.cellText.includes('PDF heading and contents not checked')) {
+    throw new Error('Candidate UPSC PDF link must remain clearly marked as unverified: ' + JSON.stringify(candidateLinkAudit));
+  }
   await page.locator('#pyqTrackerYear').selectOption('ALL');
   await page.locator('#pyqTrackerStage').selectOption('ALL');
   await page.locator('#pyqTrackerStatus').selectOption('ALL');
