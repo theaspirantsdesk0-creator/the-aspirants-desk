@@ -537,6 +537,29 @@ def main() -> int:
     except (OSError, json.JSONDecodeError, ValueError) as exc:
         check(False, f"PYQ inventory regeneration check failed: {exc}")
     inventory_rows = document_inventory.get("documents", [])
+    discovery_payload = json.loads((ROOT / "data/pyq/2025-source-discovery.json").read_text(encoding="utf-8"))
+    discovery_documents = discovery_payload.get("documents", [])
+    candidate_rows = [row for row in inventory_rows if row.get("candidate_source_id")]
+    candidates_by_id = {row.get("id"): row for row in discovery_documents if isinstance(row, dict)}
+    check(len(discovery_documents) == 91,
+          "2025 official UPSC source discovery must cover seven core papers, 25 optional pairs and 17 literature pairs")
+    check(len(candidate_rows) == len(discovery_documents)
+          and {row.get("candidate_source_id") for row in candidate_rows} == set(candidates_by_id),
+          "Every source-discovery record must reconcile to exactly one paper inventory row")
+    check(all(
+        row.get("candidate_source_url") == candidates_by_id[row["candidate_source_id"]].get("source_url")
+        and row.get("source_index_link_id") == candidates_by_id[row["candidate_source_id"]].get("source_index_link_id")
+        and row.get("candidate_source_url", "").startswith("https://")
+        for row in candidate_rows
+    ), "Candidate PDF links must preserve their exact official index URL and link ID")
+    source_found_rows = [row for row in inventory_rows if row.get("status") == "source_found"]
+    check(len(source_found_rows) == 81
+          and all(row.get("candidate_source_url") and not row.get("document_url") for row in source_found_rows),
+          "Source-found rows must remain index-only and must not expose an unverified direct document URL")
+    check(all(
+        row.get("document_url") is None or row.get("status") in {"verified", "published"}
+        for row in inventory_rows
+    ), "Only verified or published rows may have a verified document URL")
     expected_inventory_count = 25 * (7 + 2 * len(coverage_data.get("optional_subjects", [])))
     inventory_ids = [row.get("id") for row in inventory_rows if isinstance(row, dict)]
     check(len(inventory_rows) == expected_inventory_count,
