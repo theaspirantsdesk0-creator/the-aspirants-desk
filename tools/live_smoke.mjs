@@ -765,6 +765,20 @@ try {
     throw new Error('Anbuu guided-lesson progress summary is missing from the learner dashboard');
   }
 
+  const guestMissionAudit = await page.evaluate(() => {
+    const tasks = document.querySelector('#tadMissionTasks');
+    const status = document.querySelector('#tadMissionStatus');
+    const progress = document.querySelector('#tadMissionProgress');
+    return {
+      guestPrompt: tasks?.innerText.includes('Sign in to view your private daily mission.') ?? true,
+      statusPrompt: status?.innerText.includes('Sign in to view your saved mission.') ?? true,
+      progressHidden: progress ? progress.hidden : true
+    };
+  });
+  if (!guestMissionAudit.guestPrompt || !guestMissionAudit.statusPrompt || !guestMissionAudit.progressHidden) {
+    throw new Error('Guest mode retained private daily-mission content: ' + JSON.stringify(guestMissionAudit));
+  }
+
   const bodyText = await page.locator('body').innerText();
   if (!bodyText.includes('The Aspirant')) throw new Error('Expected site content is missing');
 
