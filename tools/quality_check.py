@@ -15,6 +15,7 @@ from upsc_angles import fallback_upsc_angle
 from pyq import validate_records, build_coverage_report
 from question_bank_audit import audit_question_bank
 from sync_pyq_inventory import reconcile_inventory
+from build_pyq_inventory import build_inventory
 from audit_pyq_documents import audit_documents
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -529,6 +530,12 @@ def main() -> int:
     # Paper-level inventory: all target years and optional subjects must have an
     # explicit status. A candidate link is never treated as verified by default.
     document_inventory = json.loads((ROOT / "data/pyq/documents.json").read_text(encoding="utf-8"))
+    try:
+        expected_inventory = build_inventory()
+        check(document_inventory == expected_inventory,
+              "Generated paper inventory must match coverage and verified UPSC source manifests")
+    except (OSError, json.JSONDecodeError, ValueError) as exc:
+        check(False, f"PYQ inventory regeneration check failed: {exc}")
     inventory_rows = document_inventory.get("documents", [])
     expected_inventory_count = 25 * (7 + 2 * len(coverage_data.get("optional_subjects", [])))
     inventory_ids = [row.get("id") for row in inventory_rows if isinstance(row, dict)]
