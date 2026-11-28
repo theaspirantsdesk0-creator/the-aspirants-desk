@@ -4411,12 +4411,12 @@ Only publish after verifying every question, key and source.</p>
     };
     const groups=new Map();
     mistakes.forEach(m=>{const topic=String(m.topic||m.subject||"").trim();if(!topic)return;const x=groups.get(topic)||{count:0};x.count++;groups.set(topic,x);});
-    [...groups.values()].forEach((x)=>{const topic=[...groups.entries()].find(([,v])=>v===x)?.[0];add("mistake",topic,x.count+" recorded mistake(s)",90);});
+    [...groups.entries()].forEach(([topic,x])=>add("mistake",topic,x.count+" recorded mistake(s)",90));
     let attempts=[],paperMap=new Map(),evals=[];
     try{
       const [ar,pr,ur]=await Promise.all([
         supabase.from("mock_exam_attempts").select("id,paper_id,analytics,submitted_at,status").eq("user_id",currentUser.id).in("status",["submitted","expired"]).order("submitted_at",{ascending:false}).limit(12),
-        supabase.from("mock_exam_papers").select("id,title,exam_stage,optional_subject"),
+        supabase.from("mock_exam_papers").select("id,title,exam_stage,optional_subject").eq("is_published",true),
         supabase.from("user_data").select("payload").eq("user_id",currentUser.id).maybeSingle()
       ]);
       if(ar.error)throw ar.error;if(pr.error)throw pr.error;
@@ -4438,7 +4438,6 @@ Only publish after verifying every question, key and source.</p>
       raw.filter(Boolean).slice(0,6).forEach(tag=>{const name=String(tag).trim().slice(0,130);if(name)weaknessTags.set(name,(weaknessTags.get(name)||0)+1);});
     });
     [...weaknessTags.entries()].sort((a,b)=>b[1]-a[1]).slice(0,5).forEach(([tag,count])=>add("answer",tag,count+" recurring Mains feedback signal(s)",95));
-    [...groups.entries()].forEach(([topic,x])=>add("mistake",topic,x.count+" recorded mistake(s)",90));
     due.sort((a,b)=>String(a.dueAt).localeCompare(String(b.dueAt))).forEach(x=>add("revision",x.topic,"Scheduled review · "+x.dueAt,110,{dueAt:x.dueAt,existingKey:x.key}));
     const syllabus=sylTopics()||[];
     const unfinished=syllabus.filter(topic=>!(state.syllabus||[]).includes(sylKey(topic))&&!["mastered"].includes(mastery[selectedExam+"::"+topic]?.status));
