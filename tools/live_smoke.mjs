@@ -84,10 +84,6 @@ try {
       recoveryInitiallyHidden: recoveryPanel ? recoveryPanel.hidden : false,
       passwordInputsArePassword: passwordInputs.length === 2 &&
         passwordInputs.every(input => input.type === 'password'),
-      pushScriptPresent: [...document.scripts].some(script =>
-        !script.src || script.src.includes('index.html')),
-      serviceWorkerSupported: 'serviceWorker' in navigator,
-      pushApiSupported: 'PushManager' in window
     };
   });
   if (learnerFeatureAudit.missing.length || !learnerFeatureAudit.recoveryInitiallyHidden ||
