@@ -4382,9 +4382,21 @@ Only publish after verifying every question, key and source.</p>
   let tadRevisionEngineRun = 0;
   async function renderWeaknessEngine() {
     const summary=$("tadWeaknessSummary"),host=$("tadWeaknessQueue");if(!summary||!host)return;
-    if(!currentUser){summary.replaceChildren();host.textContent="Sign in to view your private improvement queue.";return;}
+    if(!currentUser){
+      summary.replaceChildren();
+      host.textContent="Sign in to view your private improvement queue.";
+      const missionHost=$("tadMissionTasks"),missionProgress=$("tadMissionProgress"),missionStatus=$("tadMissionStatus");
+      if(missionHost)missionHost.innerHTML='<li class="muted">Sign in to view your private daily mission.</li>';
+      if(missionProgress){missionProgress.replaceChildren();missionProgress.hidden=true;}
+      if(missionStatus)missionStatus.textContent="Sign in to view your saved mission.";
+      return;
+    }
     const run=++tadRevisionEngineRun;
     const requestedUserId=currentUser.id;
+    const missionTasksHost=$("tadMissionTasks"),missionProgressHost=$("tadMissionProgress"),missionStatusHost=$("tadMissionStatus");
+    if(missionTasksHost)missionTasksHost.innerHTML='<li class="muted">Loading your private daily mission…</li>';
+    if(missionProgressHost){missionProgressHost.replaceChildren();missionProgressHost.hidden=true;}
+    if(missionStatusHost)missionStatusHost.textContent="Refreshing this account’s saved mission…";
     const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
     host.innerHTML='<p class="muted">Connecting your mock results, answer feedback, syllabus and revision schedule…</p>';
     const mistakes=Array.isArray(state.mistakes)?state.mistakes:[];
