@@ -100,13 +100,16 @@ def build_inventory() -> dict:
     for document in discovery_documents:
         if not isinstance(document, dict) or document.get("status") != "source_found":
             raise ValueError("Discovery entries must remain explicitly source_found")
-        for field in ("id", "year", "stage", "paper", "source_url", "source_index_url", "source_index_link_id"):
+        for field in ("id", "year", "stage", "paper", "source_url", "source_index_url"):
             if document.get(field) in (None, ""):
                 raise ValueError(f"Source-discovery entry is missing {field}")
         if document.get("year") != 2025 or document.get("content_checked") is not False:
             raise ValueError(f"{document['id']} must remain a 2025 index-only discovery record")
         if document.get("source_index_link_confirmed") is not True:
             raise ValueError(f"{document['id']} has no confirmed official index link")
+        link_id = document.get("source_index_link_id", document.get("index_link_id"))
+        if isinstance(link_id, bool) or not isinstance(link_id, int):
+            raise ValueError(f"{document['id']} has an invalid official index link ID")
         source_url = urlparse(document["source_url"])
         index_url = urlparse(document["source_index_url"])
         if (source_url.scheme != "https" or source_url.hostname not in {"upsc.gov.in", "www.upsc.gov.in"}
@@ -137,7 +140,7 @@ def build_inventory() -> dict:
             "status": "source_found",
             "candidate_source_url": document["source_url"],
             "candidate_source_id": document["id"],
-            "source_index_link_id": document["source_index_link_id"],
+            "source_index_link_id": link_id,
             "source_index_label": document.get("source_index_label", ""),
             "source_discovered_at": document.get("discovered_at", ""),
             "source_discovery_note": document.get("verification_note", ""),
