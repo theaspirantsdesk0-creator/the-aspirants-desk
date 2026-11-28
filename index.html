@@ -4369,7 +4369,7 @@ Only publish after verifying every question, key and source.</p>
         const key=paper.id+"::"+section;
         const row=groups.get(key)||{topic:String(paper.title||"Mock")+" · "+section,correct:0,wrong:0,attempts:0,latest:""};
         row.correct+=correct;row.wrong+=wrong;row.attempts++;
-        if(Date.parse(attempt.submitted_at||"")>Date.parse(row.latest||""))row.latest=attempt.submitted_at||"";
+        const submitted=Date.parse(attempt.submitted_at||"");if(Number.isFinite(submitted)&&(!row.latest||submitted>Date.parse(row.latest)))row.latest=attempt.submitted_at;
         groups.set(key,row);
       });
     });
