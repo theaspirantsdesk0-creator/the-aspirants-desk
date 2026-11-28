@@ -495,14 +495,17 @@ try {
     const polity = rows.find(row => row.topic.endsWith('Polity'));
     const history = rows.find(row => row.topic.endsWith('History'));
     return {
-      polity: polity && { attempts: polity.attempts, answered: polity.answered, accuracy: polity.accuracy, confidence: polity.confidence },
-      history: history && { attempts: history.attempts, answered: history.answered, confidence: history.confidence }
+      polity: polity && { attempts: polity.attempts, answered: polity.answered, accuracy: polity.accuracy, confidence: polity.confidence, latest: polity.latest },
+      history: history && { attempts: history.attempts, answered: history.answered, confidence: history.confidence, latest: history.latest },
+      ignoredUnknownPaper: window.tadBuildMockSectionEvidence([{ paper_id: "missing", analytics: { section_breakdown: { Ghost: { correct: 9, wrong: 0 } } } }], new Map()).length === 0
     };
   });
   if (evidenceAudit.error || evidenceAudit.polity?.attempts !== 2 ||
       evidenceAudit.polity?.answered !== 13 || Math.abs(evidenceAudit.polity?.accuracy - (7 / 13 * 100)) > 0.01 ||
       evidenceAudit.polity?.confidence !== 'repeat-evidence' ||
-      evidenceAudit.history?.confidence !== 'early-signal') {
+      evidenceAudit.history?.confidence !== 'early-signal' ||
+      evidenceAudit.polity?.latest !== '2026-11-21T10:00:00Z' || evidenceAudit.history?.latest !== '2026-11-22T10:00:00Z' ||
+      !evidenceAudit.ignoredUnknownPaper) {
     throw new Error('Mock evidence aggregation test failed: ' + JSON.stringify(evidenceAudit));
   }
   // Allow the desktop sidebar's responsive transform to settle after the mobile-layout check.
