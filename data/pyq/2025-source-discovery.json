@@ -20,7 +20,8 @@
       "source_index_link_confirmed": true,
       "publication_eligible": false,
       "year": 2025,
-      "category": "General Studies"
+      "category": "General Studies",
+      "source_index_link_id": 294
     },
     {
       "id": "cse-2025-prelims-csat",
@@ -38,7 +39,8 @@
       "source_index_link_confirmed": true,
       "publication_eligible": false,
       "year": 2025,
-      "category": "General Studies"
+      "category": "General Studies",
+      "source_index_link_id": 295
     },
     {
       "id": "cse-2025-mains-essay",
@@ -56,7 +58,8 @@
       "source_index_link_confirmed": true,
       "publication_eligible": false,
       "year": 2025,
-      "category": "General"
+      "category": "General",
+      "source_index_link_id": 237
     },
     {
       "id": "cse-2025-mains-gs1",
@@ -74,7 +77,8 @@
       "source_index_link_confirmed": true,
       "publication_eligible": false,
       "year": 2025,
-      "category": "General Studies"
+      "category": "General Studies",
+      "source_index_link_id": 233
     },
     {
       "id": "cse-2025-mains-gs2",
@@ -92,7 +96,8 @@
       "source_index_link_confirmed": true,
       "publication_eligible": false,
       "year": 2025,
-      "category": "General Studies"
+      "category": "General Studies",
+      "source_index_link_id": 234
     },
     {
       "id": "cse-2025-mains-gs3",
@@ -110,7 +115,8 @@
       "source_index_link_confirmed": true,
       "publication_eligible": false,
       "year": 2025,
-      "category": "General Studies"
+      "category": "General Studies",
+      "source_index_link_id": 235
     },
     {
       "id": "cse-2025-mains-gs4",
@@ -128,7 +134,8 @@
       "source_index_link_confirmed": true,
       "publication_eligible": false,
       "year": 2025,
-      "category": "General Studies"
+      "category": "General Studies",
+      "source_index_link_id": 236
     },
     {
       "id": "cse-2025-mains-literature-assamese-paper-i",
