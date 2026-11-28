@@ -24,6 +24,8 @@ Do not label editorial answers as official UPSC answer keys. Add answers only wh
 
 The coverage manifest targets 2001–2025 for Prelims GS I and CSAT, Mains Essay and GS I–IV, all optional subjects and literature optionals. Targets are planning metadata, not a claim that those papers have been sourced, verified or published.
 
+The 2025 source-discovery manifest now records 91 direct PDF links listed by the official UPSC 2025 Civil Services index: seven core papers, 50 optional-subject papers and 34 optional-literature papers. These are labelled `source_found`, not `verified`. Each link remains ineligible for question publication until its PDF heading and metadata are checked. Two links with inconsistent archive labels/filenames (Animal Husbandry Paper II and Kannada Paper I) carry explicit review notes.
+
 ## Copyright and provenance
 
 Prefer linking to official UPSC PDFs rather than reproducing full paper text. Preserve source URL, year, stage, paper and verification method for each record. Never convert discovery-only records into published question records automatically.
