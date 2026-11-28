@@ -466,6 +466,22 @@ try {
       !learningAnalyticsAudit.includesTodayEndBoundary || !learningAnalyticsAudit.privacyDisclosure || !learningAnalyticsAudit.noThirdPartyVisitorTracker) {
     throw new Error('Personal learning analytics UI/privacy/date-boundary audit failed: ' + JSON.stringify(learningAnalyticsAudit));
   }
+  // Legal copy must remain inside its own hidden view; dynamically injected AI view must precede it.
+  const viewOrderAudit = await page.evaluate(() => {
+    const main = document.querySelector("#mainContent");
+    const legal = main?.querySelector("#legal");
+    const ai = main?.querySelector("#tadAiPanel");
+    return {
+      legalContainsPrivacy: Boolean(legal && [...legal.querySelectorAll("h2")].some(h => h.textContent.trim() === "Privacy Policy")),
+      legalContainsDisclaimer: Boolean(legal && [...legal.querySelectorAll("h2")].some(h => h.textContent.trim() === "Disclaimer")),
+      legalIsView: Boolean(legal?.classList.contains("view-sec")),
+      aiBeforeLegal: Boolean(ai && legal && ai.compareDocumentPosition(legal) & Node.DOCUMENT_POSITION_FOLLOWING),
+      privacyOutsideViews: [...main.querySelectorAll("h2")].some(h => h.textContent.trim() === "Privacy Policy" && !h.closest(".view-sec"))
+    };
+  });
+  if (!viewOrderAudit.legalContainsPrivacy || !viewOrderAudit.legalContainsDisclaimer || !viewOrderAudit.legalIsView || !viewOrderAudit.aiBeforeLegal || viewOrderAudit.privacyOutsideViews) {
+    throw new Error("AI/legal section order audit failed: " + JSON.stringify(viewOrderAudit));
+  }
   // Validate evidence aggregation: repeated attempts are pooled; one small sample stays an early signal.
   const evidenceAudit = await page.evaluate(() => {
     if (typeof window.tadBuildMockSectionEvidence !== 'function') return { error: 'evidence helper missing' };
