@@ -61,6 +61,41 @@ try {
   }
   if (!publishedVersionReady) throw new Error('Latest build did not appear on Pages within ten minutes; HTTP=' + (response?.status() ?? 'no response') + '; DOM=' + JSON.stringify(lastDomAudit));
   await page.waitForTimeout(4000);
+
+  // Check account recovery, personal reminder controls and the learner note
+  // workspace are present in the public app shell. Sending a reset email or
+  // requesting browser notification permission requires a real user action,
+  // so this smoke test deliberately does not trigger either.
+  const learnerFeatureAudit = await page.evaluate(() => {
+    const required = [
+      'btnForgotPassword', 'authRecoveryPanel', 'authNewPassword',
+      'authConfirmPassword', 'btnSaveNewPassword',
+      'pushReminderCard', 'pushReminderStatus', 'pushReminderTime',
+      'enablePushBtn', 'testPushBtn', 'disablePushBtn',
+      'notesStudio'
+    ];
+    const missing = required.filter(id => !document.getElementById(id));
+    const recoveryPanel = document.getElementById('authRecoveryPanel');
+    const passwordInputs = ['authNewPassword', 'authConfirmPassword']
+      .map(id => document.getElementById(id))
+      .filter(Boolean);
+    return {
+      missing,
+      recoveryInitiallyHidden: recoveryPanel ? recoveryPanel.hidden : false,
+      passwordInputsArePassword: passwordInputs.length === 2 &&
+        passwordInputs.every(input => input.type === 'password'),
+      pushScriptPresent: [...document.scripts].some(script =>
+        !script.src || script.src.includes('index.html')),
+      serviceWorkerSupported: 'serviceWorker' in navigator,
+      pushApiSupported: 'PushManager' in window
+    };
+  });
+  if (learnerFeatureAudit.missing.length || !learnerFeatureAudit.recoveryInitiallyHidden ||
+      !learnerFeatureAudit.passwordInputsArePassword) {
+    throw new Error('Account recovery, reminders or notes workspace markup is incomplete: ' +
+      JSON.stringify(learnerFeatureAudit));
+  }
+
   // Public practice-bank API must expose published questions only; owner tools
   // remain hidden in the guest session used by this smoke test.
   const practiceBankAccess = await page.evaluate(async () => {
