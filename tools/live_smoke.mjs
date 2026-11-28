@@ -766,17 +766,25 @@ try {
   }
 
   const guestMissionAudit = await page.evaluate(() => {
+    if (typeof window.tadClearPrivateMissionUI !== 'function') return { error: 'private mission cleanup helper missing' };
     const tasks = document.querySelector('#tadMissionTasks');
     const status = document.querySelector('#tadMissionStatus');
     const progress = document.querySelector('#tadMissionProgress');
+    if (tasks) tasks.innerHTML = '<li>Private test task from prior account</li>';
+    if (status) status.textContent = 'Saved for 2026-11-28';
+    if (progress) { progress.hidden = false; progress.textContent = '1/1 tasks complete'; }
+    window.tadClearPrivateMissionUI();
     return {
-      guestPrompt: tasks?.innerText.includes('Sign in to view your private daily mission.') ?? true,
-      statusPrompt: status?.innerText.includes('Sign in to view your saved mission.') ?? true,
-      progressHidden: progress ? progress.hidden : true
+      guestPrompt: tasks?.innerText.includes('Sign in to view your private daily mission.') ?? false,
+      statusPrompt: status?.innerText.includes('Sign in to view your saved mission.') ?? false,
+      progressHidden: progress ? progress.hidden : false,
+      staleTaskRemoved: !(tasks?.innerText.includes('Private test task from prior account') ?? true),
+      staleStatusRemoved: !(status?.innerText.includes('Saved for 2026-11-28') ?? true)
     };
   });
-  if (!guestMissionAudit.guestPrompt || !guestMissionAudit.statusPrompt || !guestMissionAudit.progressHidden) {
-    throw new Error('Guest mode retained private daily-mission content: ' + JSON.stringify(guestMissionAudit));
+  if (guestMissionAudit.error || !guestMissionAudit.guestPrompt || !guestMissionAudit.statusPrompt ||
+      !guestMissionAudit.progressHidden || !guestMissionAudit.staleTaskRemoved || !guestMissionAudit.staleStatusRemoved) {
+    throw new Error('Sign-out did not clear private daily-mission content: ' + JSON.stringify(guestMissionAudit));
   }
 
   const bodyText = await page.locator('body').innerText();
