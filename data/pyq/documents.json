@@ -6,8 +6,8 @@
     "exam": "Civil Services Examination",
     "note": "Targets are not proof of source availability or publication. Mark a paper covered only after opening and checking the relevant official UPSC document."
   },
-  "note": "A planned paper row is not evidence that a PDF is available. Only rows marked verified have an exact UPSC-hosted PDF and recorded metadata verification. Question-level publication is tracked separately.",
-  "generated_from": "coverage.json + verified-documents.json",
+  "note": "not_checked means no source inspection is recorded. source_found means an exact PDF link appears on the official UPSC index but its PDF heading and contents have not been checked. verified means the official PDF metadata was checked. Question-level publication is tracked separately.",
+  "generated_from": "coverage.json + 2025-source-discovery.json + verified-documents.json",
   "official_indexes": [
     {
       "label": "UPSC current question-paper archive",
@@ -21,8 +21,9 @@
   "inventory_summary": {
     "planned_entries": 2575,
     "verified_entries": 28,
+    "source_found_entries": 81,
     "published_entries": 0,
-    "not_checked_entries": 2547
+    "not_checked_entries": 2466
   },
   "documents": [
     {
@@ -544,6 +545,11 @@
       "optional_subject": "",
       "optional_category": "",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+      "candidate_source_id": "cse-2025-prelims-gs1",
+      "source_index_label": "",
+      "source_discovered_at": "",
+      "source_discovery_note": "",
       "document_url": "https://upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
       "document_title": "Civil Services (Preliminary) Examination, 2025 — General Studies Paper I",
       "verified_at": "2026-11-24",
@@ -559,6 +565,11 @@
       "optional_subject": "",
       "optional_category": "",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/QP-CSP-25-GENERAL-STUDIES-PAPER-II-26052025.pdf",
+      "candidate_source_id": "cse-2025-prelims-csat",
+      "source_index_label": "",
+      "source_discovered_at": "",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/sites/default/files/QP-CSP-25-GENERAL-STUDIES-PAPER-II-26052025.pdf",
       "document_title": "Civil Services (Preliminary) Examination, 2025 — General Studies Paper II (CSAT)",
       "verified_at": "2026-11-24",
@@ -1819,6 +1830,11 @@
       "optional_subject": "",
       "optional_category": "",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ESSAY-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-essay",
+      "source_index_label": "",
+      "source_discovered_at": "",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/sites/default/files/ESSAY-QP-CSM-25-010925.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — Essay",
       "verified_at": "2026-11-24",
@@ -1834,6 +1850,11 @@
       "optional_subject": "",
       "optional_category": "",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-gs1",
+      "source_index_label": "",
+      "source_discovered_at": "",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER%20I-QP-CSM-25-010925.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — General Studies Paper I",
       "verified_at": "2026-11-24",
@@ -1849,6 +1870,11 @@
       "optional_subject": "",
       "optional_category": "",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-gs2",
+      "source_index_label": "",
+      "source_discovered_at": "",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-II-QP-CSM-25-010925.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — General Studies Paper II",
       "verified_at": "2026-11-24",
@@ -1864,6 +1890,11 @@
       "optional_subject": "",
       "optional_category": "",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-gs3",
+      "source_index_label": "",
+      "source_discovered_at": "",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — General Studies Paper III",
       "verified_at": "2026-11-24",
@@ -1879,6 +1910,11 @@
       "optional_subject": "",
       "optional_category": "",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-gs4",
+      "source_index_label": "",
+      "source_discovered_at": "",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — General Studies Paper IV",
       "verified_at": "2026-11-24",
@@ -2373,7 +2409,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Agriculture",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/AGRICULTURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-agriculture-paper-i",
+      "source_index_link_id": 183,
+      "source_index_label": "Agriculture Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-agriculture",
@@ -2383,7 +2425,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Agriculture",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/AGRICULTURE-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-agriculture-paper-ii",
+      "source_index_link_id": 184,
+      "source_index_label": "Agriculture Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-animal-husbandry-and-veterinary-science",
@@ -2873,7 +2921,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Animal Husbandry and Veterinary Science",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ANI-HUSB-VETER-SCIENCE-PAPER%20I--QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-animal-husbandry-and-veterinary-science-paper-i",
+      "source_index_link_id": 185,
+      "source_index_label": "Animal Husbandry and Veterinary Science Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-animal-husbandry-and-veterinary-science",
@@ -2883,7 +2937,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Animal Husbandry and Veterinary Science",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ANI-HUSB-VETER-SCIENCE-PAPER%20II--QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-animal-husbandry-and-veterinary-science-paper-ii",
+      "source_index_link_id": 186,
+      "source_index_label": "Animal Husbandry and Veterinary Science Paper I (second official link; URL filename indicates Paper II)",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": "The extracted UPSC index label repeats Paper I for this second link. The direct PDF filename contains PAPER II; keep as source-found until the PDF heading is checked."
     },
     {
       "id": "cse-mains-2001-optional-paper-i-anthropology",
@@ -3388,7 +3448,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Anthropology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-anthropology-paper-i",
+      "source_index_link_id": 187,
+      "source_index_label": "Anthropology Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-anthropology",
@@ -3399,6 +3465,12 @@
       "optional_subject": "Anthropology",
       "optional_category": "optional",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-anthropology-paper-ii",
+      "source_index_link_id": 188,
+      "source_index_label": "Anthropology Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — Anthropology Paper II",
       "verified_at": "2026-11-24",
@@ -3893,7 +3965,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Botany",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/BOTANY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-botany-paper-i",
+      "source_index_link_id": 189,
+      "source_index_label": "Botany Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-botany",
@@ -3903,7 +3981,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Botany",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/BOTANY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-botany-paper-ii",
+      "source_index_link_id": 190,
+      "source_index_label": "Botany Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-chemistry",
@@ -4393,7 +4477,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Chemistry",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/CHEMISTRY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-chemistry-paper-i",
+      "source_index_link_id": 191,
+      "source_index_label": "Chemistry Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-chemistry",
@@ -4403,7 +4493,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Chemistry",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/CHEMISTRY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-chemistry-paper-ii",
+      "source_index_link_id": 192,
+      "source_index_label": "Chemistry Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-civil-engineering",
@@ -4893,7 +4989,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Civil Engineering",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/CIVIL-ENGINEERING-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-civil-engineering-paper-i",
+      "source_index_link_id": 193,
+      "source_index_label": "Civil Engineering Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-civil-engineering",
@@ -4903,7 +5005,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Civil Engineering",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/CIVIL-ENGINEERING-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-civil-engineering-paper-ii",
+      "source_index_link_id": 194,
+      "source_index_label": "Civil Engineering Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-commerce-and-accountancy",
@@ -5393,7 +5501,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Commerce and Accountancy",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/COMMERCE-AND-ACCOUNTANCY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-commerce-and-accountancy-paper-i",
+      "source_index_link_id": 195,
+      "source_index_label": "Commerce and Accountancy Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-commerce-and-accountancy",
@@ -5403,7 +5517,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Commerce and Accountancy",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/COMMERCE-AND-ACCOUNTANCY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-commerce-and-accountancy-paper-ii",
+      "source_index_link_id": 196,
+      "source_index_label": "Commerce and Accountancy Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-economics",
@@ -5893,7 +6013,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Economics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ECONOMICS-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-economics-paper-i",
+      "source_index_link_id": 197,
+      "source_index_label": "Economics Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-economics",
@@ -5903,7 +6029,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Economics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ECONOMICS-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-economics-paper-ii",
+      "source_index_link_id": 198,
+      "source_index_label": "Economics Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-electrical-engineering",
@@ -6393,7 +6525,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Electrical Engineering",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ELECTRICAL-ENGINEERING-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-electrical-engineering-paper-i",
+      "source_index_link_id": 199,
+      "source_index_label": "Electrical Engineering Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-electrical-engineering",
@@ -6403,7 +6541,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Electrical Engineering",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ELECTRICAL-ENGINEERING-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-electrical-engineering-paper-ii",
+      "source_index_link_id": 200,
+      "source_index_label": "Electrical Engineering Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-geography",
@@ -6893,7 +7037,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Geography",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GEOGRAPHY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-geography-paper-i",
+      "source_index_link_id": 201,
+      "source_index_label": "Geography Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-geography",
@@ -6903,7 +7053,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Geography",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GEOGRAPHY-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-geography-paper-ii",
+      "source_index_link_id": 202,
+      "source_index_label": "Geography Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-geology",
@@ -7393,7 +7549,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Geology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GEOLOGY-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-geology-paper-i",
+      "source_index_link_id": 203,
+      "source_index_label": "Geology Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-geology",
@@ -7403,7 +7565,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Geology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GEOLOGY-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-geology-paper-ii",
+      "source_index_link_id": 204,
+      "source_index_label": "Geology Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-history",
@@ -7893,7 +8061,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "History",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/HISTORY-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-history-paper-i",
+      "source_index_link_id": 205,
+      "source_index_label": "History Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-history",
@@ -7903,7 +8077,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "History",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/HISTORY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-history-paper-ii",
+      "source_index_link_id": 206,
+      "source_index_label": "History Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-law",
@@ -8393,7 +8573,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Law",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/LAW-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-law-paper-i",
+      "source_index_link_id": 207,
+      "source_index_label": "Law Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-law",
@@ -8403,7 +8589,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Law",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/LAW-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-law-paper-ii",
+      "source_index_link_id": 208,
+      "source_index_label": "Law Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-management",
@@ -8893,7 +9085,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Management",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MANAGEMENT-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-management-paper-i",
+      "source_index_link_id": 209,
+      "source_index_label": "Management Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-management",
@@ -8903,7 +9101,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Management",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MANAGEMENT-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-management-paper-ii",
+      "source_index_link_id": 210,
+      "source_index_label": "Management Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-mathematics",
@@ -9393,7 +9597,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Mathematics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MATHEMATICS-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-mathematics-paper-i",
+      "source_index_link_id": 211,
+      "source_index_label": "Mathematics Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-mathematics",
@@ -9403,7 +9613,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Mathematics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MATHEMATICS-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-mathematics-paper-ii",
+      "source_index_link_id": 212,
+      "source_index_label": "Mathematics Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-mechanical-engineering",
@@ -9893,7 +10109,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Mechanical Engineering",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MECHANICAL-ENGINEERING-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-mechanical-engineering-paper-i",
+      "source_index_link_id": 213,
+      "source_index_label": "Mechanical Engineering Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-mechanical-engineering",
@@ -9903,7 +10125,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Mechanical Engineering",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MECHANICAL-ENGINEERING-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-mechanical-engineering-paper-ii",
+      "source_index_link_id": 214,
+      "source_index_label": "Mechanical Engineering Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-medical-science",
@@ -10393,7 +10621,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Medical Science",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MEDICAL-SCIENCE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-medical-science-paper-i",
+      "source_index_link_id": 215,
+      "source_index_label": "Medical Science Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-medical-science",
@@ -10403,7 +10637,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Medical Science",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MEDICAL-SCIENCE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-medical-science-paper-ii",
+      "source_index_link_id": 216,
+      "source_index_label": "Medical Science Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-philosophy",
@@ -10893,7 +11133,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Philosophy",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PHILOSOPHY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-philosophy-paper-i",
+      "source_index_link_id": 217,
+      "source_index_label": "Philosophy Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-philosophy",
@@ -10903,7 +11149,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Philosophy",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PHILOSOPHY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-philosophy-paper-ii",
+      "source_index_link_id": 218,
+      "source_index_label": "Philosophy Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-physics",
@@ -11393,7 +11645,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Physics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PHYSICS-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-physics-paper-i",
+      "source_index_link_id": 219,
+      "source_index_label": "Physics Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-physics",
@@ -11403,7 +11661,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Physics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PHYSICS-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-physics-paper-ii",
+      "source_index_link_id": 220,
+      "source_index_label": "Physics Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-political-science-and-international-relations",
@@ -11894,6 +12158,12 @@
       "optional_subject": "Political Science and International Relations",
       "optional_category": "optional",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/POLITICAL-SCIENCE-INTERANATIONAL-RELATIONS-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-political-science-and-international-relations-paper-i",
+      "source_index_link_id": 221,
+      "source_index_label": "Political Science and International Relations Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": "",
       "document_url": "https://upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — Political Science and International Relations Paper I",
       "verified_at": "2026-11-24",
@@ -11908,7 +12178,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Political Science and International Relations",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/POLITICAL-SCIENCE-INTERANATIONAL-RELATIONS-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-political-science-and-international-relations-paper-ii",
+      "source_index_link_id": 222,
+      "source_index_label": "Political Science and International Relations Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-psychology",
@@ -12398,7 +12674,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Psychology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PSYCHOLOGY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-psychology-paper-i",
+      "source_index_link_id": 223,
+      "source_index_label": "Psychology Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-psychology",
@@ -12408,7 +12690,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Psychology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PSYCHOLOGY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-psychology-paper-ii",
+      "source_index_link_id": 224,
+      "source_index_label": "Psychology Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-public-administration",
@@ -12898,7 +13186,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Public Administration",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PUBLIC-ADMINISTRATION-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-public-administration-paper-i",
+      "source_index_link_id": 225,
+      "source_index_label": "Public Administration Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-public-administration",
@@ -12908,7 +13202,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Public Administration",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PUBLIC-ADMINISTRATION-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-public-administration-paper-ii",
+      "source_index_link_id": 226,
+      "source_index_label": "Public Administration Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-sociology",
@@ -13398,7 +13698,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Sociology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SOCIOLOGY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-sociology-paper-i",
+      "source_index_link_id": 227,
+      "source_index_label": "Sociology Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-sociology",
@@ -13408,7 +13714,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Sociology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SOCIOLOGY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-sociology-paper-ii",
+      "source_index_link_id": 228,
+      "source_index_label": "Sociology Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-statistics",
@@ -13898,7 +14210,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Statistics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/STATISTICS-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-statistics-paper-i",
+      "source_index_link_id": 229,
+      "source_index_label": "Statistics Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-statistics",
@@ -13908,7 +14226,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Statistics",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/STATISTICS-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-statistics-paper-ii",
+      "source_index_link_id": 230,
+      "source_index_label": "Statistics Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-zoology",
@@ -14398,7 +14722,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Zoology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ZOOLOGY-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-zoology-paper-i",
+      "source_index_link_id": 231,
+      "source_index_label": "Zoology Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-zoology",
@@ -14408,7 +14738,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Zoology",
       "optional_category": "optional",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ZOOLOGY-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-optional-zoology-paper-ii",
+      "source_index_link_id": 232,
+      "source_index_label": "Zoology Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-assamese",
@@ -14898,7 +15234,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Assamese",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ASSAMESE-LITERATURE-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-assamese-paper-i",
+      "source_index_link_id": 149,
+      "source_index_label": "Assamese Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-assamese",
@@ -14908,7 +15250,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Assamese",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ASSAMESE-LITERATURE-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-assamese-paper-ii",
+      "source_index_link_id": 150,
+      "source_index_label": "Assamese Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-bengali",
@@ -15898,7 +16246,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Bodo",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/BODO-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-bodo-paper-i",
+      "source_index_link_id": 151,
+      "source_index_label": "Bodo Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-bodo",
@@ -15908,7 +16262,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Bodo",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/BODO-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-bodo-paper-ii",
+      "source_index_link_id": 152,
+      "source_index_label": "Bodo Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-dogri",
@@ -16898,7 +17258,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Gujarati",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GUJARATI-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-gujarati-paper-i",
+      "source_index_link_id": 155,
+      "source_index_label": "Gujarati Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-gujarati",
@@ -16908,7 +17274,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Gujarati",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/GUJARATI-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-gujarati-paper-ii",
+      "source_index_link_id": 156,
+      "source_index_label": "Gujarati Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-hindi",
@@ -17398,7 +17770,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Hindi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/HINDI-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-hindi-paper-i",
+      "source_index_link_id": 157,
+      "source_index_label": "Hindi Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-hindi",
@@ -17408,7 +17786,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Hindi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/HINDI-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-hindi-paper-ii",
+      "source_index_link_id": 158,
+      "source_index_label": "Hindi Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-kannada",
@@ -17898,7 +18282,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Kannada",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/KANNADA-LITERATURE-%28PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-kannada-paper-i",
+      "source_index_link_id": 159,
+      "source_index_label": "Kannada Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": "The official PDF filename includes an opening parenthesis before PAPER-I; retain as source-found until the PDF heading is checked."
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-kannada",
@@ -17908,7 +18298,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Kannada",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/KANNADA-LITERATURE-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-kannada-paper-ii",
+      "source_index_link_id": 160,
+      "source_index_label": "Kannada Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-kashmiri",
@@ -18399,6 +18795,12 @@
       "optional_subject": "Kashmiri",
       "optional_category": "literature",
       "status": "verified",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/KASHMIRI-LITERATURE-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-kashmiri-paper-i",
+      "source_index_link_id": 161,
+      "source_index_label": "Kashmiri Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": "",
       "document_url": "https://www.upsc.gov.in/uploads/2026/07/kashmiri-literature-paper-i-1.pdf",
       "document_title": "Civil Services (Main) Examination, 2025 — Kashmiri Literature Paper I",
       "verified_at": "2026-11-24",
@@ -18413,7 +18815,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Kashmiri",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/KASHMIRI-LITERATURE-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-kashmiri-paper-ii",
+      "source_index_link_id": 162,
+      "source_index_label": "Kashmiri Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-konkani",
@@ -19403,7 +19811,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Maithili",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MAITHILI-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-maithili-paper-i",
+      "source_index_link_id": 163,
+      "source_index_label": "Maithili Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-maithili",
@@ -19413,7 +19827,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Maithili",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MAITHILI-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-maithili-paper-ii",
+      "source_index_link_id": 164,
+      "source_index_label": "Maithili Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-malayalam",
@@ -19903,7 +20323,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Malayalam",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MALAYALAM%20-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-malayalam-paper-i",
+      "source_index_link_id": 165,
+      "source_index_label": "Malayalam Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-malayalam",
@@ -19913,7 +20339,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Malayalam",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MALAYALAM-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-malayalam-paper-ii",
+      "source_index_link_id": 166,
+      "source_index_label": "Malayalam Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-manipuri",
@@ -20403,7 +20835,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Manipuri",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MANIPURI-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-manipuri-paper-i",
+      "source_index_link_id": 167,
+      "source_index_label": "Manipuri Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-manipuri",
@@ -20413,7 +20851,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Manipuri",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MANIPURI-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-manipuri-paper-ii",
+      "source_index_link_id": 168,
+      "source_index_label": "Manipuri Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-marathi",
@@ -20903,7 +21347,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Marathi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MARATHI-LITERATURE-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-marathi-paper-i",
+      "source_index_link_id": 169,
+      "source_index_label": "Marathi Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-marathi",
@@ -20913,7 +21363,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Marathi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/MARATHI-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-marathi-paper-ii",
+      "source_index_link_id": 170,
+      "source_index_label": "Marathi Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-nepali",
@@ -22403,7 +22859,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Punjabi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PUNJABI-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-punjabi-paper-i",
+      "source_index_link_id": 171,
+      "source_index_label": "Punjabi Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-punjabi",
@@ -22413,7 +22875,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Punjabi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PUNJABI-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-punjabi-paper-ii",
+      "source_index_link_id": 172,
+      "source_index_label": "Punjabi Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-sanskrit",
@@ -22903,7 +23371,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Sanskrit",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SANSKRIT-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-sanskrit-paper-i",
+      "source_index_link_id": 173,
+      "source_index_label": "Sanskrit Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-sanskrit",
@@ -22913,7 +23387,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Sanskrit",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SANSKRIT-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-sanskrit-paper-ii",
+      "source_index_link_id": 174,
+      "source_index_label": "Sanskrit Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-santhali",
@@ -23903,7 +24383,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Sindhi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SINDHI-DEVANAGARI-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-sindhi-paper-i",
+      "source_index_link_id": 175,
+      "source_index_label": "Sindhi Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-sindhi",
@@ -23913,7 +24399,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Sindhi",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SINDHI-DEVANAGARI-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-sindhi-paper-ii",
+      "source_index_link_id": 176,
+      "source_index_label": "Sindhi Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-tamil",
@@ -24403,7 +24895,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Tamil",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/TAMIL-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-tamil-paper-i",
+      "source_index_link_id": 177,
+      "source_index_label": "Tamil Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-tamil",
@@ -24413,7 +24911,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Tamil",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/TAMIL-LITERATURE-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-tamil-paper-ii",
+      "source_index_link_id": 178,
+      "source_index_label": "Tamil Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-telugu",
@@ -24903,7 +25407,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Telugu",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/TELUGU%20%28LITERATURE%29%20PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-telugu-paper-i",
+      "source_index_link_id": 179,
+      "source_index_label": "Telugu Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-telugu",
@@ -24913,7 +25423,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Telugu",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/TELUGU%20%28LITERATURE%29%20PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-telugu-paper-ii",
+      "source_index_link_id": 180,
+      "source_index_label": "Telugu Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-urdu",
@@ -25403,7 +25919,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "Urdu",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/URDU-LITERATURE-PAPER-I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-urdu-paper-i",
+      "source_index_link_id": 181,
+      "source_index_label": "Urdu Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-urdu",
@@ -25413,7 +25935,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "Urdu",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/URDU-LITERATURE-PAPER-II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-urdu-paper-ii",
+      "source_index_link_id": 182,
+      "source_index_label": "Urdu Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2001-optional-paper-i-english",
@@ -25903,7 +26431,13 @@
       "paper": "Optional Paper I",
       "optional_subject": "English",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ENGLISH-LITERATURE-PAPER%20I-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-english-paper-i",
+      "source_index_link_id": 153,
+      "source_index_label": "English Literature Paper I",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-english",
@@ -25913,7 +26447,13 @@
       "paper": "Optional Paper II",
       "optional_subject": "English",
       "optional_category": "literature",
-      "status": "not_checked"
+      "status": "source_found",
+      "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ENGLISH-LITERATURE-PAPER%20II-QP-CSM-25-010925.pdf",
+      "candidate_source_id": "cse-2025-mains-literature-english-paper-ii",
+      "source_index_link_id": 154,
+      "source_index_label": "English Literature Paper II",
+      "source_discovered_at": "2026-11-29",
+      "source_discovery_note": ""
     }
   ]
 }
