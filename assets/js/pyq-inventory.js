@@ -57,6 +57,12 @@
       } catch (_) { return false; }
     }) || null;
   }
+  function isOfficialUpscUrl(value) {
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" && (url.hostname === "upsc.gov.in" || url.hostname === "www.upsc.gov.in");
+    } catch (_) { return false; }
+  }
   function addSourceCell(row, item) {
     const td = document.createElement("td");
     const doc = officialDocumentFor(item);
@@ -66,11 +72,23 @@
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "Open official PDF";
-      link.setAttribute("aria-label", "Open official UPSC paper: " + (doc.title || item.paper));
+      link.setAttribute("aria-label", "Open verified official UPSC paper: " + (doc.title || item.paper));
       td.append(link);
+    } else if (item.status === "source_found" && isOfficialUpscUrl(item.candidate_source_url)) {
+      const link = document.createElement("a");
+      link.href = item.candidate_source_url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "Open candidate PDF";
+      link.setAttribute("aria-label", "Open candidate UPSC PDF; paper metadata is not verified: " + (item.source_index_label || item.paper));
+      td.append(link);
+      const note = document.createElement("small");
+      note.textContent = "PDF heading and contents not checked";
+      note.className = "pyq-source-unverified";
+      td.append(note);
     } else {
       const note = document.createElement("span");
-      note.textContent = "Not yet verified";
+      note.textContent = item.status === "not_checked" ? "No source checked yet" : "Not yet verified";
       note.className = "pyq-source-pending";
       td.append(note);
     }
