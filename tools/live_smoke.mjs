@@ -92,6 +92,36 @@ try {
       JSON.stringify(learnerFeatureAudit));
   }
 
+  // Exam switching must expose the new subject folders and substantive lessons.
+  await page.selectOption('#globalExamSelector', 'UPSC CSE');
+  const examPackExpectations = [
+    { exam: 'TNPSC Group 1', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
+    { exam: 'SSC CGL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language'] },
+    { exam: 'Banking PO', subjects: ['Quantitative Aptitude', 'Reasoning Ability', 'English Language', 'Banking Awareness', 'Financial & Economic Awareness', 'Computer Aptitude'] },
+  ];
+  const examPackAudit = [];
+  for (const expected of examPackExpectations) {
+    await page.selectOption('#globalExamSelector', expected.exam);
+    const audit = await page.evaluate((subjects) => {
+      const pack = window.TAD?.OTHER_EXAM_CONTENT_META?.subjects || {};
+      const notes = window.TAD?.NOTES || {};
+      const folders = document.getElementById('ngrid')?.textContent || '';
+      return {
+        packLoaded: Boolean(window.TAD?.OTHER_EXAM_CONTENT_META),
+        missingFolders: subjects.filter(subject => !folders.includes(subject)),
+        weakLessonData: subjects.filter(subject => !Array.isArray(notes[subject]) || notes[subject].length < 4 ||
+          notes[subject].some(row => !Array.isArray(row) || row.length !== 2 || String(row[1] || '').length < 100)),
+        declaredCounts: Object.fromEntries(subjects.map(subject => [subject, pack[subject] || 0]))
+      };
+    }, expected.subjects);
+    if (!audit.packLoaded || audit.missingFolders.length || audit.weakLessonData.length ||
+        Object.values(audit.declaredCounts).some(count => count < 4)) {
+      throw new Error('Other-exam workspace did not load its subjects for ' + expected.exam + ': ' + JSON.stringify(audit));
+    }
+    examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length });
+  }
+  await page.selectOption('#globalExamSelector', 'UPSC CSE');
+
   // Public practice-bank API must expose published questions only; owner tools
   // remain hidden in the guest session used by this smoke test.
   const practiceBankAccess = await page.evaluate(async () => {
