@@ -108,13 +108,14 @@ try {
       const folders = document.getElementById('ngrid')?.textContent || '';
       return {
         packLoaded: Boolean(window.TAD?.OTHER_EXAM_CONTENT_META),
+        countdownText: document.getElementById('kpiDays')?.textContent?.trim() || '',
         missingFolders: subjects.filter(subject => !folders.includes(subject)),
         weakLessonData: subjects.filter(subject => !Array.isArray(notes[subject]) || notes[subject].length < 4 ||
           notes[subject].some(row => !Array.isArray(row) || row.length !== 2 || String(row[1] || '').length < 100)),
         declaredCounts: Object.fromEntries(subjects.map(subject => [subject, pack[subject] || 0]))
       };
     }, expected.subjects);
-    if (!audit.packLoaded || audit.missingFolders.length || audit.weakLessonData.length ||
+    if (!audit.packLoaded || audit.countdownText !== 'Check notice' || audit.missingFolders.length || audit.weakLessonData.length ||
         Object.values(audit.declaredCounts).some(count => count < 4)) {
       throw new Error('Other-exam workspace did not load its subjects for ' + expected.exam + ': ' + JSON.stringify(audit));
     }
