@@ -253,8 +253,681 @@
       }
     });
   });
+  const additionalQuestions = [
+  [
+    "TNPSC",
+    "Kallanai, an ancient irrigation structure, is traditionally associated with which ruler?",
+    "Karikala Chola",
+    "Rajaraja Chola I",
+    "Rajendra Chola I",
+    "Narasimhavarman I",
+    "Kallanai across the Kaveri is traditionally attributed to Karikala Chola.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "Which work is traditionally attributed to Thiruvalluvar?",
+    "Tirukkural",
+    "Silappathikaram",
+    "Manimekalai",
+    "Kambaramayanam",
+    "Tirukkural is the celebrated work attributed to Thiruvalluvar.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "In the five-fold landscape classification of Sangam poetry, kurinji refers to:",
+    "Hilly tracts",
+    "Coastal tracts",
+    "Cultivated plains",
+    "Pastoral tracts",
+    "Kurinji is associated with mountainous or hilly landscapes.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The Shore Temple at Mamallapuram is associated with which dynasty?",
+    "Pallavas",
+    "Cholas",
+    "Pandyas",
+    "Nayaks",
+    "The Shore Temple is a major Pallava-period structural temple.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The Brihadisvara Temple at Thanjavur was built under:",
+    "Rajaraja Chola I",
+    "Rajendra Chola I",
+    "Karikala Chola",
+    "Kulothunga III",
+    "Rajaraja I commissioned the Brihadisvara Temple at Thanjavur.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The Vellore Mutiny took place in:",
+    "1806",
+    "1757",
+    "1857",
+    "1905",
+    "The Vellore Mutiny occurred in 1806, before the Revolt of 1857.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The Self-Respect Movement is closely associated with:",
+    "Periyar E. V. Ramasamy",
+    "C. Rajagopalachari",
+    "K. Kamaraj",
+    "Subramania Bharati",
+    "Periyar was the leading figure associated with the Self-Respect Movement.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The Kaveri delta is located mainly in which part of Tamil Nadu?",
+    "Eastern and central-eastern Tamil Nadu",
+    "Western Tamil Nadu",
+    "Southern tip of the state",
+    "Northern hill region",
+    "The Kaveri and its distributaries support the delta in the eastern part of the state.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The 73rd Constitutional Amendment primarily concerns:",
+    "Panchayati Raj institutions",
+    "Municipalities",
+    "Fundamental Duties",
+    "Union Territories",
+    "The 73rd Amendment constitutionalised the framework for rural Panchayati Raj institutions.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The 74th Constitutional Amendment primarily concerns:",
+    "Urban local bodies",
+    "Panchayati Raj institutions",
+    "Supreme Court",
+    "Election Commission",
+    "The 74th Amendment concerns municipalities and urban local government.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The State Public Service Commissions are provided for in which Article of the Constitution?",
+    "Article 315",
+    "Article 280",
+    "Article 324",
+    "Article 356",
+    "Article 315 provides for Union and State Public Service Commissions.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The office of the Governor of a State is provided for in:",
+    "Article 153",
+    "Article 148",
+    "Article 165",
+    "Article 200",
+    "Article 153 provides that there shall be a Governor for each State.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The State Legislature is described in which Article?",
+    "Article 168",
+    "Article 124",
+    "Article 110",
+    "Article 352",
+    "Article 168 deals with the constitution of State Legislatures.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "Madras State was officially renamed Tamil Nadu in:",
+    "1969",
+    "1956",
+    "1967",
+    "1971",
+    "The name Tamil Nadu came into official use in 1969.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "The Nilgiri Hills are part of which major physiographic system?",
+    "Western Ghats",
+    "Eastern Ghats only",
+    "Aravalli Range",
+    "Vindhyan Range",
+    "The Nilgiris form part of the Western Ghats complex near the junction with the Eastern Ghats.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "Tamil Nadu has a long coastline along the:",
+    "Bay of Bengal",
+    "Arabian Sea",
+    "Red Sea",
+    "Andaman Sea only",
+    "Tamil Nadu's eastern coastline faces the Bay of Bengal.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "Which ancient Tamil literary collection is known as the Eight Anthologies?",
+    "Ettuthokai",
+    "Pattuppattu",
+    "Pathinenkilkanakku",
+    "Aimperumkappiyam",
+    "Ettuthokai is the collection known as the Eight Anthologies.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "Silappathikaram is traditionally attributed to:",
+    "Ilango Adigal",
+    "Sattanar",
+    "Kambar",
+    "Avvaiyar",
+    "Ilango Adigal is traditionally identified as the author of Silappathikaram.",
+    "medium",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "Which river is especially important to the agricultural delta around Thanjavur?",
+    "Kaveri",
+    "Vaigai",
+    "Palar",
+    "Tamiraparani",
+    "The Kaveri and its distributaries irrigate the Thanjavur delta region.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "TNPSC",
+    "How many couplets are there in the Tirukkural?",
+    "1,330",
+    "1,080",
+    "1,500",
+    "1,250",
+    "The Tirukkural contains 1,330 couplets arranged in 133 chapters.",
+    "easy",
+    "TNPSC"
+  ],
+  [
+    "SSC",
+    "What is 25 per cent of 240?",
+    "60",
+    "40",
+    "50",
+    "80",
+    "25 per cent is one quarter; 240 divided by four is 60.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "The average of 12, 18 and 24 is:",
+    "18",
+    "16",
+    "20",
+    "22",
+    "The sum is 54; dividing by three gives an average of 18.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "If the ratio of two numbers is 2:3 and their sum is 40, the larger number is:",
+    "24",
+    "16",
+    "20",
+    "30",
+    "There are five equal parts; each part is 8, so the larger number is 24.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "A vehicle travels 150 km in 3 hours. Its average speed is:",
+    "50 km/h",
+    "45 km/h",
+    "55 km/h",
+    "60 km/h",
+    "Average speed equals distance divided by time: 150 divided by 3 is 50 km/h.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "A product bought for ₹500 is sold for ₹600. What is the profit percentage?",
+    "20 per cent",
+    "10 per cent",
+    "15 per cent",
+    "25 per cent",
+    "Profit is ₹100; 100 divided by the cost price of 500, multiplied by 100, is 20 per cent.",
+    "medium",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "The next number in the series 3, 6, 12, 24, … is:",
+    "48",
+    "36",
+    "42",
+    "54",
+    "Each term is twice the previous term, so the next term is 48.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Choose the item that does not belong: square, triangle, circle, cube.",
+    "Cube",
+    "Square",
+    "Triangle",
+    "Circle",
+    "A cube is a three-dimensional solid; the others are two-dimensional shapes.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "If CAT is coded as DBU by shifting each letter one place forward, DOG is coded as:",
+    "EPH",
+    "ENH",
+    "DPH",
+    "FQI",
+    "D becomes E, O becomes P and G becomes H, producing EPH.",
+    "medium",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Which word is closest in meaning to “concise”?",
+    "Brief",
+    "Unclear",
+    "Lengthy",
+    "Careless",
+    "Concise means brief and expressed using few words.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Choose the grammatically correct sentence.",
+    "She goes to school every day.",
+    "She go to school every day.",
+    "She going to school every day.",
+    "She gone to school every day.",
+    "The singular subject “she” takes “goes” in the simple present tense.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "The Constitution of India came into force on:",
+    "26 January 1950",
+    "15 August 1947",
+    "26 November 1949",
+    "2 October 1950",
+    "The Constitution came into force on 26 January 1950.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Which Article guarantees equality before the law and equal protection of the laws?",
+    "Article 14",
+    "Article 19",
+    "Article 21",
+    "Article 32",
+    "Article 14 guarantees equality before the law and equal protection of the laws.",
+    "medium",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "The chemical formula of water is:",
+    "H₂O",
+    "CO₂",
+    "O₂",
+    "NaCl",
+    "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Which gas is absorbed by plants during photosynthesis?",
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Hydrogen",
+    "Plants use carbon dioxide and water to produce sugars during photosynthesis.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "A person faces north and turns right. Which direction are they facing now?",
+    "East",
+    "West",
+    "South",
+    "North",
+    "A right turn from north points east.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "If all roses are flowers and some flowers fade quickly, which conclusion must follow?",
+    "All roses are flowers.",
+    "All flowers are roses.",
+    "All roses fade quickly.",
+    "No roses are flowers.",
+    "Only the first statement is directly given and must therefore follow.",
+    "medium",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Which number is a prime number?",
+    "29",
+    "21",
+    "27",
+    "33",
+    "29 has exactly two positive factors: 1 and 29.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "The square root of 1,444 is:",
+    "38",
+    "36",
+    "42",
+    "44",
+    "38 multiplied by 38 equals 1,444.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Which institution conducts elections to the Lok Sabha?",
+    "Election Commission of India",
+    "Finance Commission",
+    "Union Public Service Commission",
+    "NITI Aayog",
+    "The Election Commission of India supervises elections to Parliament and State Legislatures.",
+    "easy",
+    "SSC"
+  ],
+  [
+    "SSC",
+    "Choose the correct passive form of “The clerk submitted the report.”",
+    "The report was submitted by the clerk.",
+    "The report is submit by the clerk.",
+    "The report has submit by the clerk.",
+    "The clerk was submitted by the report.",
+    "The simple past active sentence changes to “was submitted” in the passive voice.",
+    "medium",
+    "SSC"
+  ],
+  [
+    "Banking awareness",
+    "The Reserve Bank of India began operations in:",
+    "1935",
+    "1947",
+    "1949",
+    "1955",
+    "The RBI commenced operations on 1 April 1935.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "The Reserve Bank of India was nationalised in:",
+    "1949",
+    "1935",
+    "1950",
+    "1969",
+    "The RBI was nationalised in 1949.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "The Monetary Policy Committee in India has how many members?",
+    "Six",
+    "Four",
+    "Five",
+    "Eight",
+    "The MPC has six members: three appointed by the RBI and three appointed by the Central Government.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "The policy repo rate is the rate at which:",
+    "The RBI lends short-term funds to eligible banks against securities",
+    "Banks lend to retail borrowers",
+    "The Government lends to the RBI",
+    "Customers deposit money in savings accounts",
+    "The repo rate is a key policy rate for RBI liquidity provision to eligible banks.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Cash Reserve Ratio is maintained by banks as a cash balance with:",
+    "Reserve Bank of India",
+    "SEBI",
+    "NABARD",
+    "Ministry of Finance",
+    "CRR requires banks to maintain a prescribed cash balance with the RBI.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Statutory Liquidity Ratio requires banks to maintain a prescribed share in:",
+    "Eligible liquid assets",
+    "Only foreign currency",
+    "Only equity shares",
+    "Unsecured retail loans",
+    "SLR is maintained in prescribed liquid assets such as cash, gold and approved securities under applicable rules.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "UPI is operated by which organisation?",
+    "National Payments Corporation of India",
+    "Securities and Exchange Board of India",
+    "Insurance Regulatory and Development Authority of India",
+    "NITI Aayog",
+    "NPCI operates UPI as part of India's retail payments infrastructure.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Which regulator primarily oversees India's securities market?",
+    "SEBI",
+    "RBI",
+    "IRDAI",
+    "PFRDA",
+    "SEBI is the regulator for the securities market in India.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Which institution is primarily associated with agriculture and rural development finance?",
+    "NABARD",
+    "SIDBI",
+    "EXIM Bank",
+    "SEBI",
+    "NABARD's mandate centres on agriculture and rural development.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Which institution is primarily associated with the development and financing of MSMEs?",
+    "SIDBI",
+    "NABARD",
+    "IRDAI",
+    "NPCI",
+    "SIDBI supports the growth and financing ecosystem for micro, small and medium enterprises.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "KYC in banking stands for:",
+    "Know Your Customer",
+    "Keep Your Cash",
+    "Know Your Credit",
+    "Key Yield Calculation",
+    "KYC refers to customer identification and due diligence requirements.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "A debit card transaction generally draws funds from:",
+    "The customer's linked bank account",
+    "A loan account automatically",
+    "The RBI's account",
+    "A stock exchange account",
+    "A debit card typically accesses available funds in the linked deposit account.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "A loan is generally classified as a non-performing asset when:",
+    "It meets the overdue and classification criteria in applicable prudential rules",
+    "The borrower changes address",
+    "The bank changes its name",
+    "The loan is repaid early",
+    "NPA classification follows regulatory prudential norms and depends on the type of asset and overdue status.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Which regulator is primarily responsible for the insurance sector in India?",
+    "IRDAI",
+    "SEBI",
+    "RBI",
+    "PFRDA",
+    "IRDAI regulates the insurance sector.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "The main purpose of deposit insurance is to:",
+    "Protect eligible bank depositors up to the insured limit",
+    "Guarantee profits on shares",
+    "Remove all credit risk from banks",
+    "Set the repo rate",
+    "Deposit insurance protects eligible deposits within the applicable coverage limit and conditions.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Which payment system is used for immediate interbank electronic fund transfer on a 24-hour basis?",
+    "IMPS",
+    "Cheque clearing only",
+    "Demand draft only",
+    "Cash deposit slip",
+    "IMPS is an immediate electronic funds transfer service available around the clock under its operating framework.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "GDP measures the value of:",
+    "Final goods and services produced within an economy during a period",
+    "Only exports of goods",
+    "Only government tax revenue",
+    "Only the money held by banks",
+    "GDP measures domestic production of final goods and services over a specified period.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Inflation refers to:",
+    "A sustained increase in the general price level",
+    "A fall in the money supply only",
+    "A rise in one product's price only",
+    "A reduction in government spending",
+    "Inflation is a sustained rise in the general price level, measured using defined price indices.",
+    "easy",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "The capital market mainly provides finance for:",
+    "Medium- and long-term funding",
+    "Only overnight borrowing",
+    "Only currency exchange",
+    "Only cash withdrawals",
+    "Capital markets facilitate medium- and long-term finance through debt and equity instruments.",
+    "medium",
+    "Banking"
+  ],
+  [
+    "Banking awareness",
+    "Financial inclusion broadly aims to improve access to:",
+    "Useful and affordable financial services",
+    "Only high-value corporate loans",
+    "Only foreign currency accounts",
+    "Only stock-market trading",
+    "Financial inclusion covers access to suitable payments, savings, credit, insurance and related services.",
+    "easy",
+    "Banking"
+  ]
+];
+  if (Array.isArray(window.TAD.BANK)) {
+    const knownQuestions = new Set(window.TAD.BANK.map(row => Array.isArray(row) ? String(row[0]) + "::" + String(row[1]) : ""));
+    additionalQuestions.forEach(row => {
+      const key = String(row[0]) + "::" + String(row[1]);
+      if (row.length >= 9 && !knownQuestions.has(key)) {
+        window.TAD.BANK.push(row);
+        knownQuestions.add(key);
+      }
+    });
+  }
   window.TAD.OTHER_EXAM_CONTENT_META = {
     version: 1,
-    subjects: Object.fromEntries(Object.entries(additions).map(([name, lessons]) => [name, lessons.length]))
+    subjects: Object.fromEntries(Object.entries(additions).map(([name, lessons]) => [name, lessons.length])),
+    questions: { TNPSC: 20, SSC: 20, Banking: 20 }
   };
 })();
