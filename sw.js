@@ -1,5 +1,5 @@
 /* The Aspirant's Desk service worker — resilient offline shell and Web Push. */
-var VERSION = 'desk-v84-untouched-import-rollback-and-csv-safe-report';;
+var VERSION = 'desk-v85-multi-exam-learning-packs';
 var CORE_ASSETS = [
   './', 'index.html', 'offline.html', 'manifest.webmanifest', 'config.js',
   'icon-192.png', 'icon-512.png', 'icon-512-maskable.png',
@@ -7,7 +7,7 @@ var CORE_ASSETS = [
   'assets/css/course-studio.css', 'assets/css/design-system.css', 'assets/css/dashboard-editorial.css', 'assets/css/concept-map.css', 'assets/css/press-intelligence.css',
   'assets/css/pyq-inventory.css', 'assets/css/mains-evaluation.css',
   'assets/js/pyq-inventory.js', 'assets/js/concept-map.js', 'assets/js/press-intelligence.js', 'assets/js/dashboard.js',
-  'assets/js/learning-hub.js', 'assets/js/courses.js',
+  'assets/js/learning-hub.js', 'assets/js/courses.js', 'assets/js/other-exam-content.js',
   'assets/js/course-studio.js', 'assets/js/optional-prep.js', 'assets/js/optional-guided-content.js', 'assets/js/owner-learner-workspaces.js', 'assets/js/ai-desk.js', 'assets/js/mock-exams.js', 'assets/js/question-review-dashboard.js', 'assets/js/notes-studio.js', 'assets/css/optional-prep.css', 'assets/js/mains-bank.js', 'assets/js/mains-evaluation.js', 'data/upsc/optional-syllabus.json', 'data/upsc/syllabus-tracker.json', 'data/questions/csat.json', 'data/upsc/anthropology-mains-bank.json', 'data/notes/gs-foundations.json', 'assets/css/mock-exams.css', 'assets/css/notes-studio.css', 'assets/css/learning-snapshot.css', 'assets/js/learning-snapshot.js', 'assets/js/syllabus-tracker.js', 'assets/css/weekly-planner.css', 'assets/js/weekly-planner.js'
 ];
 
