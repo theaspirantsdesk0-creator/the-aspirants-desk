@@ -120,6 +120,42 @@ try {
     }
     examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length });
   }
+  // The daily test filter must contain a usable practice set for each non-UPSC exam.
+  const otherExamQuestionAudit = await page.evaluate(() => {
+    const tags = { TNPSC: 0, SSC: 0, Banking: 0 };
+    (window.TAD?.BANK || []).forEach(row => {
+      const exam = row?.[8] || ({ TNPSC: 'TNPSC', SSC: 'SSC', 'Banking awareness': 'Banking' }[row?.[0]] || 'UPSC');
+      if (Object.prototype.hasOwnProperty.call(tags, exam)) tags[exam]++;
+    });
+    const select = document.getElementById('dtExam');
+    const summary = document.getElementById('dtBankSummary');
+    const build = document.getElementById('dtBuild');
+    const filterCounts = {};
+    if (select && summary && build) {
+      ['TNPSC', 'SSC', 'Banking'].forEach(exam => {
+        select.value = exam;
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+        const count = Number((summary.textContent.match(/^(\\d+)/) || [])[1] || 0);
+        filterCounts[exam] = { count, buildEnabled: !build.disabled };
+      });
+      select.value = '';
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    return {
+      totals: tags,
+      filterCounts,
+      disclosurePresent: Boolean(document.getElementById('dtPracticeDisclosure'))
+    };
+  });
+  if (Object.values(otherExamQuestionAudit.totals).some(count => count < 25) ||
+      ['TNPSC', 'SSC', 'Banking'].some(exam =>
+        !otherExamQuestionAudit.filterCounts[exam] ||
+        otherExamQuestionAudit.filterCounts[exam].count < 25 ||
+        !otherExamQuestionAudit.filterCounts[exam].buildEnabled) ||
+      !otherExamQuestionAudit.disclosurePresent) {
+    throw new Error('Other-exam Daily Test question-bank filters are incomplete: ' + JSON.stringify(otherExamQuestionAudit));
+  }
+
   await page.selectOption('#globalExamSelector', 'UPSC CSE');
 
   // Public practice-bank API must expose published questions only; owner tools
