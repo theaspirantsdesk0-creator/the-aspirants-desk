@@ -135,7 +135,7 @@ try {
       ['TNPSC', 'SSC', 'Banking'].forEach(exam => {
         select.value = exam;
         select.dispatchEvent(new Event('change', { bubbles: true }));
-        const count = Number((summary.textContent.match(/^(\\d+)/) || [])[1] || 0);
+        const count = Number(summary.textContent.split(" ")[0] || 0);
         filterCounts[exam] = { count, buildEnabled: !build.disabled };
       });
       select.value = '';
