@@ -1070,6 +1070,11 @@ def main() -> int:
         else:
             check(False, "Other-exam practice question data could not be located")
         if index_path.is_file():
+            for exam in ("TNPSC Group 1", "SSC CGL", "Banking PO"):
+                check(re.search(r'"' + re.escape(exam) + r'": \{ targetDate: null,', index_html) is not None,
+                      f"{exam} dashboard must not show an unverified countdown date")
+            check('diff === null ? "Check notice"' in index_html,
+                  "Exam dashboard must show a safe fallback when an official exam date is not confirmed")
             check('src="assets/js/other-exam-content.js"' in index_html,
                   "Other-exam lesson pack is not loaded by index.html")
             check(index_html.index("window.TAD=") < index_html.index('src="assets/js/other-exam-content.js"')
