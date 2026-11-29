@@ -1029,7 +1029,7 @@ def main() -> int:
     if other_exam_js_path.is_file():
         other_exam_js = other_exam_js_path.read_text(encoding="utf-8")
         run_node_check(other_exam_js, "assets/js/other-exam-content.js")
-        payload_match = re.search(r"const additions = (\\{[\\s\\S]*?\\});\\n  Object\\.entries", other_exam_js)
+        payload_match = re.search(r"const additions = (\{[\s\S]*?\});\n  Object\.entries", other_exam_js)
         if payload_match:
             try:
                 payload = json.loads(payload_match.group(1))
