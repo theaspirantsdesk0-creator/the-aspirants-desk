@@ -98,6 +98,18 @@ try {
     { exam: 'TNPSC Group 1', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
     { exam: 'SSC CGL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language'] },
     { exam: 'Banking PO', subjects: ['Quantitative Aptitude', 'Reasoning Ability', 'English Language', 'Banking Awareness', 'Financial & Economic Awareness', 'Computer Aptitude'] },
+    { exam: 'TNPSC Group 2 / 2A', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
+    { exam: 'TNPSC Group 4', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
+    { exam: 'SSC CHSL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness'] },
+    { exam: 'SSC JE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Intelligence & Reasoning', 'General Science & Physics'] },
+    { exam: 'RRB NTPC', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness'] },
+    { exam: 'RRB JE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Intelligence & Reasoning', 'General Science & Physics'] },
+    { exam: 'Banking Clerk', subjects: ['Quantitative Aptitude', 'Reasoning Ability', 'English Language', 'Banking Awareness', 'Financial & Economic Awareness', 'Computer Aptitude'] },
+    { exam: 'GATE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'Quantitative Aptitude'] },
+    { exam: 'ESE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Awareness'] },
+    { exam: 'NDA', subjects: ['Quantitative Aptitude', 'English Language', 'General Awareness', 'General Science & Physics'] },
+    { exam: 'CDS', subjects: ['Quantitative Aptitude', 'English Language', 'General Awareness', 'General Science & Physics'] },
+    { exam: 'UGC NET Paper 1', subjects: ['Teaching & Research Aptitude', 'English Language', 'General Awareness'] },
   ];
   const examPackAudit = [];
   for (const expected of examPackExpectations) {
