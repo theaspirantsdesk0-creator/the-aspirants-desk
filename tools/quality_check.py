@@ -1062,8 +1062,8 @@ def main() -> int:
                           and row[7] in {"easy", "medium", "hard"} and row[8] in expected_exams
                           for row in questions),
                       "Every other-exam practice question must have four distinct options, an answer, explanation, difficulty and exam tag")
-                check("not official UPSC PYQs" in (index_html if index_path.is_file() else "").lower()
-                      or "not verified official UPSC" in (index_html if index_path.is_file() else "").lower(),
+                check("not official upsc pyqs" in (index_html if index_path.is_file() else "").lower()
+                      or "not verified official upsc" in (index_html if index_path.is_file() else "").lower(),
                       "Daily test must clearly label the additional question bank as original practice, not official PYQs")
             except json.JSONDecodeError as exc:
                 check(False, f"Other-exam practice question data is invalid JSON: {exc}")
