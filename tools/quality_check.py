@@ -1023,6 +1023,41 @@ def main() -> int:
         check("function recordRecall" in notes_js and 'data-recall="confident"' in notes_js and 'data-recall="review"' in notes_js and "nextReviewAt" in notes_js,
               "Active recall outcomes must update topic mastery and spaced revision dates")
 
+    # Exam-specific lesson packs must load before the app builds its subject list.
+    other_exam_js_path = ROOT / "assets" / "js" / "other-exam-content.js"
+    check(other_exam_js_path.is_file(), "Other-exam lesson pack is missing")
+    if other_exam_js_path.is_file():
+        other_exam_js = other_exam_js_path.read_text(encoding="utf-8")
+        run_node_check(other_exam_js, "assets/js/other-exam-content.js")
+        payload_match = re.search(r"const additions = (\\{[\\s\\S]*?\\});\\n  Object\\.entries", other_exam_js)
+        if payload_match:
+            try:
+                payload = json.loads(payload_match.group(1))
+                expected_subjects = {
+                    "Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration",
+                    "Quantitative Aptitude", "General Intelligence & Reasoning", "English Language",
+                    "Reasoning Ability", "Banking Awareness", "Financial & Economic Awareness", "Computer Aptitude"
+                }
+                check(expected_subjects.issubset(payload), "Other-exam lesson pack is missing one or more required subjects")
+                check(all(len(payload.get(subject, [])) >= 4 for subject in expected_subjects),
+                      "Every other-exam subject must contain at least four lessons")
+                check(all(all(isinstance(row, list) and len(row) == 2 and row[0] and len(row[1]) >= 100
+                              for row in payload.get(subject, [])) for subject in expected_subjects),
+                      "Other-exam lessons must contain a title and substantive explanation")
+            except json.JSONDecodeError as exc:
+                check(False, f"Other-exam lesson data is invalid JSON: {exc}")
+        else:
+            check(False, "Other-exam lesson data payload could not be located")
+        if index_path.is_file():
+            check('src="assets/js/other-exam-content.js"' in index_html,
+                  "Other-exam lesson pack is not loaded by index.html")
+            check(index_html.index("window.TAD=") < index_html.index('src="assets/js/other-exam-content.js"')
+                  < index_html.index("const T = window.TAD"),
+                  "Other-exam lesson pack must load after TAD data and before the app initialises")
+        if sw_path.is_file():
+            check("assets/js/other-exam-content.js" in sw_source_for_mains,
+                  "Other-exam lesson pack must be available in the offline service-worker shell")
+
     review_js_path = ROOT / "assets" / "js" / "question-review-dashboard.js"
     if review_js_path.is_file():
         review_js = review_js_path.read_text(encoding="utf-8")
