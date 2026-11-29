@@ -927,8 +927,25 @@
     });
   }
   window.TAD.OTHER_EXAM_CONTENT_META = {
-    version: 1,
+    version: 2,
     subjects: Object.fromEntries(Object.entries(additions).map(([name, lessons]) => [name, lessons.length])),
+    tracks: {
+      "TNPSC Group 1": ["Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration"],
+      "TNPSC Group 2 / 2A": ["Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration"],
+      "TNPSC Group 4": ["Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration"],
+      "SSC CGL": ["Quantitative Aptitude", "General Intelligence & Reasoning", "English Language"],
+      "SSC CHSL": ["Quantitative Aptitude", "General Intelligence & Reasoning", "English Language", "General Awareness"],
+      "SSC JE Civil": ["Engineering Mathematics", "Civil Engineering Fundamentals", "General Intelligence & Reasoning", "General Science & Physics"],
+      "RRB NTPC": ["Quantitative Aptitude", "General Intelligence & Reasoning", "English Language", "General Awareness"],
+      "RRB JE Civil": ["Engineering Mathematics", "Civil Engineering Fundamentals", "General Intelligence & Reasoning", "General Science & Physics"],
+      "Banking PO": ["Quantitative Aptitude", "Reasoning Ability", "English Language", "Banking Awareness", "Financial & Economic Awareness", "Computer Aptitude"],
+      "Banking Clerk": ["Quantitative Aptitude", "Reasoning Ability", "English Language", "Banking Awareness", "Financial & Economic Awareness", "Computer Aptitude"],
+      "GATE Civil": ["Engineering Mathematics", "Civil Engineering Fundamentals", "Quantitative Aptitude"],
+      "ESE Civil": ["Engineering Mathematics", "Civil Engineering Fundamentals", "General Awareness"],
+      "NDA": ["Quantitative Aptitude", "English Language", "General Awareness", "General Science & Physics"],
+      "CDS": ["Quantitative Aptitude", "English Language", "General Awareness", "General Science & Physics"],
+      "UGC NET Paper 1": ["Teaching & Research Aptitude", "English Language", "General Awareness"]
+    },
     questions: { TNPSC: 20, SSC: 20, Banking: 20 }
   };
 })();
