@@ -4,7 +4,7 @@
       2001,
       2025
     ],
-    "publication_rule": "Only verbatim questions matched against an official UPSC paper document may be published as official PYQs. Practice and coaching questions belong in data/questions/.",
+    "publication_rule": "Verbatim, question-level source matches may be labelled official PYQ text. Where the site publishes a paraphrase instead, it must be labelled as a non-verbatim topic reference, linked to the matching official UPSC PDF, and never presented as the original question wording. Practice and coaching questions belong in data/questions/.",
     "answer_rule": "Do not invent official answer keys. Clearly distinguish editorial explanations from official keys.",
     "required_verification": [
       "verified_at",
