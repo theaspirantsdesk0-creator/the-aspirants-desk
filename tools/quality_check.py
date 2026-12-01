@@ -553,7 +553,11 @@ def main() -> int:
         for row in candidate_rows
     ), "Candidate PDF links must preserve their exact official index URL and link ID")
     source_found_rows = [row for row in inventory_rows if row.get("status") == "source_found"]
-    check(len(source_found_rows) == 81
+    verified_candidate_rows = [
+        row for row in candidate_rows if row.get("status") in {"verified", "published"}
+    ]
+    expected_source_found_count = len(discovery_documents) - len(verified_candidate_rows)
+    check(len(source_found_rows) == expected_source_found_count
           and all(row.get("candidate_source_url") and not row.get("document_url") for row in source_found_rows),
           "Source-found rows must remain index-only and must not expose an unverified direct document URL")
     check(all(

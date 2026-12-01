@@ -1,1 +1,218 @@
-[]
+[
+  {
+    "id": "a286f3b5-dc82-4a0d-b799-04cb36d433cf",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Mendelian and non-Mendelian traits",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Mendelian and non-Mendelian traits.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Opened official UPSC PDF; confirmed 2025 CSE Mains Anthropology Paper I heading and question 1(a), topic and 10 marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d7e8f1e1-6420-4a99-9cd0-61b96e1963da",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Miocene hominoid remains",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): Miocene hominoid remains and their significance in evolution.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Opened official UPSC PDF; confirmed 2025 CSE Mains Anthropology Paper I heading and question 2(a), topic and 20 marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "818f3764-ff5c-43ab-a6e7-948848240c1d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Pedigree and genealogical analyses",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Comparison, history and anthropological applications of pedigree and genealogical analyses.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Opened official UPSC PDF; confirmed 2025 CSE Mains Anthropology Paper I heading and question 3(c), topic and 15 marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "5f5b74e1-8969-4b58-821e-9a5be213d77c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Mousterian tool tradition",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Mousterian tool tradition, culture and makers.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Opened official UPSC PDF; confirmed 2025 CSE Mains Anthropology Paper I heading and question 4(b), topic and 15 marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "136a1c3f-84bf-4ea5-bd05-0bbfecabda1d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Mitochondrial DNA and human evolution",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): Mitochondrial DNA and human evolution.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Opened official UPSC PDF; confirmed 2025 CSE Mains Anthropology Paper I heading and question 5(d), topic and 10 marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7bdf995f-4d0b-4586-bf7d-dd8d6e27afa8",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Palaeolithic cultures",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Soanian cultural tradition.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Inspected official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, page 2. Confirmed paper heading, year, paper, question number, English wording and marks. Displayed website text is an editorial topic reference, not a verbatim reproduction; consult the linked official PDF for exact wording."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c5e3f4aa-08df-4249-a7de-bbf04b0bf817",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Siwalik fossil record",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): Palaeoanthropological significance of the Siwaliks, including subdivisions, fossil primate fauna and major fossil localities.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Inspected official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, page 2. Confirmed paper heading, year, paper, question number, English wording and marks. Displayed website text is an editorial topic reference, not a verbatim reproduction; consult the linked official PDF for exact wording."
+    },
+    "status": "published"
+  },
+  {
+    "id": "efcd54c6-6f8f-4ca3-8bf7-82cf17eb3590",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Upper Palaeolithic in India",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Distinctive features and geographical distribution of the Upper Palaeolithic in India.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Inspected official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, page 2. Confirmed paper heading, year, paper, question number, English wording and marks. Displayed website text is an editorial topic reference, not a verbatim reproduction; consult the linked official PDF for exact wording."
+    },
+    "status": "published"
+  },
+  {
+    "id": "60e38d43-4f05-4c92-a9f6-70605da9132d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "Anthropology",
+    "topic": "Caste mobility",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Types of caste mobility in India and the factors contributing to it.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Inspected official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, page 3. Confirmed paper heading, year, paper, question number, English wording and marks. Displayed website text is an editorial topic reference, not a verbatim reproduction; consult the linked official PDF for exact wording."
+    },
+    "status": "published"
+  }
+]

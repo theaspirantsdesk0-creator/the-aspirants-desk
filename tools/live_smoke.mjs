@@ -432,7 +432,9 @@ try {
     );
     const invalidQuestions = (Array.isArray(questions) ? questions : []).filter(row =>
       !row || row.status !== 'published' || row.verification?.status !== 'verified' ||
-      !row.question || !official(row.source?.document_url)
+      !row.question || !String(row.question_number || '').trim() ||
+      !row.verification?.verified_at || !row.verification?.method ||
+      !row.source?.id || !official(row.source?.document_url)
     );
     return {
       manifestCount: docs.length,
@@ -447,6 +449,9 @@ try {
       unmatchedCandidates: unmatchedCandidates.length,
       trackerSourceFoundCount: rows.filter(row => row.status === 'source_found').length,
       trackerCandidateCount: rows.filter(row => !!row.candidate_source_id).length,
+      expectedTrackerSourceFoundCount: candidates.length - rows.filter(row =>
+        !!row.candidate_source_id && ['verified', 'published'].includes(row.status)
+      ).length,
       invalidSourceFoundRows: invalidSourceFoundRows.length,
       questionRows: Array.isArray(questions) ? questions.length : -1,
       invalidQuestions: invalidQuestions.length,
@@ -458,8 +463,9 @@ try {
       pyqAudit.sourceDiscoveryCount !== 91 ||
       pyqAudit.sourceDiscoveryUniqueIds !== pyqAudit.sourceDiscoveryCount ||
       pyqAudit.invalidCandidates || pyqAudit.unmatchedCandidates ||
-      pyqAudit.trackerSourceFoundCount !== 81 ||
-      pyqAudit.trackerCandidateCount !== 91 ||
+      pyqAudit.trackerSourceFoundCount !== pyqAudit.expectedTrackerSourceFoundCount ||
+      pyqAudit.trackerCandidateCount !== pyqAudit.sourceDiscoveryCount ||
+      pyqAudit.questionRows < 1 ||
       pyqAudit.invalidSourceFoundRows ||
       pyqAudit.invalidQuestions) {
     throw new Error('Published PYQ provenance audit failed: ' + JSON.stringify(pyqAudit));
