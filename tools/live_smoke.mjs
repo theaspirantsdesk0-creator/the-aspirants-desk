@@ -454,6 +454,11 @@ try {
       ).length,
       invalidSourceFoundRows: invalidSourceFoundRows.length,
       questionRows: Array.isArray(questions) ? questions.length : -1,
+      documentCategoryCounts: docs.reduce((counts, doc) => {
+        const category = String(doc.category || 'Uncategorised');
+        counts[category] = (counts[category] || 0) + 1;
+        return counts;
+      }, {}),
       invalidQuestions: invalidQuestions.length,
     };
   });
@@ -548,7 +553,11 @@ try {
   if (await verifiedDocCards.count() !== allDocumentCards) throw new Error('Clearing the verified PDF search did not restore all documents');
   await page.locator('#verifiedPyqCategory').selectOption('Optional');
   const optionalDocumentCount = await verifiedDocCards.count();
-  if (optionalDocumentCount !== 5) throw new Error('Verified PDF category filter returned an unexpected Optional count: ' + optionalDocumentCount);
+  const expectedOptionalDocumentCount = pyqAudit.documentCategoryCounts.Optional || 0;
+  if (optionalDocumentCount !== expectedOptionalDocumentCount || optionalDocumentCount < 1) {
+    throw new Error('Verified PDF category filter did not match the manifest Optional count: ' +
+      optionalDocumentCount + ' vs ' + expectedOptionalDocumentCount);
+  }
   await page.locator('#verifiedPyqCategory').selectOption('ALL');
   await page.locator('#verifiedPyqSearch').fill('no-such-upsc-paper-xyz');
   if (await verifiedDocCards.count() !== 0) throw new Error('Verified PDF search should return zero cards for a no-match query');
