@@ -40,7 +40,8 @@
 - Official source found but not verified: 80.
 - Not checked: 2,466.
 - The document catalogue's `published_entries=0` is a document-inventory status count; it is not the Supabase question publication count.
-- Static `data/pyq/questions.json` remains an empty fallback array. The live archive code queries Supabase first and uses the static file as fallback. This is intentional, not evidence that the live question bank is empty.
+- Static `data/pyq/questions.json` now mirrors the nine verified Supabase records as a resilient fallback. Each is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
+- The inventory was regenerated from `coverage.json`, `2025-source-discovery.json`, and `verified-documents.json`; it reconciles to 29 verified, 80 source-found, and 2,466 not checked.
 
 ## Current question database
 - Total records: 9.
@@ -50,8 +51,8 @@
 - All nine are 2025 Anthropology topic references, not verbatim reproductions.
 
 ## Validation limits
-- GitHub commit combined-status query returned no status checks; no green CI result is claimed.
-- The live GitHub Pages URL could not be fetched by the current web verification service. Database publication and GitHub commits are confirmed; browser-level live rendering/deployment remains unverified.
+- The latest pre-fix GitHub Pages deployment check succeeded, but the quality workflow and live browser smoke test failed on stale inventory reconciliation expectations. This change updates the generator snapshot and derives the source-found count from the actual source-discovery manifest; the PR checks must pass before this repair is considered complete.
+- A green result from the new CI run and browser-level live rendering are not claimed until GitHub Actions reports them.
 - The 2024 CSAT paper PDF and official key could not be opened by the current retrieval service in this run, so no question-level CSAT import was made.
 
 ## Remaining work — not marked complete
