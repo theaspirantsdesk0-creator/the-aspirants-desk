@@ -120,13 +120,12 @@
       badge.textContent=labels[item.status]||"Unknown status";td.append(badge);tr.append(td);
       addSourceCell(tr,item);host.append(tr);
     });
-    const verified=rows.filter(x=>["verified","published"].includes(x.status)).length;
-    const published=rows.filter(x=>x.status==="published").length;
+    const verified=rows.filter(x=>x.status==="verified").length;
     const found=rows.filter(x=>x.status==="source_found").length;
     const unchecked=rows.filter(x=>x.status==="not_checked").length;
     controls.total.textContent=rows.length.toLocaleString()+" planned paper records";
     controls.summary.replaceChildren();
-    [[verified,"Verified"],[published,"Published questions"],[found,"Source found · pending checks"],[unchecked,"Not checked"]].forEach(([count,label])=>{
+    [[verified,"Verified official papers"],[found,"Official source found · pending checks"],[unchecked,"Not checked"]].forEach(([count,label])=>{
       const card=document.createElement("span"),strong=document.createElement("b"),small=document.createElement("small");
       strong.textContent=Number(count).toLocaleString();small.textContent=label;card.append(strong,small);controls.summary.append(card);
     });
