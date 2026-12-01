@@ -20,8 +20,8 @@
   ],
   "inventory_summary": {
     "planned_entries": 2575,
-    "verified_entries": 28,
-    "source_found_entries": 81,
+    "verified_entries": 29,
+    "source_found_entries": 80,
     "published_entries": 0,
     "not_checked_entries": 2466
   },
@@ -3455,13 +3455,17 @@
       "paper": "Optional Paper I",
       "optional_subject": "Anthropology",
       "optional_category": "optional",
-      "status": "source_found",
+      "status": "verified",
       "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER%20I-QP-CSM-25-010925.pdf",
       "candidate_source_id": "cse-2025-mains-optional-anthropology-paper-i",
       "source_index_link_id": 187,
       "source_index_label": "Anthropology Paper I",
       "source_discovered_at": "2026-11-29",
-      "source_discovery_note": ""
+      "source_discovery_note": "",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf",
+      "document_title": "Civil Services (Main) Examination, 2025 — Anthropology Paper I",
+      "verified_at": "2026-12-01",
+      "verification_method": "Opened official UPSC-hosted PDF. Page 1 confirms Civil Services (Main) Examination 2025, Anthropology Paper I, 3 hours and 250 marks; English question text and question numbers were available in the PDF transcription."
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-anthropology",
