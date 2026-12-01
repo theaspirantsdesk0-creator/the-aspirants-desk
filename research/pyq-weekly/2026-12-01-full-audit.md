@@ -33,6 +33,13 @@
 - Question-level transcription and official answer-key mapping are not complete. No CSAT question records were inserted.
 - Report: `research/pyq-weekly/2026-12-01-csat-2024-gs2.md`.
 
+### 6. 2025 Mains Essay, GS Paper I and GS Paper II batch
+- Manually reviewed the official UPSC-hosted 2025 Essay paper (printed page 2), General Studies Paper I (printed pages 2–4), and General Studies Paper II (printed pages 2–4).
+- Added eight Essay topic references, twenty GS I topic references, and twenty GS II topic references.
+- Each record has its verified question number, marks, official PDF source, verification timestamp and method.
+- All 48 stored descriptions are labelled “Topic reference only (not verbatim)”; no original question wording or answer key was reproduced.
+- Database total after import: 57 records — all source-verified and published. The static fallback is being synchronised with the same 57 IDs.
+
 ## Current repository inventory
 
 - Planned paper records: 2,575.
@@ -40,28 +47,28 @@
 - Official source found but not verified: 80.
 - Not checked: 2,466.
 - The document catalogue's `published_entries=0` is a document-inventory status count; it is not the Supabase question publication count.
-- Static `data/pyq/questions.json` now mirrors the nine verified Supabase records as a resilient fallback. Each is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
+- Static `data/pyq/questions.json` now mirrors all 57 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
 - The inventory was regenerated from `coverage.json`, `2025-source-discovery.json`, and `verified-documents.json`; it reconciles to 29 verified, 80 source-found, and 2,466 not checked.
 
 ## Current question database
-- Total records: 9.
-- Source-verified: 9.
-- Published: 9.
-- Unverified test rows: 0.
-- All nine are 2025 Anthropology topic references, not verbatim reproductions.
+- Total records: 57.
+- Source-verified: 57.
+- Published: 57.
+- Unverified or test rows: 0.
+- Breakdown: Anthropology Papers I–II = 9; Essay = 8; General Studies Paper I = 20; General Studies Paper II = 20.
+- All 57 are non-verbatim topic references with question numbers and official UPSC PDF links; no answer key is included.
 
 ## Validation limits
-- The latest pre-fix GitHub Pages deployment check succeeded, but the quality workflow and live browser smoke test failed on stale inventory reconciliation expectations. This change updates the generator snapshot and derives the source-found count from the actual source-discovery manifest; the PR checks must pass before this repair is considered complete.
-- A green result from the new CI run and browser-level live rendering are not claimed until GitHub Actions reports them.
+- The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II addition is being mirrored into the static fallback in this follow-up change; this batch still requires its own post-merge checks.
 - The 2024 CSAT paper PDF and official key could not be opened by the current retrieval service in this run, so no question-level CSAT import was made.
 
 ## Remaining work — not marked complete
 1. 2024 CSAT Q1–10 exact transcription and official key verification.
 2. 2024 Prelims GS I Q1–10 exact transcription and official key verification.
 3. More question references from 2025 Anthropology Papers I and II.
-4. 2025 Essay and GS I–IV question-level imports.
+4. 2025 GS Paper III and GS Paper IV question-topic verification and import.
 5. Remaining 2025 optional papers and literature optionals.
-6. Full 2001–2025 archive research across Prelims, Mains and optional papers.
-7. Browser-level live deployment and filter verification.
+6. 2024 CSAT and Prelims GS I question-level transcription/official-key verification.
+7. Historical coverage from 2001–2023 across Prelims, Mains and optional papers.
 
 No unverified question or guessed answer was published.
