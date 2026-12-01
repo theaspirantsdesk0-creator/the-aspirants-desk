@@ -477,6 +477,23 @@
         "verified_at": "2026-11-25",
         "method": "Official UPSC-hosted PDF result; its heading identifies CS (P) Exam 2020, General Studies Paper II, and the instructions state that the booklet contains 80 questions."
       }
+    },
+    {
+      "id": "cse-mains-2025-anthropology-paper-i",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Anthropology",
+      "paper": "Paper I",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Anthropology Paper I",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf",
+      "source": "UPSC official PDF",
+      "verification": {
+        "verified_at": "2026-12-01",
+        "method": "Opened official UPSC-hosted PDF. Page 1 confirms exam, year, Anthropology Paper I, 3 hours and 250 marks."
+      }
     }
   ]
 }
