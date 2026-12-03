@@ -524,6 +524,35 @@ def main() -> int:
     invalid_pyq = [{"id": "fake", "year": 2025, "status": "published", "question": "Invented sample question", "source": {}, "verification": {}}]
     check(bool(validate_records(invalid_pyq, pyq_manifest)),
           "PYQ validator must reject records without official source and verification metadata")
+    # Optional Paper I/II identifiers repeat across subjects; they must be scoped
+    # by optional_subject, while duplicates within one optional remain rejected.
+    optional_fixture = [
+        {
+            "id": "optional-anthropology-q1a", "exam": "Civil Services Examination",
+            "stage": "Mains", "paper": "Optional Paper I", "year": 2025,
+            "subject": "Anthropology", "optional_subject": "Anthropology",
+            "question_number": "1(a)", "question": "Topic reference only: Anthropology fixture.",
+            "source": {"id": "upsc-question-paper-archive", "document_url": "https://www.upsc.gov.in/examinations/previous-question-papers"},
+            "verification": {"status": "verified", "verified_at": "2026-12-03", "method": "Quality-check fixture."},
+            "status": "published"
+        },
+        {
+            "id": "optional-psir-q1a", "exam": "Civil Services Examination",
+            "stage": "Mains", "paper": "Optional Paper I", "year": 2025,
+            "subject": "Political Science and International Relations",
+            "optional_subject": "Political Science and International Relations",
+            "question_number": "1(a)", "question": "Topic reference only: PSIR fixture.",
+            "source": {"id": "upsc-question-paper-archive", "document_url": "https://www.upsc.gov.in/examinations/previous-question-papers"},
+            "verification": {"status": "verified", "verified_at": "2026-12-03", "method": "Quality-check fixture."},
+            "status": "published"
+        }
+    ]
+    check(validate_records(optional_fixture, pyq_manifest) == [],
+          "Different optional subjects may reuse question numbers in Optional Paper I/II")
+    duplicate_optional = optional_fixture + [{**optional_fixture[0], "id": "optional-anthropology-q1a-copy"}]
+    check(any("duplicate year/stage/paper/question number" in error
+              for error in validate_records(duplicate_optional, pyq_manifest)),
+          "Duplicate question numbers within the same optional subject must still be rejected")
 
     # Official PYQ coverage reports counts only; zero records must never be labelled complete.
     coverage_data = json.loads((ROOT / "data/pyq/coverage.json").read_text(encoding="utf-8"))
