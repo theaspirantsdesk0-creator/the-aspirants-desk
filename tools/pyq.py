@@ -49,7 +49,15 @@ def validate_records(records, source_manifest):
         if isinstance(question_number, bool) or not isinstance(question_number, (int, str)) or not str(question_number).strip():
             errors.append(f"{label}: question_number must be a non-empty integer or string")
 
-        position = (year, item.get("stage"), item.get("paper"), str(question_number))
+        paper = item.get("paper")
+        # Optional Paper I/II is shared by many subjects. The question number
+        # is unique only within that optional subject, not across all optionals.
+        optional_scope = (
+            (item.get("optional_subject") or item.get("subject") or "")
+            if paper in {"Optional Paper I", "Optional Paper II"}
+            else ""
+        )
+        position = (year, item.get("stage"), paper, optional_scope, str(question_number))
         if all(value not in (None, "") for value in position):
             if position in paper_positions:
                 errors.append(f"{label}: duplicate year/stage/paper/question number {position}")
