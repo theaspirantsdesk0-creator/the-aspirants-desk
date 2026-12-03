@@ -99,7 +99,7 @@ try {
     const notes = window.TAD?.NOTES || {};
     const expected = subjects.reduce((sum, subject) => sum + (Array.isArray(notes[subject]) ? notes[subject].length : 0), 0);
     const text = document.getElementById('kpiRead')?.textContent || '';
-    const displayed = Number(text.match(/\\/\\s*(\\d+)/)?.[1] || -1);
+    const displayed = Number(text.match(/\/\s*(\d+)/)?.[1] || -1);
     return {
       exam: document.getElementById('globalExamSelector')?.value || '',
       expected, displayed,
@@ -163,7 +163,7 @@ try {
         trackerTitle: document.getElementById('tadSyllabusTrackerTitle')?.textContent || ''
       };
     }, expected.subjects);
-    const displayedChapterCount = Number(audit.chapterCounter.match(/\\/\\s*(\\d+)/)?.[1] || -1);
+    const displayedChapterCount = Number(audit.chapterCounter.match(/\/\s*(\d+)/)?.[1] || -1);
     if (!audit.packLoaded || audit.countdownText !== 'Check notice' || audit.missingFolders.length || audit.weakLessonData.length ||
         Object.values(audit.declaredCounts).some(count => count < 4) ||
         audit.selectedExam !== expected.exam || audit.expectedChapterCount < 1 ||
