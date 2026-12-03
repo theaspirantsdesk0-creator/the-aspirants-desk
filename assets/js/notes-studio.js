@@ -41,12 +41,12 @@ function makeExamPack(exam){
   rows.forEach((row,index)=>{
    if(!Array.isArray(row)||row.length<2)return;
    const title=String(row[0]||"Study topic"),body=String(row[1]||"");
-   const paragraphs=body.split(/\\n\\s*\\n/).map(part=>part.trim()).filter(Boolean);
+   const paragraphs=body.split(/\n\s*\n/).map(part=>part.trim()).filter(Boolean);
    chapters.push({
     id:"exam-"+slug(exam)+"-"+slug(subject)+"-"+index,
-    subject,title,summary:(paragraphs[0]||body).replace(/\\s+/g," ").slice(0,240),
+    subject,title,summary:(paragraphs[0]||body).replace(/\s+/g," ").slice(0,240),
     paper:subject,level:"Foundation",minutes:10,
-    sections:paragraphs.map((part,i)=>({heading:i===0?"Core explanation":"Further detail",body:part.split("\\n").map(line=>line.trim()).filter(Boolean)})),
+    sections:paragraphs.map((part,i)=>({heading:i===0?"Core explanation":"Further detail",body:part.split("\n").map(line=>line.trim()).filter(Boolean)})),
     tamil:"",prelims:[],mains:[],recall:[]
    });
   });
@@ -82,7 +82,6 @@ async function loadPack(){
   }
  }catch(err){$("#nsChapterGrid").textContent="Could not load notes: "+err.message}
 }
-document.getElementById("globalExamSelector")?.addEventListener("change",loadPack);
 window.addEventListener("tad:examChanged",event=>loadPack(event?.detail?.exam));
 
 renderVault();
