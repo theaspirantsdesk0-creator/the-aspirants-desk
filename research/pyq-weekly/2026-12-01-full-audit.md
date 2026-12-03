@@ -40,6 +40,14 @@
 - All 48 stored descriptions are labelled “Topic reference only (not verbatim)”; no original question wording or answer key was reproduced.
 - Database total after import: 57 records — all source-verified and published. The static fallback is being synchronised with the same 57 IDs.
 
+### 7. 2025 Mains General Studies Papers III and IV
+- Reviewed the official UPSC question-paper PDFs, including their instruction pages and question pages across the full paper.
+- Added 20 General Studies Paper III topic references and 12 General Studies Paper IV topic references.
+- Each record includes question number, marks, an official UPSC PDF URL and a verification method.
+- Wording is explicitly labelled as non-verbatim topic reference; no question text or answers are represented as verbatim official material.
+- The GS III and GS IV URLs were standardised to the direct official archive links. GS IV Q3's summary was refined to reflect the three quotations' themes.
+- Supabase now contains 89 published and source-verified records; this batch synchronises the static fallback to the same 89 IDs.
+
 ## Current repository inventory
 
 - Planned paper records: 2,575.
@@ -47,28 +55,27 @@
 - Official source found but not verified: 80.
 - Not checked: 2,466.
 - The document catalogue's `published_entries=0` is a document-inventory status count; it is not the Supabase question publication count.
-- Static `data/pyq/questions.json` now mirrors all 57 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
+- Static `data/pyq/questions.json` now mirrors all 89 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
 - The inventory was regenerated from `coverage.json`, `2025-source-discovery.json`, and `verified-documents.json`; it reconciles to 29 verified, 80 source-found, and 2,466 not checked.
 
 ## Current question database
-- Total records: 57.
-- Source-verified: 57.
-- Published: 57.
+- Total records: 89.
+- Source-verified: 89.
+- Published: 89.
 - Unverified or test rows: 0.
-- Breakdown: Anthropology Papers I–II = 9; Essay = 8; General Studies Paper I = 20; General Studies Paper II = 20.
-- All 57 are non-verbatim topic references with question numbers and official UPSC PDF links; no answer key is included.
+- Breakdown: Anthropology Papers I–II = 9; Essay = 8; General Studies Paper I = 20; General Studies Paper II = 20; General Studies Paper III = 20; General Studies Paper IV = 12.
+- All 89 are non-verbatim topic references with question numbers and official UPSC PDF links; no answer key is included.
 
 ## Validation limits
-- The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II addition is being mirrored into the static fallback in this follow-up change; this batch still requires its own post-merge checks.
+- The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II and 32-record GS III/IV additions are mirrored into the static fallback in follow-up changes; each follow-up requires its own post-merge checks.
 - The 2024 CSAT paper PDF and official key could not be opened by the current retrieval service in this run, so no question-level CSAT import was made.
 
 ## Remaining work — not marked complete
 1. 2024 CSAT Q1–10 exact transcription and official key verification.
 2. 2024 Prelims GS I Q1–10 exact transcription and official key verification.
 3. More question references from 2025 Anthropology Papers I and II.
-4. 2025 GS Paper III and GS Paper IV question-topic verification and import.
-5. Remaining 2025 optional papers and literature optionals.
-6. 2024 CSAT and Prelims GS I question-level transcription/official-key verification.
-7. Historical coverage from 2001–2023 across Prelims, Mains and optional papers.
+4. Remaining 2025 optional papers and literature optionals.
+5. 2024 CSAT and Prelims GS I question-level topic verification; official answer-key mapping remains a separate step.
+6. Historical coverage from 2001–2023 across Prelims, Mains and optional papers.
 
 No unverified question or guessed answer was published.
