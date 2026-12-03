@@ -92,8 +92,30 @@ try {
       JSON.stringify(learnerFeatureAudit));
   }
 
-  // Exam switching must expose the new subject folders and substantive lessons.
-  await page.selectOption('#globalExamSelector', 'UPSC CSE');
+  // Exam switching must expose the correct subject content and keep every chapter total exam-scoped.
+  await page.waitForFunction(() => window.TAD_NOTE_PACK?.exam === 'UPSC CSE');
+  const upscChapterAudit = await page.evaluate(() => {
+    const subjects = window.TAD_GET_EXAM_SUBJECTS?.() || [];
+    const notes = window.TAD?.NOTES || {};
+    const expected = subjects.reduce((sum, subject) => sum + (Array.isArray(notes[subject]) ? notes[subject].length : 0), 0);
+    const text = document.getElementById('kpiRead')?.textContent || '';
+    const displayed = Number(text.match(/\\/\\s*(\\d+)/)?.[1] || -1);
+    return {
+      exam: document.getElementById('globalExamSelector')?.value || '',
+      expected, displayed,
+      notePackExam: window.TAD_NOTE_PACK?.exam || '',
+      snapshotTitle: document.getElementById('tadSnapshotTitle')?.textContent || '',
+      trackerTitle: document.getElementById('tadSyllabusTrackerTitle')?.textContent || '',
+      wholeSiteTotal: Object.values(notes).reduce((sum, rows) => sum + (Array.isArray(rows) ? rows.length : 0), 0)
+    };
+  });
+  if (upscChapterAudit.exam !== 'UPSC CSE' || upscChapterAudit.expected < 1 ||
+      upscChapterAudit.displayed !== upscChapterAudit.expected || upscChapterAudit.displayed >= 300 ||
+      upscChapterAudit.notePackExam !== 'UPSC CSE' ||
+      !upscChapterAudit.snapshotTitle.includes('UPSC CSE') ||
+      !upscChapterAudit.trackerTitle.includes('UPSC')) {
+    throw new Error('UPSC chapter counter or learning workspace is not exam-scoped: ' + JSON.stringify(upscChapterAudit));
+  }
   const examPackExpectations = [
     { exam: 'TNPSC Group 1', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
     { exam: 'SSC CGL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language'] },
@@ -114,6 +136,11 @@ try {
   const examPackAudit = [];
   for (const expected of examPackExpectations) {
     await page.selectOption('#globalExamSelector', expected.exam);
+    await page.waitForFunction((exam) =>
+      window.TAD_NOTE_PACK?.exam === exam &&
+      document.getElementById('tadSnapshotTitle')?.textContent?.includes(exam),
+      expected.exam
+    );
     const audit = await page.evaluate((subjects) => {
       const pack = window.TAD?.OTHER_EXAM_CONTENT_META?.subjects || {};
       const notes = window.TAD?.NOTES || {};
@@ -124,12 +151,26 @@ try {
         missingFolders: subjects.filter(subject => !folders.includes(subject)),
         weakLessonData: subjects.filter(subject => !Array.isArray(notes[subject]) || notes[subject].length < 4 ||
           notes[subject].some(row => !Array.isArray(row) || row.length !== 2 || String(row[1] || '').length < 100)),
-        declaredCounts: Object.fromEntries(subjects.map(subject => [subject, pack[subject] || 0]))
+        declaredCounts: Object.fromEntries(subjects.map(subject => [subject, pack[subject] || 0])),
+        selectedExam: document.getElementById('globalExamSelector')?.value || '',
+        selectedSubjects: window.TAD_GET_EXAM_SUBJECTS?.() || [],
+        expectedChapterCount: (window.TAD_GET_EXAM_SUBJECTS?.() || []).reduce((sum, subject) =>
+          sum + (Array.isArray(notes[subject]) ? notes[subject].length : 0), 0),
+        chapterCounter: document.getElementById('kpiRead')?.textContent || '',
+        notePackExam: window.TAD_NOTE_PACK?.exam || '',
+        notePackChapterCount: window.TAD_NOTE_PACK?.chapters?.length || 0,
+        snapshotTitle: document.getElementById('tadSnapshotTitle')?.textContent || '',
+        trackerTitle: document.getElementById('tadSyllabusTrackerTitle')?.textContent || ''
       };
     }, expected.subjects);
+    const displayedChapterCount = Number(audit.chapterCounter.match(/\\/\\s*(\\d+)/)?.[1] || -1);
     if (!audit.packLoaded || audit.countdownText !== 'Check notice' || audit.missingFolders.length || audit.weakLessonData.length ||
-        Object.values(audit.declaredCounts).some(count => count < 4)) {
-      throw new Error('Other-exam workspace did not load its subjects for ' + expected.exam + ': ' + JSON.stringify(audit));
+        Object.values(audit.declaredCounts).some(count => count < 4) ||
+        audit.selectedExam !== expected.exam || audit.expectedChapterCount < 1 ||
+        displayedChapterCount !== audit.expectedChapterCount ||
+        audit.notePackExam !== expected.exam || audit.notePackChapterCount !== audit.expectedChapterCount ||
+        !audit.snapshotTitle.includes(expected.exam) || !audit.trackerTitle.includes(expected.exam)) {
+      throw new Error('Other-exam workspace or chapter totals are not scoped to ' + expected.exam + ': ' + JSON.stringify(audit));
     }
     examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length });
   }
