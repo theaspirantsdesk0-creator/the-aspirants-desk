@@ -2134,5 +2134,581 @@
       "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
     },
     "status": "published"
+  },
+  {
+    "id": "fd84acd5-7902-4562-9d3c-27bbccdbded1",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Caste and political power",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Caste dominance, factionalism and their relationship with political power in India.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "42618943-f25e-4f00-ba06-45b8aded2dda",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Regionalism and autonomy",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Regionalism and autonomy as themes in India's political and social organisation.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "858ec571-46e7-465c-86ce-a10dfbb45fa7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Anthropological thought",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Verrier Elwin's anthropological thought and its relevance to Arunachal Pradesh.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "72160e73-312c-46cc-84aa-a824e141c519",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Little and Great Traditions",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): The features of Little and Great Traditions and the ways they interact.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "de194db6-fd84-41f7-9784-54010cfd7bd6",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Indian population classification",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): S. S. Sarkar's classification of Indian populations and its comparison with Risley's scheme.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "fdec2185-9237-41ea-8c8b-1c70d3c95385",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Religion and tribal society",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): The influence of Christianity on Scheduled Tribe societies in North-East India.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "3a8a6a75-00cc-47d7-89ce-eb34bc8bbcf0",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Tribal health",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Environmental and biocultural determinants of health among India's tribal communities.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "5606b475-22c9-4c88-a3a8-0106cd718cb3",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Indian anthropologists",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Contributions of B. S. Guha, Iravati Karve and S. R. K. Chopra to Indian anthropology.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "3499f7fc-f69b-4e05-9b08-bc0c2f368cf7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Population growth",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Demographic and social factors that influence population growth in India.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f5c6b7ac-4b06-4221-a1c3-bcbfcf3d65c7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Scheduled Tribe identification",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): The Scheduled Tribe concept and limitations of administrative criteria used to identify communities.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c4716ba8-2024-45e7-a374-72a02ea15abc",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Tribal change",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): Effects of urbanisation and industrialisation on tribal communities in India.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c4fc5a9f-a0d8-46bf-ad4c-953c0403da8a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Human evolution",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): The taxonomic standing of Ramapithecus in light of the Ramapithecus–Sivapithecus debate.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "414bc947-4c20-4dac-9148-7279c5b7ca78",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Tribalism",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): The distinction between tribalism and pseudotribalism.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6ac5c7dd-7960-41af-ba8e-462d8a158b45",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Social organisation",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): The Varnaashrama framework and its contemporary relevance.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "006d295d-d08f-4907-846b-d4152e3d427f",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Archaeology and trade",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): The Lothal dockyard and its significance for historical international trade.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "cc11e8f3-6088-4832-b20f-b80fe56d43d0",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Village and civilisation",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): The village as a designed social institution reflecting foundational values of Indian civilisation, and the thinker associated with this view.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4f5d0f95-369a-4e51-b815-bf81ba336c99",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "NGOs and development",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): NGOs and their role in the socioeconomic and political development of disadvantaged groups and in coordinating stakeholders.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "80c1f68d-a6d3-401a-95a3-96a40166c62d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "OBC classification",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): The history and methods used to prepare Other Backward Classes lists at State and national levels.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "fcc9b33a-f061-4fda-8bd5-d4ec5481ab14",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Tribal development",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Current limitations in tribal development and ways anthropological knowledge can contribute to improving development processes.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2e99a771-b9bc-467c-967c-67bf2e352fa3",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Ethnic conflict",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): The rise of ethnic conflicts in India and possible remedial approaches.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "311f63af-04f2-4d84-a6f4-1485d2f79318",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Nation-state and indigenous societies",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): The concept of the nation-state and its effects on indigenous communities.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "010cc73a-4549-4e56-a173-7a64cd73fb31",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Nilgiri tribal relations",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): Traditional socioeconomic interdependence among the Toda, Kota, Kurumba and Irula communities of the Nilgiri Hills and changes in those relationships.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "fedc75b8-cd2d-4b1c-a8b1-3da747cae894",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Minorities",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): The meaning of minority and patterns of linguistic and religious minorities in India.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7364998e-22d7-4287-a4d6-a66ba3c8995a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "PVTGs",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): Criteria for identifying Particularly Vulnerable Tribal Groups, their current status, official naming and distribution.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/ANTHROPOLOGY-PAPER-II-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
   }
 ]
