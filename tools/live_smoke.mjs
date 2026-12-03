@@ -158,6 +158,7 @@ try {
         expectedChapterCount: (window.TAD_GET_EXAM_SUBJECTS?.() || []).reduce((sum, subject) =>
           sum + (Array.isArray(notes[subject]) ? notes[subject].length : 0), 0),
         chapterCounter: document.getElementById('kpiRead')?.textContent || '',
+        sidebarChapterCount: Number(document.getElementById('chapterNoteCount')?.textContent || 0),
         notePackExam: window.TAD_NOTE_PACK?.exam || '',
         notePackChapterCount: window.TAD_NOTE_PACK?.chapters?.length || 0,
         snapshotTitle: document.getElementById('tadSnapshotTitle')?.textContent || '',
@@ -171,11 +172,15 @@ try {
         Object.values(audit.declaredCounts).some(count => count < 4) ||
         audit.selectedExam !== expected.exam || audit.expectedChapterCount < 1 || audit.expectedChapterCount >= 300 ||
         displayedChapterCount !== audit.expectedChapterCount ||
+        audit.sidebarChapterCount !== audit.expectedChapterCount ||
         audit.notePackExam !== expected.exam || audit.notePackChapterCount !== audit.expectedChapterCount ||
         !audit.snapshotTitle.includes(expected.exam) || !audit.trackerTitle.includes(expected.exam)) {
       throw new Error('Other-exam workspace or chapter totals are not scoped to ' + expected.exam + ': ' + JSON.stringify(audit));
     }
-    examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length });
+    examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length, chapters: displayedChapterCount });
+  }
+  if (new Set(examPackAudit.map(item => item.chapters)).size < 8) {
+    throw new Error('Chapter counts must vary across selected examination profiles: ' + JSON.stringify(examPackAudit));
   }
   // The daily test filter must contain a usable practice set for each non-UPSC exam.
   const otherExamQuestionAudit = await page.evaluate(() => {
