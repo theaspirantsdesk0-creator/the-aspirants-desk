@@ -31,6 +31,58 @@ if(e.target.id==="nsCapture"){const h=document.querySelector("#ngrid .nbody");ed
 if(e.target.id==="nsExport"){const md=["# My Aspirant's Desk Notebook","",...notes.flatMap(n=>["## "+n.title,"","Subject: "+n.subject+" | "+n.type,"",n.body,""])].join("\n"),url=URL.createObjectURL(new Blob([md],{type:"text/markdown"})),a=document.createElement("a");a.href=url;a.download="aspirants-desk-notebook.md";a.click();URL.revokeObjectURL(url)}
 });
 $("#nsSave").addEventListener("click",()=>{const title=$("#nsTitle").value.trim(),body=$("#nsBody").value.trim();if(!title||!body){$("#nsStatus").textContent="Enter a title and note.";return}const id=$("#nsSave").dataset.edit||"note-"+Date.now(),old=notes.find(n=>n.id===id);notes=[...notes.filter(n=>n.id!==id),{id,title,subject:$("#nsSubject").value,type:$("#nsType").value,tags:$("#nsTags").value.trim(),body,createdAt:old?.createdAt||new Date().toISOString(),nextReviewAt:old?.nextReviewAt||new Date(Date.now()+86400000).toISOString(),intervalIndex:old?.intervalIndex||0,reviewCount:old?.reviewCount||0,updatedAt:new Date().toISOString()}].slice(-300);delete $("#nsSave").dataset.edit;changed();$("#nsStatus").textContent="Saved locally. Sign in to sync notes across devices.";$("#nsTitle").value="";$("#nsTags").value="";$("#nsBody").value=""});
-fetch("data/notes/gs-foundations.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(d=>{pack=d;progress=progressState();$("#nsPackTitle").textContent=d.title;$("#nsPackDesc").textContent=d.description;$("#nsFilters").innerHTML='<button class="chip" data-filter="All" aria-pressed="true">All</button>'+[...new Set(d.chapters.map(n=>n.subject))].map(s=>'<button class="chip" data-filter="'+esc(s)+'" aria-pressed="false">'+esc(s)+'</button>').join("");render();progressSummary()}).catch(err=>{$("#nsChapterGrid").textContent="Could not load notes: "+err.message});
+function slug(value){return String(value||"exam").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+function activeExam(){return document.getElementById("globalExamSelector")?.value||localStorage.getItem("tad_exam")||"UPSC CSE"}
+function makeExamPack(exam){
+ const catalogue=window.TAD?.NOTES||{},allowed=window.TAD_GET_EXAM_SUBJECTS?.()||Object.keys(catalogue);
+ const chapters=[];
+ allowed.forEach(subject=>{
+  const rows=Array.isArray(catalogue[subject])?catalogue[subject]:[];
+  rows.forEach((row,index)=>{
+   if(!Array.isArray(row)||row.length<2)return;
+   const title=String(row[0]||"Study topic"),body=String(row[1]||"");
+   const paragraphs=body.split(/\n\s*\n/).map(part=>part.trim()).filter(Boolean);
+   chapters.push({
+    id:"exam-"+slug(exam)+"-"+slug(subject)+"-"+index,
+    subject,title,summary:(paragraphs[0]||body).replace(/\s+/g," ").slice(0,240),
+    paper:subject,level:"Foundation",minutes:10,
+    sections:paragraphs.map((part,i)=>({heading:i===0?"Core explanation":"Further detail",body:part.split("\n").map(line=>line.trim()).filter(Boolean)})),
+    tamil:"",prelims:[],mains:[],recall:[]
+   });
+  });
+ });
+ return {
+  title:exam+" · Exam-specific learning library",
+  description:"Only chapters mapped to "+exam+" are shown here. These are foundation study notes; use the current official notification and original sources to confirm complete syllabus coverage.",
+  exam,chapters
+ };
+}
+function publishPack(data,exam){
+ pack={...data,exam};
+ window.TAD_NOTE_PACK=pack;
+ progress=progressState();filter="All";query="";expanded=null;
+ $("#nsSearch").value="";
+ $("#nsPackTitle").textContent=pack.title;
+ $("#nsPackDesc").textContent=pack.description;
+ $("#nsFilters").innerHTML='<button class="chip" data-filter="All" aria-pressed="true">All</button>'+[...new Set(pack.chapters.map(n=>n.subject))].map(subject=>'<button class="chip" data-filter="'+esc(subject)+'" aria-pressed="false">'+esc(subject)+'</button>').join("");
+ render();progressSummary();
+ window.dispatchEvent(new CustomEvent("tad:notesStudioPackChange",{detail:{exam,chapters:pack.chapters.length}}));
+}
+async function loadPack(){
+ const exam=activeExam();
+ try{
+  if(exam==="UPSC CSE"){
+   const response=await fetch("data/notes/gs-foundations.json",{cache:"no-store"});
+   if(!response.ok)throw Error("HTTP "+response.status);
+   publishPack(await response.json(),exam);
+  }else{
+   const data=makeExamPack(exam);
+   publishPack(data,exam);
+   if(!data.chapters.length)$("#nsChapterGrid").innerHTML='<p class="muted">No chapter notes are currently mapped to this exam. The syllabus outline remains available in the Syllabus Tracker.</p>';
+  }
+ }catch(err){$("#nsChapterGrid").textContent="Could not load notes: "+err.message}
+}
+window.addEventListener("tad:examChanged",event=>loadPack(event?.detail?.exam));
+
 renderVault();
 })();

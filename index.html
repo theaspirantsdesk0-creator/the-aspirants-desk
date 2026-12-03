@@ -2704,7 +2704,7 @@ Only publish after verifying every question, key and source.</p>
 
   // Phase 4: Multi-Exam Shell Selector
   const EXAM_META = {
-    "UPSC CSE": { targetDate: "2027-05-23", label: "Countdown to UPSC Prelims 2027", tag: "UPSC Civil Services Ecosystem", subj: null, marking: "Official UPSC Marking: <b>+2.00</b> Correct | <b>−0.66</b> Incorrect | <b>0.00</b> Skipped", note: "" },
+    "UPSC CSE": { targetDate: "2027-05-23", label: "Countdown to UPSC Prelims 2027", tag: "UPSC Civil Services Ecosystem", subj: ["Polity", "Modern history", "Geography", "Economy", "Environment", "Science and technology", "Ethics", "Indian society", "International relations", "Internal security", "Ancient history", "Medieval history", "Art and culture", "World history", "CSAT"], marking: "Official UPSC Marking: <b>+2.00</b> Correct | <b>−0.66</b> Incorrect | <b>0.00</b> Skipped", note: "" },
     "TNPSC Group 1": { targetDate: null, label: "TNPSC Group 1 · check official date", tag: "TNPSC Group 1 · Tamil Nadu focused learning", subj: ["Polity", "Modern history", "Ancient history", "Medieval history", "Geography", "Economy", "Science and technology", "Art and culture", "Indian society", "Environment", "Ethics", "CSAT", "Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration"], marking: "Practice marking: check the current TNPSC notification for the applicable paper-wise scheme.", note: "Includes dedicated Tamil Nadu history and culture, General Tamil, state economy and administration lessons alongside shared General Studies notes. Use the current TNPSC syllabus and notification as the final authority." },
     "SSC CGL": { targetDate: null, label: "SSC CGL · check official calendar", tag: "SSC CGL · Tier-wise practice foundations", subj: ["Polity", "Modern history", "Ancient history", "Medieval history", "Geography", "Economy", "Science and technology", "Art and culture", "CSAT", "Quantitative Aptitude", "General Intelligence & Reasoning", "English Language"], marking: "Practice marking: check the current SSC notification for the applicable tier and section rules.", note: "Includes dedicated quantitative aptitude, reasoning and English lessons, with shared General Awareness notes. Tier and post requirements can differ; follow the latest SSC notification." },
     "Banking PO": { targetDate: null, label: "Banking PO · check recruitment notice", tag: "Banking PO · aptitude and financial awareness", subj: ["Economy", "Science and technology", "CSAT", "Quantitative Aptitude", "Reasoning Ability", "English Language", "Banking Awareness", "Financial & Economic Awareness", "Computer Aptitude"], marking: "Practice marking: sectional timing and negative marking are notification-specific.", note: "Includes dedicated banking awareness, financial and economic awareness, computer aptitude, quantitative aptitude, reasoning and English lessons. Confirm the latest pattern on the relevant IBPS, SBI or RBI recruitment notice." },
@@ -2735,7 +2735,12 @@ Only publish after verifying every question, key and source.</p>
     const mk = $("examMarking"); if (mk) mk.innerHTML = meta.marking;
     const nn = $("examNotesNote");
     if (nn) { nn.textContent = meta.note; nn.hidden = !meta.note; }
-    try { nSub = ""; nCh = 0; renderSyllabus(); renderKPIs(); drawNotes(); } catch (err) { /* modules not ready yet */ }
+    try {
+      nSub = ""; nCh = 0;
+      renderSyllabus(); renderKPIs(); drawNotes();
+      if (window._tadKpi) window._tadKpi();
+      window.dispatchEvent(new CustomEvent("tad:examChanged", { detail: { exam: selectedExam } }));
+    } catch (err) { console.warn("Exam workspace refresh:", err); }
   }
   $("globalExamSelector").addEventListener("change", (e) => {
     applyExamShell(e.target.value);
@@ -3248,6 +3253,7 @@ Only publish after verifying every question, key and source.</p>
     "UGC NET Paper 1": ["Teaching Aptitude", "Research Aptitude", "Reading Comprehension", "Communication", "Reasoning and Mathematical Aptitude", "Logical Reasoning", "Data Interpretation", "Information and Communication Technology", "People and Environment", "Higher Education System"]
   };
   const sylTopics = () => SYLLABI[selectedExam] || SYLLABI["UPSC CSE"];
+  window.TAD_GET_EXAM_SYLLABUS = () => sylTopics().slice();
   // UPSC keeps its original plain keys so saved progress is not lost; other exams are namespaced.
   const sylKey = (t) => (selectedExam === "UPSC CSE" ? t : selectedExam + "::" + t);
   const sylPct = () => {
@@ -4697,6 +4703,8 @@ Only publish after verifying every question, key and source.</p>
     const allow = (EXAM_META[selectedExam] || {}).subj;
     return allow ? subjectsAll().filter((s) => allow.includes(s)) : subjectsAll();
   };
+  // Shared modules read this API so every learning counter follows the active exam.
+  window.TAD_GET_EXAM_SUBJECTS = () => subjects().slice();
   const chapters = (s) => (T.NOTES[s] || []).concat(extra[s] || []);
   const rk = (s, i) => s + "|" + i;
   const isRead = (s, i) => (state.read || []).includes(rk(s, i));
@@ -4836,16 +4844,28 @@ Only publish after verifying every question, key and source.</p>
   });
 
   /* Dashboard + tracker progress */
-  document.querySelector("#home .grid-4").insertAdjacentHTML("beforeend", `<div class="card gold-top"><div class="kpi-val" id="kpiRead">0</div><div class="kpi-lbl">Chapters read (of ${Object.values(T.NOTES).reduce((n, c) => n + c.length, 0)})</div></div>`);
+  document.querySelector("#home .grid-4").insertAdjacentHTML("beforeend", `<div class="card gold-top"><div class="kpi-val" id="kpiRead">0 / 0</div><div class="kpi-lbl" id="kpiReadLabel">Chapters read · selected exam</div></div>`);
   $("tracker").insertAdjacentHTML("beforeend", `<div class="card accent-left" style="margin-top:1.2rem"><h3>4. Chapter reading progress by subject</h3><div id="readProg"></div></div>`);
   window._tadKpi = () => {
-    const tot = Object.values(T.NOTES).reduce((n, c) => n + c.length, 0);
-    $("kpiRead").textContent = (state.read || []).filter((k) => T.NOTES[k.split("|")[0]]).length + " / " + tot;
-    $("readProg").innerHTML = Object.keys(T.NOTES).map((s) => {
-      const n = T.NOTES[s].length, d = T.NOTES[s].filter((_, i) => isRead(s, i)).length;
-      return `<div style="margin-bottom:.5rem"><b style="font-size:.86rem">${esc(s)}</b> <span class="muted" style="font-size:.8rem">${d}/${n}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.round(d / n * 100)}%"></div></div></div>`;
-    }).join("");
+    const visibleSubjects = subjects();
+    const total = visibleSubjects.reduce((sum, subject) => sum + chapters(subject).length, 0);
+    const read = visibleSubjects.reduce((sum, subject) =>
+      sum + chapters(subject).filter((_, index) => isRead(subject, index)).length, 0
+    );
+    const value = $("kpiRead"), label = $("kpiReadLabel"), progress = $("readProg");
+    if (value) value.textContent = read + " / " + total;
+    if (label) label.textContent = "Chapters read · " + selectedExam;
+    if (progress) {
+      progress.innerHTML = visibleSubjects.map((subject) => {
+        const items = chapters(subject);
+        const count = items.length;
+        const done = items.filter((_, index) => isRead(subject, index)).length;
+        const percent = count ? Math.round(done / count * 100) : 0;
+        return `<div style="margin-bottom:.5rem"><b style="font-size:.86rem">${esc(subject)}</b> <span class="muted" style="font-size:.8rem">${done}/${count}</span><div class="bar-track"><div class="bar-fill" style="width:${percent}%"></div></div></div>`;
+      }).join("") || '<p class="muted">No chapter notes are currently mapped to this exam.</p>';
+    }
   };
+  window._tadKpi();
   window._tadRefresh = () => { drawNotes(); window._tadKpi(); };
 
   /* Reference views */
