@@ -690,7 +690,7 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
   <div class="nav-grp">Phase 1 · Study Deck</div>
   <a href="#today" class="nav-link requires-auth" data-nav="today">⭐ Today’s Desk & Timer <span class="lock-tag">Login</span></a>
   <a href="#dailytest" class="nav-link requires-auth" data-nav="dailytest">📝 Daily Prelims Test <span class="lock-tag">Login</span></a>
-  <a href="#notes" class="nav-link requires-auth" data-nav="notes">📚 Chapter Notes (231) <span class="lock-tag">Login</span></a>
+  <a href="#notes" class="nav-link requires-auth" data-nav="notes">📚 Chapter Notes (<span id="chapterNoteCount">231</span>) <span class="lock-tag">Login</span></a>
   <a href="#press" class="nav-link requires-auth" data-nav="press">📰 Daily Press & PIB <span class="lock-tag">Login</span></a>
 
   <div class="nav-grp">Phase 2 & 3 · Recall & Mains</div>
@@ -1292,11 +1292,14 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
       <p class="muted">Select an exam above to see only the relevant subjects. Each lesson is an original study aid; verify exact syllabus coverage, dates and rules against the current official notification.</p>
       <input id="nSearch" class="nsearch" type="search" placeholder="Search this exam’s chapters (e.g. Sangam, percentages, RBI)…" aria-label="Search chapters"><div id="nSearchOut"></div><p class="pill warn" id="examNotesNote" hidden style="margin:.6rem 0"></p><div class="grid-3" id="ngrid"></div>
 <section id="notesStudio" aria-label="Notes Studio">
+<div id="nsFoundationPack">
 <div class="ns-intro"><div><h2>Notes Studio · Foundation Series</h2><p id="nsPackDesc">Beginner-first notes with English explanations, Tamil takeaways, Prelims facts, Mains angles and active recall.</p><small id="nsSeriesMeta">Loading notes…</small></div><span class="pill" style="background:rgba(234,179,8,.2);color:#facc15;border-color:#eab308">New learning series</span></div>
 <h3 id="nsPackTitle" style="margin:1rem 0 .2rem">UPSC Foundation Notes</h3>
 <div class="ns-controls"><input id="nsSearch" type="search" placeholder="Search concepts, Articles or keywords…" aria-label="Search foundation notes"><button type="button" class="btn" id="nsCapture">Capture current GS chapter</button></div>
 <section class="ns-progress-panel" aria-label="Topic-wise study progress"><div class="ns-progress-top"><div><h3>Topic-wise study progress</h3><p class="muted">Track what you have studied, completed and should revisit.</p></div><strong id="nsProgressPercent">0%</strong></div><div class="ns-progress-track"><span id="nsProgressBar"></span></div><p id="nsProgressCounts" class="muted">Loading topic progress…</p></section><div class="ns-filters" id="nsFilters"></div><div class="ns-chapter-grid" id="nsChapterGrid" aria-live="polite"></div>
 <section class="ns-revision"><div class="ns-vault-head"><div><h3>Spaced Revision Queue</h3><p class="muted">Review saved notes at growing intervals: 1, 3, 7, 14 and 30 days.</p></div><span class="pill" id="nsDueCount">0 due</span></div><div id="nsRevisionQueue" class="ns-revision-list" aria-live="polite"><p class="muted">Your revision queue will appear here.</p></div></section>
+</div>
+<p id="nsFoundationScope" class="muted" hidden>This separate Foundation Series is for UPSC CSE. The exam-specific chapter catalogue above is filtered to your selected examination; your private revision notebook remains available here.</p>
 <section class="ns-editor" id="nsEditor"><div class="ns-vault-head"><div><h3 style="margin:0">My private revision notebook</h3><p class="muted" style="margin:.2rem 0">Save summaries, definitions, examples and answer points. Signed-in notes sync through your study account.</p></div><button type="button" class="btn" id="nsNew">New note</button></div>
 <div class="ns-editor-grid"><label>Note title<input id="nsTitle" maxlength="120" placeholder="e.g. Article 21 — key points"></label><label>Subject<select id="nsSubject"><option>Indian Polity</option><option>History</option><option>Geography</option><option>Economy</option><option>Environment</option><option>Ethics</option><option>Anthropology</option><option>Other</option></select></label><label>Note type<select id="nsType"><option>Revision summary</option><option>Chapter brief</option><option>Definition</option><option>Case study / example</option><option>Mains answer points</option><option>Chapter capture</option><option>Personal note</option></select></label><label>Tags<input id="nsTags" maxlength="180" placeholder="Article 21, rights, case law"></label><label class="ns-wide">Your note<textarea id="nsBody" maxlength="12000" placeholder="Write concise points, examples, keywords and doubts…"></textarea></label></div>
 <div class="btn-row"><button type="button" class="btn primary" id="nsSave">Save note</button><span id="nsStatus" class="muted" role="status"></span></div></section>
@@ -2705,14 +2708,14 @@ Only publish after verifying every question, key and source.</p>
   // Phase 4: Multi-Exam Shell Selector
   const EXAM_META = {
     "UPSC CSE": { targetDate: "2027-05-23", label: "Countdown to UPSC Prelims 2027", tag: "UPSC Civil Services Ecosystem", subj: ["Polity", "Modern history", "Geography", "Economy", "Environment", "Science and technology", "Ethics", "Indian society", "International relations", "Internal security", "Ancient history", "Medieval history", "Art and culture", "World history", "CSAT"], marking: "Official UPSC Marking: <b>+2.00</b> Correct | <b>−0.66</b> Incorrect | <b>0.00</b> Skipped", note: "" },
-    "TNPSC Group 1": { targetDate: null, label: "TNPSC Group 1 · check official date", tag: "TNPSC Group 1 · Tamil Nadu focused learning", subj: ["Polity", "Modern history", "Ancient history", "Medieval history", "Geography", "Economy", "Science and technology", "Art and culture", "Indian society", "Environment", "Ethics", "CSAT", "Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration"], marking: "Practice marking: check the current TNPSC notification for the applicable paper-wise scheme.", note: "Includes dedicated Tamil Nadu history and culture, General Tamil, state economy and administration lessons alongside shared General Studies notes. Use the current TNPSC syllabus and notification as the final authority." },
-    "SSC CGL": { targetDate: null, label: "SSC CGL · check official calendar", tag: "SSC CGL · Tier-wise practice foundations", subj: ["Polity", "Modern history", "Ancient history", "Medieval history", "Geography", "Economy", "Science and technology", "Art and culture", "CSAT", "Quantitative Aptitude", "General Intelligence & Reasoning", "English Language"], marking: "Practice marking: check the current SSC notification for the applicable tier and section rules.", note: "Includes dedicated quantitative aptitude, reasoning and English lessons, with shared General Awareness notes. Tier and post requirements can differ; follow the latest SSC notification." },
+    "TNPSC Group 1": { targetDate: null, label: "TNPSC Group 1 · check official date", tag: "TNPSC Group 1 · Tamil Nadu focused learning", subj: ["Polity", "Modern history", "Ancient history", "Medieval history", "Geography", "Economy", "Science and technology", "Art and culture", "Indian society", "Environment", "Ethics", "CSAT", "Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration", "General Awareness", "General Science & Physics"], marking: "Practice marking: check the current TNPSC notification for the applicable paper-wise scheme.", note: "Includes dedicated Tamil Nadu history and culture, General Tamil, state economy and administration lessons alongside shared General Studies notes. Use the current TNPSC syllabus and notification as the final authority." },
+    "SSC CGL": { targetDate: null, label: "SSC CGL · check official calendar", tag: "SSC CGL · Tier-wise practice foundations", subj: ["Polity", "Modern history", "Ancient history", "Medieval history", "Geography", "Economy", "Science and technology", "Art and culture", "CSAT", "Quantitative Aptitude", "General Intelligence & Reasoning", "English Language", "General Awareness", "General Science & Physics"], marking: "Practice marking: check the current SSC notification for the applicable tier and section rules.", note: "Includes dedicated quantitative aptitude, reasoning and English lessons, with shared General Awareness notes. Tier and post requirements can differ; follow the latest SSC notification." },
     "Banking PO": { targetDate: null, label: "Banking PO · check recruitment notice", tag: "Banking PO · aptitude and financial awareness", subj: ["Economy", "Science and technology", "CSAT", "Quantitative Aptitude", "Reasoning Ability", "English Language", "Banking Awareness", "Financial & Economic Awareness", "Computer Aptitude"], marking: "Practice marking: sectional timing and negative marking are notification-specific.", note: "Includes dedicated banking awareness, financial and economic awareness, computer aptitude, quantitative aptitude, reasoning and English lessons. Confirm the latest pattern on the relevant IBPS, SBI or RBI recruitment notice." },
-    "TNPSC Group 2 / 2A": { targetDate: null, label: "TNPSC Group 2 / 2A · check notification", tag: "TNPSC · Group 2 / 2A preparation", subj: ["Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration", "Polity", "Modern history", "Geography", "Economy", "Science and technology", "Quantitative Aptitude"], marking: "Check the current TNPSC notification for the exact Group 2 / 2A paper pattern.", note: "Shared Tamil Nadu and General Studies lessons are provided. Interview and non-interview post stages can differ; follow the current TNPSC notification." },
-    "TNPSC Group 4": { targetDate: null, label: "TNPSC Group 4 · check notification", tag: "TNPSC · Group 4 preparation", subj: ["Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration", "Polity", "Modern history", "Geography", "Economy", "Science and technology", "Quantitative Aptitude"], marking: "Check the current TNPSC notification for the applicable written-test scheme.", note: "Includes Tamil language, Tamil Nadu history, state administration and aptitude foundations. Confirm eligibility and language-paper rules from the current Group 4 notification." },
-    "SSC CHSL": { targetDate: null, label: "SSC CHSL · check official calendar", tag: "SSC · CHSL preparation", subj: ["Quantitative Aptitude", "General Intelligence & Reasoning", "English Language", "General Awareness"], marking: "Tier structure, skill test and marking rules must be checked in the current SSC notice.", note: "Uses shared SSC foundations for arithmetic, reasoning, English and General Awareness. Post-specific skill-test requirements can vary." },
+    "TNPSC Group 2 / 2A": { targetDate: null, label: "TNPSC Group 2 / 2A · check notification", tag: "TNPSC · Group 2 / 2A preparation", subj: ["Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration", "Polity", "Modern history", "Geography", "Economy", "Science and technology", "Quantitative Aptitude", "General Awareness", "General Science & Physics"], marking: "Check the current TNPSC notification for the exact Group 2 / 2A paper pattern.", note: "Shared Tamil Nadu and General Studies lessons are provided. Interview and non-interview post stages can differ; follow the current TNPSC notification." },
+    "TNPSC Group 4": { targetDate: null, label: "TNPSC Group 4 · check notification", tag: "TNPSC · Group 4 preparation", subj: ["Tamil Nadu History & Culture", "General Tamil", "Tamil Nadu Economy & Administration", "Polity", "Modern history", "Geography", "Economy", "Science and technology", "Quantitative Aptitude", "General Awareness", "General Science & Physics"], marking: "Check the current TNPSC notification for the applicable written-test scheme.", note: "Includes Tamil language, Tamil Nadu history, state administration and aptitude foundations. Confirm eligibility and language-paper rules from the current Group 4 notification." },
+    "SSC CHSL": { targetDate: null, label: "SSC CHSL · check official calendar", tag: "SSC · CHSL preparation", subj: ["Quantitative Aptitude", "General Intelligence & Reasoning", "English Language", "General Awareness", "General Science & Physics"], marking: "Tier structure, skill test and marking rules must be checked in the current SSC notice.", note: "Uses shared SSC foundations for arithmetic, reasoning, English and General Awareness. Post-specific skill-test requirements can vary." },
     "SSC JE Civil": { targetDate: null, label: "SSC JE Civil · check official calendar", tag: "SSC · Junior Engineer Civil", subj: ["Engineering Mathematics", "Civil Engineering Fundamentals", "General Intelligence & Reasoning", "General Science & Physics"], marking: "Paper structure and negative marking are notification-specific.", note: "Civil Engineering notes are introductory study material, not a replacement for the official SSC JE syllabus, standards or technical references." },
-    "RRB NTPC": { targetDate: null, label: "RRB NTPC · check official notice", tag: "Railways · NTPC preparation", subj: ["Quantitative Aptitude", "General Intelligence & Reasoning", "English Language", "General Awareness"], marking: "CBT stages, skill tests and marking must be confirmed in the current RRB notice.", note: "Provides arithmetic, reasoning, English and General Awareness foundations. Post-wise qualification and skill-test requirements differ." },
+    "RRB NTPC": { targetDate: null, label: "RRB NTPC · check official notice", tag: "Railways · NTPC preparation", subj: ["Quantitative Aptitude", "General Intelligence & Reasoning", "English Language", "General Awareness", "General Science & Physics"], marking: "CBT stages, skill tests and marking must be confirmed in the current RRB notice.", note: "Provides arithmetic, reasoning, English and General Awareness foundations. Post-wise qualification and skill-test requirements differ." },
     "RRB JE Civil": { targetDate: null, label: "RRB JE Civil · check official notice", tag: "Railways · Junior Engineer Civil", subj: ["Engineering Mathematics", "Civil Engineering Fundamentals", "General Intelligence & Reasoning", "General Science & Physics"], marking: "CBT stages and marking must be confirmed in the current RRB notice.", note: "Technical lessons are introductory. Verify the exact discipline syllabus and qualification from the current RRB JE notification." },
     "Banking Clerk": { targetDate: null, label: "Banking Clerk · check recruitment notice", tag: "Banking · Clerk preparation", subj: ["Quantitative Aptitude", "Reasoning Ability", "English Language", "Banking Awareness", "Financial & Economic Awareness", "Computer Aptitude"], marking: "Section timing, language test and negative marking depend on the recruiting bank and current notice.", note: "Uses shared banking foundations. Check the relevant IBPS or SBI recruitment notification for the current clerk pattern and local-language requirements." },
     "GATE Civil": { targetDate: null, label: "GATE Civil · check official schedule", tag: "GATE · Civil Engineering", subj: ["Engineering Mathematics", "Civil Engineering Fundamentals", "Quantitative Aptitude"], marking: "GATE paper pattern and marks distribution must be checked on the current official GATE website.", note: "Civil Engineering and mathematics notes are foundations only. Use the current GATE CE syllabus and official previous papers for complete coverage." },
@@ -2735,9 +2738,13 @@ Only publish after verifying every question, key and source.</p>
     const mk = $("examMarking"); if (mk) mk.innerHTML = meta.marking;
     const nn = $("examNotesNote");
     if (nn) { nn.textContent = meta.note; nn.hidden = !meta.note; }
+    const foundationPack = document.getElementById("nsFoundationPack");
+    const foundationScope = document.getElementById("nsFoundationScope");
+    if (foundationPack) foundationPack.hidden = exam !== "UPSC CSE";
+    if (foundationScope) foundationScope.hidden = exam === "UPSC CSE";
     try {
       nSub = ""; nCh = 0;
-      renderSyllabus(); renderKPIs(); drawNotes();
+      renderSyllabus(); renderKPIs(); renderFilteredNotes();
       if (window._tadKpi) window._tadKpi();
       window.dispatchEvent(new CustomEvent("tad:examChanged", { detail: { exam: selectedExam } }));
     } catch (err) { console.warn("Exam workspace refresh:", err); }
@@ -3511,10 +3518,10 @@ Only publish after verifying every question, key and source.</p>
   ];
 
   const SEED_NOTES = [
-    { subject: "Polity", title: "Constitutional Bodies vs. Statutory Bodies", body: "Constitutional bodies (ECI, UPSC, CAG, Finance Commission) derive power directly from the Constitution. Statutory bodies (NHRC, SEBI, NGT) are created by an Act of Parliament." },
-    { subject: "History", title: "Non-Cooperation Movement (1920–1922)", body: "Approved at the Nagpur Session (Dec 1920); promoted Swadeshi, boycott of foreign cloth/courts, and Hindu-Muslim unity until withdrawn after Chauri Chaura (Feb 1922)." },
-    { subject: "Economy", title: "Fiscal Deficit vs. Primary Deficit", body: "Fiscal Deficit = Total Expenditure − Total Receipts (excluding borrowings). Primary Deficit = Fiscal Deficit − Interest Payments on previous loans." },
-    { subject: "Environment", title: "Project Tiger & NTCA", body: "Launched in 1973; National Tiger Conservation Authority (NTCA) was given statutory status under the Wildlife Protection Amendment Act, 2006." }
+    { exam: "UPSC CSE", subject: "Polity", title: "Constitutional Bodies vs. Statutory Bodies", body: "Constitutional bodies (ECI, UPSC, CAG, Finance Commission) derive power directly from the Constitution. Statutory bodies (NHRC, SEBI, NGT) are created by an Act of Parliament." },
+    { exam: "UPSC CSE", subject: "Modern history", title: "Non-Cooperation Movement (1920–1922)", body: "Approved at the Nagpur Session (Dec 1920); promoted Swadeshi, boycott of foreign cloth/courts, and Hindu-Muslim unity until withdrawn after Chauri Chaura (Feb 1922)." },
+    { exam: "UPSC CSE", subject: "Economy", title: "Fiscal Deficit vs. Primary Deficit", body: "Fiscal Deficit = Total Expenditure − Total Receipts (excluding borrowings). Primary Deficit = Fiscal Deficit − Interest Payments on previous loans." },
+    { exam: "UPSC CSE", subject: "Environment", title: "Project Tiger & NTCA", body: "Launched in 1973; National Tiger Conservation Authority (NTCA) was given statutory status under the Wildlife Protection Amendment Act, 2006." }
   ];
 
   let PRACTICE_BANK_LOAD = { added: 0, databaseAdded: 0, files: 0, failed: 0, databaseFailed: false, loaded: false };
@@ -3986,7 +3993,7 @@ Only publish after verifying every question, key and source.</p>
   }
 
   function _legacyNotes(subj) {
-    const list = (window._allNotes || []).filter(n => subj === "ALL" || n.subject === subj);
+    const list = (window._allNotes || []).filter(n => noteMatchesSelectedExam(n) && (subj === "ALL" || n.subject === subj));
     $("notesContainer").innerHTML = list.map(n => `
       <div class="card accent-left">
         <span class="pill warn">${n.subject}</span>
@@ -4701,13 +4708,26 @@ Only publish after verifying every question, key and source.</p>
   const subjectsAll = () => Object.keys(T.NOTES).concat(Object.keys(extra).filter((s) => !T.NOTES[s]));
   const subjects = () => {
     const allow = (EXAM_META[selectedExam] || {}).subj;
-    return allow ? subjectsAll().filter((s) => allow.includes(s)) : subjectsAll();
+    if (!Array.isArray(allow)) return [];
+    return subjectsAll().filter((s) => allow.includes(s));
   };
   // Shared modules read this API so every learning counter follows the active exam.
   window.TAD_GET_EXAM_SUBJECTS = () => subjects().slice();
   const chapters = (s) => (T.NOTES[s] || []).concat(extra[s] || []);
   const rk = (s, i) => s + "|" + i;
-  const isRead = (s, i) => (state.read || []).includes(rk(s, i));
+  const readKey = (s, i) => selectedExam === "UPSC CSE" ? rk(s, i) : selectedExam + "::" + rk(s, i);
+  const isRead = (s, i) => (state.read || []).includes(readKey(s, i));
+  const updateChapterNoteCount = (total) => {
+    const counter = document.getElementById("chapterNoteCount");
+    if (counter) counter.textContent = String(Number(total) || 0);
+  };
+  function noteMatchesSelectedExam(note) {
+    const raw = String(note && note.exam || "").trim();
+    if (!raw) return selectedExam === "UPSC CSE";
+    const key = raw.toLowerCase().replace(/\\s+/g, " ");
+    if (["all", "all exams", "universal", "general"].includes(key)) return true;
+    return key === String(selectedExam).trim().toLowerCase().replace(/\\s+/g, " ");
+  }
   const isHead = (l) => /^[A-Za-z ()]{3,45}:$/.test(l);
 
   function fmt(t) {
@@ -4768,9 +4788,16 @@ Only publish after verifying every question, key and source.</p>
   function drawNotes() {
     const g = $("ngrid");
     if (!g) return;
-    if (!nSub || !subjects().includes(nSub)) {
+    const visibleSubjects = subjects();
+    const totalChapters = visibleSubjects.reduce((sum, subject) => sum + chapters(subject).length, 0);
+    g.dataset.exam = selectedExam;
+    g.dataset.chapterCount = String(totalChapters);
+    g.dataset.subjectCount = String(visibleSubjects.length);
+    updateChapterNoteCount(totalChapters);
+    const scopeSummary = '<div id="examNotesSummary" class="card" style="grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap"><b>' + esc(selectedExam) + ' · ' + totalChapters + ' chapters</b><span class="muted">' + visibleSubjects.length + ' subject folders · other exam material is excluded</span></div>';
+    if (!nSub || !visibleSubjects.includes(nSub)) {
       nSub = ""; g.className = "grid-3";
-      g.innerHTML = subjects().map((s) => {
+      g.innerHTML = scopeSummary + visibleSubjects.map((s) => {
         const c = chapters(s), done = c.filter((_, i) => isRead(s, i)).length;
         return `<button type="button" class="card folder" data-s="${esc(s)}"><h4 style="margin:0 0 .3rem">📁 ${esc(s)}</h4><div class="muted" style="font-size:.84rem">${c.length} chapters · ${done} read</div><div class="bar-track"><div class="bar-fill" style="width:${c.length ? Math.round(done / c.length * 100) : 0}%"></div></div></button>`;
       }).join("");
@@ -4780,7 +4807,7 @@ Only publish after verifying every question, key and source.</p>
     if (nCh >= c.length) nCh = 0;
     const cur = c[nCh], k = rk(nSub, nCh), ref = T.REFS[nSub] || "NCERT textbooks and official sources";
     g.className = "";
-    g.innerHTML = `<div class="nbar"><button class="btn" data-back="1" type="button">← All subjects</button><b>${esc(nSub)}</b><span class="muted">Chapter ${nCh + 1} of ${c.length}</span></div>
+    g.innerHTML = scopeSummary + `<div class="nbar"><button class="btn" data-back="1" type="button">← All subjects</button><b>${esc(nSub)}</b><span class="muted">Chapter ${nCh + 1} of ${c.length}</span></div>
     <div class="nwrap"><nav class="ntoc" aria-label="Chapters">${c.map((x, i) => `<button type="button" data-c="${i}" class="${i === nCh ? "on" : ""} ${isRead(nSub, i) ? "done" : ""}">${esc(x[0])}</button>`).join("")}</nav>
     <article class="nbody"><h3>${esc(cur[0])}</h3>${fmt(cur[1])}
     ${T.VIS[k] ? `<div class="pic">${T.VIS[k]}</div>` : ""}
@@ -4791,12 +4818,31 @@ Only publish after verifying every question, key and source.</p>
     <div class="btn-row" style="margin-top:1rem"><button class="btn" data-step="-1" type="button">← Previous</button><button class="btn primary" data-step="1" type="button">Next chapter →</button></div></article></div>`;
   }
 
+  function updateSelectedExamNotePack() {
+    const selectedChapters = subjects().flatMap(subject => chapters(subject).map((row,index) => ({
+      id: (selectedExam === "UPSC CSE" ? "UPSC CSE" : selectedExam) + "::" + subject + "::" + index,
+      subject,
+      title: String(row[0] || ("Topic " + (index + 1))),
+      summary: String(row[1] || "").slice(0, 240),
+      sections: [],
+      recall: []
+    })));
+    const pack = { exam: selectedExam, chapters: selectedChapters };
+    window.TAD_NOTE_PACK = pack;
+    window.dispatchEvent(new CustomEvent("tad:notesStudioPackChange", { detail: pack }));
+  }
   function renderFilteredNotes() {
     extra = {};
-    (window._allNotes || []).filter((n) => n.id).forEach((n) => { (extra[n.subject] = extra[n.subject] || []).push([n.title, n.body]); });
+    (window._allNotes || []).filter((n) => n && n.id && noteMatchesSelectedExam(n)).forEach((n) => {
+      const subject = String(n.subject || "").trim();
+      if (!subject || !n.title || !n.body) return;
+      (extra[subject] = extra[subject] || []).push([n.title, n.body]);
+    });
     const sel = $("admNoteSubj");
     if (sel) sel.innerHTML = subjectsAll().map((s) => `<option>${esc(s)}</option>`).join("");
     drawNotes();
+    updateSelectedExamNotePack();
+    if (window._tadKpi) window._tadKpi();
   }
 
   $("ngrid").addEventListener("click", (e) => {
@@ -4808,7 +4854,7 @@ Only publish after verifying every question, key and source.</p>
     else if (b.dataset.c !== undefined) { nCh = +b.dataset.c; top = true; }
     else if (b.dataset.step) { const n = chapters(nSub).length; nCh = (nCh + +b.dataset.step + n) % n; top = true; }
     else if (b.dataset.read) {
-      const k = rk(nSub, nCh), at = state.read.indexOf(k);
+      const k = readKey(nSub, nCh), at = state.read.indexOf(k);
       if (at < 0) state.read.push(k); else state.read.splice(at, 1);
       saveUserState(); drawNotes(); return;
     } else if (b.dataset.test) {

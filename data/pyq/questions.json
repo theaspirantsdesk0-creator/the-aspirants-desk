@@ -3262,5 +3262,677 @@
       "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
     },
     "status": "published"
+  },
+  {
+    "id": "79c0f587-0162-4d69-b6b9-031f8cd70e3e",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): The philosophical approach to the study of political theory.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "73ec1c00-dbc4-4c21-92cb-d660d26503f4",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): The relationship between equality and liberty from a multicultural perspective.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "8f26a092-9aeb-48e3-b8bc-a4384a3980df",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Macpherson's view of power.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "574fcd06-dd0a-42f0-a336-afbaade47f76",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political ideologies",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Differences between Italian and German forms of fascism.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "bd1db17d-c427-4dee-bfaa-f188e35a02c1",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): The elite theory of democracy.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "5acdf74e-d44f-4e53-b422-064030c295c0",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): Marxist and liberal approaches to the state and the grounds for their theoretical differences.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "61049921-d48a-41f5-9ff2-07c8f3135d63",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): Karl Popper's defence of the open society against its opponents.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b47ed7e5-314b-47fb-bfc1-cbc02236ac76",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): Rawls's use of liberal and egalitarian perspectives in developing distributive justice.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7051f546-9303-4190-ba4b-b15dfcec81e0",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): A comparison of behavioural and institutional approaches to political theory.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "614701b4-984c-415a-b846-b0cd0004b742",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political thought",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Gandhi's argument that the state can harm humanity by suppressing individuality.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "86e5bab9-301e-4e06-b185-34abb45855e1",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Feminism",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): The feminist slogan 'the personal is political' and its account of women's oppression and discrimination.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "0101f604-1c84-482e-b4c6-b4b4bfe8900a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Western political thought",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Locke's ideas of constitutionalism, freedom and property as foundations of Western democracy.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "e23403a1-cf92-46b3-a7f3-54821a10c9c9",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Western political thought",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Hannah Arendt's categories of vita activa.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ae240f9b-dc91-40f4-b364-98a26aaa0570",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political theory",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): Legitimacy based on consent versus legitimacy manufactured through indoctrination in sustaining political rule.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "fb56421b-3af1-4c07-abce-45f3f795cae6",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Modern Indian political history",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): The role of peasant movements between 1857 and Indian independence.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4cceeb6a-c89d-4cc9-898b-af661027d82c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Modern Indian political history",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): The Dalit perspective on the Indian National Movement.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "a61f4d78-2583-4a74-8581-17dd871d3b5b",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian politics",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): Land-reform programmes and the constitutional amendments associated with them.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "26104b83-039e-40ff-8e22-2ecbef150946",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian politics",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): Factors shaping the political landscape of Jammu and Kashmir after 2019.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4beff9aa-036f-4ddc-bbc1-cbc1a006b5cc",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Governance and rights",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): The National Human Rights Commission's performance in achieving its objectives.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "71a4eb04-072b-4182-9637-1b44b439f577",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian Parliament",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): Parliamentary committees as part of the legislative process and as forums for exchange between the two Houses.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f04870eb-a010-4ef7-a991-5ddb5b03a6e8",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian Constitution",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): Constitutional provisions and the nature of the Supreme Court's advisory jurisdiction.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "bc46f08e-c430-4807-a184-7a66364e4c69",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Federalism",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Whether recent developments in Indian politics have weakened the spirit of Indian federalism.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f29f6b14-b2fa-47a0-b368-009604a10187",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Gender and governance",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Barriers to women's participation in local governance under political decentralisation.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ff09cbe8-d2f1-41dd-afe7-b58dc80b8aa7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Caste and politics",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Caste as an axis of political mobilisation and the extent to which a caste census may address public aspirations.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2474b578-86d4-4d27-8c6b-b2f4773b61a8",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Election Commission",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): The debate around the procedure for appointing the Chief Election Commissioner and Election Commissioners.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "16165eec-183e-4851-856f-e646105487bc",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian politics",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): The Population Census 2027 decision and the renewed debate over delimitation in India.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "470ae62a-87b4-4e5d-abf1-8a3f4edde4a9",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political economy",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): The Nehruvian approach to planning and economic development and its role in laying the foundations of modern India's growth.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "78c73bee-62ec-44a8-b5e8-d9d5633a8bca",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian politics",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): The role of political parties in bringing historically disadvantaged groups into India's political mainstream.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-i-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
+    },
+    "status": "published"
   }
 ]

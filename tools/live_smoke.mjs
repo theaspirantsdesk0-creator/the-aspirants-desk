@@ -117,14 +117,15 @@ try {
     throw new Error('UPSC chapter counter or learning workspace is not exam-scoped: ' + JSON.stringify(upscChapterAudit));
   }
   const examPackExpectations = [
-    { exam: 'TNPSC Group 1', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
-    { exam: 'SSC CGL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language'] },
+    { exam: 'UPSC CSE', subjects: ['Polity', 'Modern history', 'CSAT'] },
+    { exam: 'TNPSC Group 1', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration', 'General Awareness', 'General Science & Physics'] },
+    { exam: 'SSC CGL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness', 'General Science & Physics'] },
     { exam: 'Banking PO', subjects: ['Quantitative Aptitude', 'Reasoning Ability', 'English Language', 'Banking Awareness', 'Financial & Economic Awareness', 'Computer Aptitude'] },
-    { exam: 'TNPSC Group 2 / 2A', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
-    { exam: 'TNPSC Group 4', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration'] },
-    { exam: 'SSC CHSL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness'] },
+    { exam: 'TNPSC Group 2 / 2A', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration', 'General Awareness', 'General Science & Physics'] },
+    { exam: 'TNPSC Group 4', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration', 'General Awareness', 'General Science & Physics'] },
+    { exam: 'SSC CHSL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness', 'General Science & Physics'] },
     { exam: 'SSC JE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Intelligence & Reasoning', 'General Science & Physics'] },
-    { exam: 'RRB NTPC', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness'] },
+    { exam: 'RRB NTPC', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness', 'General Science & Physics'] },
     { exam: 'RRB JE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Intelligence & Reasoning', 'General Science & Physics'] },
     { exam: 'Banking Clerk', subjects: ['Quantitative Aptitude', 'Reasoning Ability', 'English Language', 'Banking Awareness', 'Financial & Economic Awareness', 'Computer Aptitude'] },
     { exam: 'GATE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'Quantitative Aptitude'] },
@@ -157,6 +158,7 @@ try {
         expectedChapterCount: (window.TAD_GET_EXAM_SUBJECTS?.() || []).reduce((sum, subject) =>
           sum + (Array.isArray(notes[subject]) ? notes[subject].length : 0), 0),
         chapterCounter: document.getElementById('kpiRead')?.textContent || '',
+        sidebarChapterCount: Number(document.getElementById('chapterNoteCount')?.textContent || 0),
         notePackExam: window.TAD_NOTE_PACK?.exam || '',
         notePackChapterCount: window.TAD_NOTE_PACK?.chapters?.length || 0,
         snapshotTitle: document.getElementById('tadSnapshotTitle')?.textContent || '',
@@ -164,15 +166,21 @@ try {
       };
     }, expected.subjects);
     const displayedChapterCount = Number(audit.chapterCounter.match(/\/\s*(\d+)/)?.[1] || -1);
-    if (!audit.packLoaded || audit.countdownText !== 'Check notice' || audit.missingFolders.length || audit.weakLessonData.length ||
+    const expectedUpsc = expected.exam === 'UPSC CSE';
+    if (!audit.packLoaded || (!expectedUpsc && audit.countdownText !== 'Check notice') ||
+        audit.missingFolders.length || audit.weakLessonData.length ||
         Object.values(audit.declaredCounts).some(count => count < 4) ||
-        audit.selectedExam !== expected.exam || audit.expectedChapterCount < 1 ||
+        audit.selectedExam !== expected.exam || audit.expectedChapterCount < 1 || audit.expectedChapterCount >= 300 ||
         displayedChapterCount !== audit.expectedChapterCount ||
+        audit.sidebarChapterCount !== audit.expectedChapterCount ||
         audit.notePackExam !== expected.exam || audit.notePackChapterCount !== audit.expectedChapterCount ||
         !audit.snapshotTitle.includes(expected.exam) || !audit.trackerTitle.includes(expected.exam)) {
       throw new Error('Other-exam workspace or chapter totals are not scoped to ' + expected.exam + ': ' + JSON.stringify(audit));
     }
-    examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length });
+    examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length, chapters: displayedChapterCount });
+  }
+  if (new Set(examPackAudit.map(item => item.chapters)).size < 8) {
+    throw new Error('Chapter counts must vary across selected examination profiles: ' + JSON.stringify(examPackAudit));
   }
   // The daily test filter must contain a usable practice set for each non-UPSC exam.
   const otherExamQuestionAudit = await page.evaluate(() => {
