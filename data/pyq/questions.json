@@ -2710,5 +2710,557 @@
       "method": "Visually inspected the official UPSC Civil Services (Main) Examination 2025 Anthropology Paper II PDF, printed pages 2–4. Confirmed the question/subpart number, topic and marks. Stored wording is an original non-verbatim topic reference, not a transcription."
     },
     "status": "published"
+  },
+  {
+    "id": "d136c3f3-1fee-419a-bbcc-2acfa049e345",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Kinship",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Theoretical significance of the Purum kinship system.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "9a36ec46-7941-4715-8f9e-ecc5d3f3e2d8",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Palaeoanthropology",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Osteodontokeratic culture and the makers associated with it.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6ff17909-f944-4825-8fc4-bfbe1e1fc3a9",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Primatology",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Smell as a signalling mechanism among non-human primates.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "654848f8-3579-45dd-9a88-2be90de078c2",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Anthropological theory",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): Culture and embodiment.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c9819a41-2f62-4304-9188-cc8f920bc2a5",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Anthropological theory",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): A comparison of Clifford Geertz's and Victor Turner's symbolic approaches to understanding culture.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ece6cc15-ec94-46a4-87f4-9239173d92cf",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Biocultural anthropology",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): How political economy is combined with ecological and adaptability perspectives in biocultural anthropology.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d76869ff-b86b-41c0-b0cb-19f317125f81",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Nutritional anthropology",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Anthropological assessment of community nutritional status and the intersection of ecology, culture and social inequality in nutritional anthropology.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b9ab2082-f41a-473d-88fe-6580a878b542",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Anthropological theory",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Limitations of treating culture as an integrated and closed system when interpreting contemporary society.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d9bc4de3-b104-4335-8211-c543238010c3",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Anthropological theory",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Anthropology's contribution to a multidimensional understanding of human beings by bridging science and the humanities.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "34d837c2-9ba0-4921-ac1b-46f68d102ddd",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Anthropological theory",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): A critical assessment of James Frazer's evolutionist theory and the place of religion in modernity.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "43616e11-f458-41b3-a4a5-2296e1c9999c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Ethnography",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): Multispecies, multi-sited and critical ethnography.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b274abd1-1b6c-4b5f-a2c6-293d9eddf72d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Human evolution",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): The evolutionary significance of menopause.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4976d0a5-50a0-4b1b-9122-64470764b0c8",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Archaeological science",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): The fission-track dating method and its applications.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "5e591fd8-e6db-4699-be8a-811520761b75",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Biological anthropology",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): The foetal origins of adult disease and David Barker's contribution.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2c849fc0-a5c0-4946-a845-9b93f3de4ef2",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Human genetics",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): Genetic markers and their applications to population variation, disease association and forensic research.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7d793c67-714c-4cd7-9d33-7a781567fa11",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Biological anthropology",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): The increasing scientific orientation of biological anthropology from the mid-twentieth century.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6f107beb-9ced-431c-9517-f8d2eaf5160c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Linguistic anthropology",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Theoretical perspectives in linguistic anthropology on the relationship between culture, language and thought.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "fe29b9f9-e4a3-4b37-b6d2-cf9027148304",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Kinship and marriage",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): How variation in marriage forms led to new understandings of social reproduction, kinship and family.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7ff59d7f-38d5-4cbd-8a74-32e9f3b17b33",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Archaeology",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Major theories about the origins of food production and the transformation of subsistence economies.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "0517a6c8-4b9e-47c1-a4a1-765f66bf491c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Human evolution",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): A critical discussion of Africa's central role in accounts of human evolution.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d4de5899-ec6d-41d3-b932-d302a7ee7687",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Anthropological theory",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): The relevance of postmodernist theory to social justice and the empowerment of marginalised communities.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "9c7624f7-4bf2-4845-913d-c36db565a56a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Human genetics",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): The contribution of genome-wide association studies to understanding health and disease.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f7288488-d88d-4658-8fbe-bc855aa24b45",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Anthropology",
+    "optional_subject": "",
+    "topic": "Forensic anthropology",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): The forensic value of human remains and the technique of facial reconstruction.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Anthropology Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the wording is recorded only as a non-verbatim topic reference and not as a visual-transcription claim."
+    },
+    "status": "published"
   }
 ]

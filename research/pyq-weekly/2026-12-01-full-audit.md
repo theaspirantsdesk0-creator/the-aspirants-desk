@@ -56,6 +56,13 @@
 - All stored descriptions remain paraphrased topic references, not verbatim question text.
 - The 2025 Anthropology Paper II question-topic index is now complete at subpart level (28/28); Paper I still has only five indexed subparts.
 
+### 9. 2025 Anthropology Paper I — full subpart topic index
+- The official UPSC-hosted Anthropology Paper I PDF opens as indexed text and identifies the 2025 paper, eight questions, and two sections.
+- Its indexed text exposes all 28 question subparts and their marks. An independent subject-paper index corroborates the question/subpart list.
+- Added the remaining 23 paraphrased topic references; the five previously published references were retained.
+- Paper I subpart topic coverage is now 28/28; Paper II remains 28/28.
+- Limitation: page-image capture for this PDF was unavailable in this session. The added rows' provenance methods explicitly say they were checked against official PDF indexed text, not visually transcribed. No verbatim question text or answers were added.
+
 ## Current repository inventory
 
 - Planned paper records: 2,575.
@@ -63,28 +70,27 @@
 - Official source found but not verified: 80.
 - Not checked: 2,466.
 - The document catalogue's `published_entries=0` is a document-inventory status count; it is not the Supabase question publication count.
-- Static `data/pyq/questions.json` now mirrors all 113 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
+- Static `data/pyq/questions.json` now mirrors all 136 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
 - The inventory was regenerated from `coverage.json`, `2025-source-discovery.json`, and `verified-documents.json`; it reconciles to 29 verified, 80 source-found, and 2,466 not checked.
 
 ## Current question database
-- Total records: 113.
-- Source-verified: 113.
-- Published: 113.
+- Total records: 136.
+- Source-verified: 136.
+- Published: 136.
 - Unverified or test rows: 0.
-- Breakdown: Anthropology Paper I = 5; Anthropology Paper II = 28; Essay = 8; General Studies Papers I–III = 20 each; General Studies Paper IV = 12.
-- All 113 are non-verbatim topic references with question/subpart numbers and official UPSC PDF links; no answer key is included.
+- Breakdown: Anthropology Paper I = 28; Anthropology Paper II = 28; Essay = 8; General Studies Papers I–III = 20 each; General Studies Paper IV = 12.
+- All 136 are non-verbatim topic references with question/subpart numbers and official UPSC PDF links; no answer key is included.
 
 ## Validation limits
-- The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II and 32-record GS III/IV additions are mirrored into the static fallback in follow-up changes; each follow-up requires its own post-merge checks.
+- The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II, 32-record GS III/IV, and two 23-record Anthropology optional batches are mirrored into the static fallback in follow-up changes; each follow-up requires its own post-merge checks.
 - The 2024 CSAT paper PDF and official key could not be opened by the current retrieval service in this run, so no question-level CSAT import was made.
 
 ## Remaining work — not marked complete
 1. 2024 CSAT Q1–10 exact transcription and official key verification.
 2. 2024 Prelims GS I Q1–10 exact transcription and official key verification.
 3. More question references from 2025 Anthropology Papers I and II.
-4. Add more verified 2025 Anthropology Paper I subparts (Paper II is covered at 28/28 subpart level).
-5. Remaining 2025 optional papers and literature optionals.
-6. 2024 CSAT and Prelims GS I question-level topic verification; official answer-key mapping remains a separate step.
-7. Historical coverage from 2001–2023 across Prelims, Mains and optional papers.
+4. Remaining 2025 optional papers and literature optionals.
+5. 2024 CSAT and Prelims GS I question-level topic verification; official answer-key mapping remains a separate step.
+6. Historical coverage from 2001–2023 across Prelims, Mains and optional papers.
 
 No unverified question or guessed answer was published.
