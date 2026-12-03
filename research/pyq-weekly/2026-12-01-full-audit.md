@@ -7,14 +7,14 @@
 - PDF heading confirms Civil Services (Main) Examination 2025, Anthropology Paper I, 3 hours, 250 marks.
 - Repository inventory status changed from source_found to verified.
 - Added the paper to `data/pyq/verified-documents.json`.
-- Added five question-topic reference records to Supabase for Q1(a), Q2(a), Q3(c), Q4(b), Q5(d), with marks and direct official PDF source.
+- Added 28 question/subpart topic references to Supabase for the complete Paper I question structure, including marks and the direct official PDF source.
 - Database display text explicitly says “Topic reference only (not verbatim)”; the official PDF link is the source for exact wording.
-- Five records are source-verified and published.
+- Paper I topic coverage is now 28/28. The records were checked against official PDF indexed text; the page-image endpoint was unavailable in that session.
 
 ### 2. 2025 Anthropology Paper II
 - Existing official document record retained as verified.
-- Four question-topic references retained in Supabase for Q1(a), Q2(a), Q3(a), Q4(a).
-- All four are source-verified and published; stored text is explicitly non-verbatim topic reference, not purported exact question text.
+- The four initial references were expanded by 24 additional subpart topic references.
+- Paper II now has 28/28 subparts indexed; all are source-verified and published as explicitly non-verbatim topic references.
 - Research report: `research/pyq-weekly/2026-12-01-anthropology-2025-paper-ii.md`.
 
 ### 3. PYQ tracker accuracy fix
@@ -25,7 +25,7 @@
 
 ### 4. Database cleanup
 - Removed the single unpublished, unverified TEST QUESTION row.
-- Post-cleanup query confirms 9 total records, all 9 source-verified, all 9 published, and zero test rows.
+- At the initial cleanup stage, the query confirmed 9 source-verified and published records and zero test rows. Subsequent batches expanded the bank; the current total is reported in the final reconciliation below.
 - Breakdown: 2025 Anthropology Optional Paper I = 5 records; Paper II = 4 records.
 
 ### 5. CSAT status correction
@@ -54,14 +54,22 @@
 - The first four verified references were already published; 24 additional subpart topic references have now been added.
 - Each entry has the exact question/subpart identifier, its marks, the official PDF link and a verification method.
 - All stored descriptions remain paraphrased topic references, not verbatim question text.
-- The 2025 Anthropology Paper II question-topic index is now complete at subpart level (28/28); Paper I still has only five indexed subparts.
+- The 2025 Anthropology Paper II question-topic index is complete at 28/28 subparts. Paper I is also complete at 28/28; its indexed-text limitation is documented in section 9.
 
 ### 9. 2025 Anthropology Paper I — full subpart topic index
 - The official UPSC-hosted Anthropology Paper I PDF opens as indexed text and identifies the 2025 paper, eight questions, and two sections.
 - Its indexed text exposes all 28 question subparts and their marks. An independent subject-paper index corroborates the question/subpart list.
 - Added the remaining 23 paraphrased topic references; the five previously published references were retained.
-- Paper I subpart topic coverage is now 28/28; Paper II remains 28/28.
+- Paper I and Paper II subpart topic coverage are both 28/28.
 - Limitation: page-image capture for this PDF was unavailable in this session. The added rows' provenance methods explicitly say they were checked against official PDF indexed text, not visually transcribed. No verbatim question text or answers were added.
+
+### 10. 2025 PSIR Paper I — complete subpart topic index
+- The official UPSC-hosted 2025 PSIR Paper I PDF was checked through its indexed text; the paper identifies eight main questions and 28 subparts with their marks.
+- Added all 28 question/subpart topic references to Supabase and the static fallback.
+- The PDF page-image endpoint was unavailable in this session; the provenance method explicitly records indexed-text verification rather than visual inspection.
+- A separate four-page transcription was used only as corroboration; the official UPSC PDF remains the source of record.
+- Every stored description is labelled “Topic reference only (not verbatim)” and links to the direct official UPSC PDF.
+- PSIR Paper I subpart index: 28/28.
 
 ## Current repository inventory
 
@@ -70,16 +78,16 @@
 - Official source found but not verified: 80.
 - Not checked: 2,466.
 - The document catalogue's `published_entries=0` is a document-inventory status count; it is not the Supabase question publication count.
-- Static `data/pyq/questions.json` now mirrors all 136 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
+- Static `data/pyq/questions.json` now mirrors all 164 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
 - The inventory was regenerated from `coverage.json`, `2025-source-discovery.json`, and `verified-documents.json`; it reconciles to 29 verified, 80 source-found, and 2,466 not checked.
 
 ## Current question database
-- Total records: 136.
-- Source-verified: 136.
-- Published: 136.
+- Total records: 164.
+- Source-verified: 164.
+- Published: 164.
 - Unverified or test rows: 0.
-- Breakdown: Anthropology Paper I = 28; Anthropology Paper II = 28; Essay = 8; General Studies Papers I–III = 20 each; General Studies Paper IV = 12.
-- All 136 are non-verbatim topic references with question/subpart numbers and official UPSC PDF links; no answer key is included.
+- Breakdown: Anthropology Papers I–II = 28 each; PSIR Paper I = 28; Essay = 8; General Studies Papers I–III = 20 each; General Studies Paper IV = 12.
+- All 164 are non-verbatim topic references with question/subpart numbers and official UPSC PDF links; no answer key is included.
 
 ## Validation limits
 - The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II, 32-record GS III/IV, and two 23-record Anthropology optional batches are mirrored into the static fallback in follow-up changes; each follow-up requires its own post-merge checks.
