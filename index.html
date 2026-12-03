@@ -3261,7 +3261,6 @@ Only publish after verifying every question, key and source.</p>
   };
   const sylTopics = () => SYLLABI[selectedExam] || SYLLABI["UPSC CSE"];
   window.TAD_GET_EXAM_SYLLABUS = () => sylTopics().slice();
-  window.TAD_GET_EXAM_SYLLABUS = () => sylTopics().slice();
   // UPSC keeps its original plain keys so saved progress is not lost; other exams are namespaced.
   const sylKey = (t) => (selectedExam === "UPSC CSE" ? t : selectedExam + "::" + t);
   const sylPct = () => {
