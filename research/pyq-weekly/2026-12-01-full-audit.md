@@ -48,6 +48,14 @@
 - The GS III and GS IV URLs were standardised to the direct official archive links. GS IV Q3's summary was refined to reflect the three quotations' themes.
 - Supabase now contains 89 published and source-verified records; this batch synchronises the static fallback to the same 89 IDs.
 
+### 8. 2025 Anthropology Paper II — full subpart coverage
+- Visually reviewed all four pages of the official UPSC 2025 Anthropology Paper II PDF.
+- Confirmed all 28 subparts across Questions 1–8: Q1(a–e), Q2(a–c), Q3(a–c), Q4(a–c), Q5(a–e), Q6(a–c), Q7(a–c), Q8(a–c).
+- The first four verified references were already published; 24 additional subpart topic references have now been added.
+- Each entry has the exact question/subpart identifier, its marks, the official PDF link and a verification method.
+- All stored descriptions remain paraphrased topic references, not verbatim question text.
+- The 2025 Anthropology Paper II question-topic index is now complete at subpart level (28/28); Paper I still has only five indexed subparts.
+
 ## Current repository inventory
 
 - Planned paper records: 2,575.
@@ -55,16 +63,16 @@
 - Official source found but not verified: 80.
 - Not checked: 2,466.
 - The document catalogue's `published_entries=0` is a document-inventory status count; it is not the Supabase question publication count.
-- Static `data/pyq/questions.json` now mirrors all 89 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
+- Static `data/pyq/questions.json` now mirrors all 113 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
 - The inventory was regenerated from `coverage.json`, `2025-source-discovery.json`, and `verified-documents.json`; it reconciles to 29 verified, 80 source-found, and 2,466 not checked.
 
 ## Current question database
-- Total records: 89.
-- Source-verified: 89.
-- Published: 89.
+- Total records: 113.
+- Source-verified: 113.
+- Published: 113.
 - Unverified or test rows: 0.
-- Breakdown: Anthropology Papers I–II = 9; Essay = 8; General Studies Paper I = 20; General Studies Paper II = 20; General Studies Paper III = 20; General Studies Paper IV = 12.
-- All 89 are non-verbatim topic references with question numbers and official UPSC PDF links; no answer key is included.
+- Breakdown: Anthropology Paper I = 5; Anthropology Paper II = 28; Essay = 8; General Studies Papers I–III = 20 each; General Studies Paper IV = 12.
+- All 113 are non-verbatim topic references with question/subpart numbers and official UPSC PDF links; no answer key is included.
 
 ## Validation limits
 - The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II and 32-record GS III/IV additions are mirrored into the static fallback in follow-up changes; each follow-up requires its own post-merge checks.
@@ -74,8 +82,9 @@
 1. 2024 CSAT Q1–10 exact transcription and official key verification.
 2. 2024 Prelims GS I Q1–10 exact transcription and official key verification.
 3. More question references from 2025 Anthropology Papers I and II.
-4. Remaining 2025 optional papers and literature optionals.
-5. 2024 CSAT and Prelims GS I question-level topic verification; official answer-key mapping remains a separate step.
-6. Historical coverage from 2001–2023 across Prelims, Mains and optional papers.
+4. Add more verified 2025 Anthropology Paper I subparts (Paper II is covered at 28/28 subpart level).
+5. Remaining 2025 optional papers and literature optionals.
+6. 2024 CSAT and Prelims GS I question-level topic verification; official answer-key mapping remains a separate step.
+7. Historical coverage from 2001–2023 across Prelims, Mains and optional papers.
 
 No unverified question or guessed answer was published.
