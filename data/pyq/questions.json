@@ -1366,5 +1366,773 @@
       "method": "Manually inspected the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper II PDF, printed pages 2–4; confirmed question numbers 1–20 and marks. Stored wording is a non-verbatim topic reference, not a transcription."
     },
     "status": "published"
+  },
+  {
+    "id": "5247052f-5422-4143-aa0b-4becefff0ec4",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Human development",
+    "question_type": "descriptive",
+    "question_number": "1",
+    "question": "Topic reference only (not verbatim): Human Development Index and inequality-adjusted HDI: differences and usefulness for measuring inclusive growth in India.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "1e2222b5-4578-4749-8e37-2ab2ab7db135",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Internal security and development",
+    "question_type": "descriptive",
+    "question_number": "10",
+    "question": "Topic reference only (not verbatim): Effects of Left Wing Extremism on affected communities and broad government measures to address it.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4ce8f714-dcff-4010-af21-f310b119423a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Public finance",
+    "question_type": "descriptive",
+    "question_number": "11",
+    "question": "Topic reference only (not verbatim): Fiscal Health Index as a tool to assess state finances and encourage prudent, sustainable fiscal policy.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7c990aef-2042-44ed-81a7-280cafd75de2",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Industry and policy",
+    "question_type": "descriptive",
+    "question_number": "12",
+    "question": "Topic reference only (not verbatim): Rationale, achievements and possible improvements to the Production Linked Incentive scheme.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "93662c66-a640-439f-98bb-e6e8657c3fd4",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Water resources",
+    "question_type": "descriptive",
+    "question_number": "13",
+    "question": "Topic reference only (not verbatim): Drivers of groundwater depletion in India and government measures to reduce it.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "22a9255b-affe-4e0a-b53b-f4304741fe55",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Food processing",
+    "question_type": "descriptive",
+    "question_number": "14",
+    "question": "Topic reference only (not verbatim): Potential of India's food-processing industries and public measures to create employment.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6a840024-d530-40d7-a357-682f6ae53128",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Agricultural technology",
+    "question_type": "descriptive",
+    "question_number": "15",
+    "question": "Topic reference only (not verbatim): Applications of nanotechnology in agriculture and its potential socioeconomic benefits for farmers.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "bb28dba9-8333-47f0-a2ea-a9d0dd48eb6a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Technology and industry",
+    "question_type": "descriptive",
+    "question_number": "16",
+    "question": "Topic reference only (not verbatim): Challenges to India's semiconductor industry and main features of the India Semiconductor Mission.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f74e603b-aa95-4f6d-96a4-d6bcd689cc66",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Environment and resources",
+    "question_type": "descriptive",
+    "question_number": "17",
+    "question": "Topic reference only (not verbatim): Environmental risks associated with mining and measures to reduce them.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6a7c4276-4356-45bd-a875-74fb01ae1cac",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Climate policy",
+    "question_type": "descriptive",
+    "question_number": "18",
+    "question": "Topic reference only (not verbatim): India's climate commitments under the Paris Agreement, COP26 and the 2022 update to its NDC.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6919f4f6-f623-43d3-9fd6-194de82d7e31",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Internal security",
+    "question_type": "descriptive",
+    "question_number": "19",
+    "question": "Topic reference only (not verbatim): Internal-security and peace-process challenges in the North-East and the role of recent peace accords.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "068ac535-465b-4832-bb30-15d20d228b77",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "International trade",
+    "question_type": "descriptive",
+    "question_number": "2",
+    "question": "Topic reference only (not verbatim): Economic challenges for India as global trade shifts from free trade and multilateralism toward protectionism and bilateralism.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "8c34b322-760d-4161-b044-c7e7e63103f7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Maritime security",
+    "question_type": "descriptive",
+    "question_number": "20",
+    "question": "Topic reference only (not verbatim): Importance of maritime security for India's trade, key maritime/coastal challenges and policy directions.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2ab75331-4f6d-496d-90db-e7a72acff8e3",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Agriculture",
+    "question_type": "descriptive",
+    "question_number": "3",
+    "question": "Topic reference only (not verbatim): Factors shaping Indian farmers' choices of high-value crops.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "77e7ff32-27d2-4b2a-a702-30fd1be06892",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Agriculture and logistics",
+    "question_type": "descriptive",
+    "question_number": "4",
+    "question": "Topic reference only (not verbatim): Scope and importance of supply-chain management for agricultural commodities in India.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c567d58c-266e-4bcf-bc0e-a83cbb102adb",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Science and energy",
+    "question_type": "descriptive",
+    "question_number": "5",
+    "question": "Topic reference only (not verbatim): India's contribution to ITER and the implications of successful international fusion-energy research.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "102a0249-db4e-4411-9464-d2e7acd61835",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Energy and biotechnology",
+    "question_type": "descriptive",
+    "question_number": "6",
+    "question": "Topic reference only (not verbatim): Clean technologies and biotechnology as routes to India's energy independence by 2047.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "93b5542d-d13d-41a2-93e6-4488ba3cc496",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Climate technology",
+    "question_type": "descriptive",
+    "question_number": "7",
+    "question": "Topic reference only (not verbatim): Carbon capture, utilisation and storage and its potential role in addressing climate change.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "996413a3-38a7-4765-aede-38c3254e5e22",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Water resources",
+    "question_type": "descriptive",
+    "question_number": "8",
+    "question": "Topic reference only (not verbatim): Causes of seawater intrusion into coastal aquifers and measures to address it.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2aa1dd95-f090-4420-beea-cccc2fcc6bc4",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper III",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Internal security",
+    "question_type": "descriptive",
+    "question_number": "9",
+    "question": "Topic reference only (not verbatim): Forms of terrorism in India and the broad categories of state responses.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-III-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper III PDF, printed pages 2–6; confirmed question numbers 1–20 and marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "8d07a71f-f6c7-4d87-8089-154d2c92b0bb",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Digital ethics and constitutional morality",
+    "question_type": "descriptive",
+    "question_number": "1",
+    "question": "Topic reference only (not verbatim): Ethical dilemmas created by social media and digital communication, alongside constitutional morality in public service.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "59ebd003-f047-49f5-8181-7324a9fdfac0",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Probity in procurement",
+    "question_type": "descriptive",
+    "question_number": "10",
+    "question": "Topic reference only (not verbatim): Procurement integrity, pressure from a reporting officer, financial approval limits and improper contract splitting.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7adfb3e1-ccd9-48de-a911-74a882d0a2a2",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Public accountability and welfare delivery",
+    "question_type": "descriptive",
+    "question_number": "11",
+    "question": "Topic reference only (not verbatim): Restoring a rural employment programme after wage-payment irregularities, poor records, fictitious beneficiaries and fund mismanagement.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d3acf349-65da-417e-b6c6-5c81f703fb3f",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Humanitarian ethics and public administration",
+    "question_type": "descriptive",
+    "question_number": "12",
+    "question": "Topic reference only (not verbatim): A border administrator's humanitarian and legal responsibilities when civilians and uniformed personnel arrive during a neighbouring-country crisis.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "84cba754-86fe-45c0-a7ff-8b24fa7a48e6",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Conflict, security and environment",
+    "question_type": "descriptive",
+    "question_number": "2",
+    "question": "Topic reference only (not verbatim): Ethical questions about conflict and diplomacy, and environmental clearances for development in sensitive border areas.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ba073ba7-3bf5-452f-b33f-d6caf12ec999",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Ethical thinkers and values",
+    "question_type": "descriptive",
+    "question_number": "3",
+    "question": "Topic reference only (not verbatim): Three philosophical quotations on composure under adversity, changing one’s outlook, and the moral strength of society.",
+    "marks": 30,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ce72ccf3-4d11-4043-95be-bf7186b76511",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Ethical reasoning and philosophy",
+    "question_type": "descriptive",
+    "question_number": "4",
+    "question": "Topic reference only (not verbatim): Reasoning and critical thinking within an ethical framework when implementing welfare schemes, and the contemporary relevance of Mahavira's teachings.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d46a692a-c26e-4c27-b9c3-f5aaffd5563f",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Duty and public service",
+    "question_type": "descriptive",
+    "question_number": "5",
+    "question": "Topic reference only (not verbatim): Duty, responsibility and personal fulfilment in civil service, including the role of a public servant as an enabler of holistic development.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "1bb67fb5-d080-400e-b334-5526bebfd67a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Work culture and accountability",
+    "question_type": "descriptive",
+    "question_number": "6",
+    "question": "Topic reference only (not verbatim): Codes of ethics, value-based and compliance-based work culture, and accountability in the use of public funds.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ffb48bc9-9227-4683-b0d1-cd82dec8ba0b",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Public duty and personal responsibility",
+    "question_type": "descriptive",
+    "question_number": "7",
+    "question": "Topic reference only (not verbatim): A district administrator balancing disaster-relief leadership with a serious family emergency.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "a36121b4-5948-4920-a3d7-d237c7401d10",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Development and environmental ethics",
+    "question_type": "descriptive",
+    "question_number": "8",
+    "question": "Topic reference only (not verbatim): Ethical trade-offs between housing for disadvantaged groups and protecting forests, biodiversity and local livelihoods.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
+  },
+  {
+    "id": "3f8c333a-0a65-4955-a13f-f7c232e80bf6",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "General Studies Paper IV",
+    "year": 2025,
+    "subject": "General Studies",
+    "optional_subject": "",
+    "topic": "Integrity and conflict of interest",
+    "question_type": "descriptive",
+    "question_number": "9",
+    "question": "Topic reference only (not verbatim): Conflicts of interest involving a public works official, family business interests and political pressure around infrastructure contracts.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/sites/default/files/GENERAL-STUDIES-PAPER-IV-QP-CSM-25-010925.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-01",
+      "method": "Reviewed the official UPSC-hosted Civil Services (Main) Examination 2025 General Studies Paper IV PDF, printed pages 2–15; confirmed all twelve main questions, subparts and aggregate marks. The saved wording is an original non-verbatim topic reference, not a transcription."
+    },
+    "status": "published"
   }
 ]
