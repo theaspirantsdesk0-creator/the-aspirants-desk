@@ -581,7 +581,24 @@ try {
   if (verifiedTrackerRows < 1 || verifiedTrackerRows > 25) throw new Error('PYQ tracker verified-status filter returned an unexpected row count');
   const trackerStatuses = await page.locator('#pyqTrackerRows .pyq-status').allTextContents();
   if (trackerStatuses.some(value => value.trim() !== 'Verified')) throw new Error('PYQ tracker status filter returned a non-verified row');
+  // The 2024 Prelims records expose official answer-key source links without
+  // implying that the key PDFs have been retrieved or mapped question by question.
+  await page.locator('#pyqTrackerSubject').selectOption('ALL');
+  await page.locator('#pyqTrackerStage').selectOption('Prelims');
+  const prelims2024KeyLinks = page.locator('#pyqTrackerRows a[data-pyq-answer-key="true"]');
+  if (await prelims2024KeyLinks.count() !== 2) throw new Error('2024 Prelims tracker should expose both official answer-key source links');
+  const keyLinkAudit = await prelims2024KeyLinks.evaluateAll(links => links.map(link => ({
+    href: link.href,
+    label: link.textContent.trim(),
+    cellText: link.parentElement?.innerText || ''
+  })));
+  if (keyLinkAudit.some(item => !item.href.startsWith('https://www.upsc.gov.in/') ||
+      item.label !== 'Official answer key PDF' ||
+      !item.cellText.includes('question mapping pending verification'))) {
+    throw new Error('2024 official answer-key links must be clearly labelled as not yet mapped: ' + JSON.stringify(keyLinkAudit));
+  }
   await page.locator('#pyqTrackerSubject').selectOption({ label: 'Anthropology' });
+  await page.locator('#pyqTrackerStage').selectOption('ALL');
   const anthropologyRows = await trackerRows.count();
   if (anthropologyRows < 1 || anthropologyRows > 25) throw new Error('PYQ tracker optional-subject filter returned an unexpected row count');
   const anthropologySubjects = await page.locator('#pyqTrackerRows tr td:nth-child(4)').allTextContents();
