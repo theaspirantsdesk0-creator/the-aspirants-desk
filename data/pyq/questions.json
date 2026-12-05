@@ -4848,5 +4848,93 @@
       "method": "Checked official UPSC-hosted 2024 General Studies Paper II (CSAT) PDF indexed English text for questions 1–2. The retrieved official PDF page identifies booklet code B. Records contain non-verbatim topic references only; no answer key or answer options are included."
     },
     "status": "published"
+  },
+  {
+    "id": "3381bae7-7d26-4f8a-9d37-9780e262ef0f",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper II (CSAT) · Set B",
+    "year": 2024,
+    "subject": "Economy",
+    "topic": "Fiscal and monetary policy coordination in controlling inflation",
+    "question_type": "mcq",
+    "question_number": "3",
+    "question": "Topic reference only (not verbatim): Fiscal and monetary policy coordination in controlling inflation.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Checked the official UPSC-hosted 2024 General Studies Paper II (CSAT) English indexed text for questions 3–6. The retrieved pages identify booklet code B (KSPC-B-GSPT/61A). Records are non-verbatim topic references only; no options or answer key are included."
+    },
+    "status": "published"
+  },
+  {
+    "id": "e4362cf3-c8eb-4fdf-a9de-a3cb8abf7438",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper II (CSAT) · Set B",
+    "year": 2024,
+    "subject": "Economy",
+    "topic": "Fiscal policy and government borrowing: inference and assumption testing",
+    "question_type": "mcq",
+    "question_number": "4",
+    "question": "Topic reference only (not verbatim): Fiscal policy and government borrowing: inference and assumption testing.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Checked the official UPSC-hosted 2024 General Studies Paper II (CSAT) English indexed text for questions 3–6. The retrieved pages identify booklet code B (KSPC-B-GSPT/61A). Records are non-verbatim topic references only; no options or answer key are included."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00ab1dd5-33d7-4abf-9ce4-4a876d79f3d9",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper II (CSAT) · Set B",
+    "year": 2024,
+    "subject": "Quantitative aptitude",
+    "topic": "Minimum cuts needed to divide a cube into 64 identical pieces",
+    "question_type": "mcq",
+    "question_number": "5",
+    "question": "Topic reference only (not verbatim): Minimum cuts needed to divide a cube into 64 identical pieces.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Checked the official UPSC-hosted 2024 General Studies Paper II (CSAT) English indexed text for questions 3–6. The retrieved pages identify booklet code B (KSPC-B-GSPT/61A). Records are non-verbatim topic references only; no options or answer key are included."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4c1882ff-685d-49ba-a59d-15dd038290c1",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper II (CSAT) · Set B",
+    "year": 2024,
+    "subject": "Quantitative aptitude",
+    "topic": "Arithmetic expression evaluation under restricted operator-use conditions",
+    "question_type": "mcq",
+    "question_number": "6",
+    "question": "Topic reference only (not verbatim): Arithmetic expression evaluation under restricted operator-use conditions.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Checked the official UPSC-hosted 2024 General Studies Paper II (CSAT) English indexed text for questions 3–6. The retrieved pages identify booklet code B (KSPC-B-GSPT/61A). Records are non-verbatim topic references only; no options or answer key are included."
+    },
+    "status": "published"
   }
 ]
