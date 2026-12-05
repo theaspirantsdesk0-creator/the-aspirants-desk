@@ -274,7 +274,7 @@
       "source": "UPSC official PDF",
       "verification": {
         "verified_at": "2026-12-05",
-        "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 numbered questions. The official indexed English page for Q1–Q2 was checked and shows booklet code B (KSPC-B-GSPT/61A). Two non-verbatim topic references were published for this booklet. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
+        "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 numbered questions. Official indexed English PDF pages for Q1–Q6 were checked; the footer identifies booklet B (KSPC-B-GSPT/61A). Six non-verbatim topic references were published for this booklet. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
       },
       "answer_key_url": "https://www.upsc.gov.in/sites/default/files/AnsKey-CivilServicesPExam-2024-GeneralStudies-II-210525.pdf",
       "answer_key_status": "source_found_not_verified",
