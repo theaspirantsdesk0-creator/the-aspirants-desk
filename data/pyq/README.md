@@ -26,7 +26,7 @@ The coverage manifest targets 2001–2025 for Prelims GS I and CSAT, Mains Essay
 
 The static fallback and Supabase question archive now contain 201 source-verified, published topic references. A 2024 Prelims GS Paper I first batch adds nine non-verbatim references (Q1–Q4 and Q6–Q10); Q5 is withheld due to a Hindi/English source discrepancy, and no 2024 answer key is marked verified. See `research/pyq-weekly/2026-12-05-2024-prelims-gs1-q1-10.md` for the audit.
 
-A separate 2024 Prelims CSAT batch adds two non-verbatim, official-source-checked topic references for booklet B (Q1–Q2). The answer-key URL remains `source_found_not_verified`; no answer letters were imported. See `research/pyq-weekly/2026-12-05-2024-csat-q1-q2.md`.
+A separate 2024 Prelims CSAT batch adds six non-verbatim, official-source-checked topic references for booklet B (Q1–Q6). The answer-key URL remains `source_found_not_verified`; no answer letters were imported. See `research/pyq-weekly/2026-12-05-2024-csat-q1-q2.md`.
 
 The 2025 source-discovery manifest now records 91 direct PDF links listed by the official UPSC 2025 Civil Services index: seven core papers, 50 optional-subject papers and 34 optional-literature papers. These are labelled `source_found`, not `verified`. Each link remains ineligible for question publication until its PDF heading and metadata are checked. Two links with inconsistent archive labels/filenames (Animal Husbandry Paper II and Kannada Paper I) carry explicit review notes.
 
