@@ -255,7 +255,10 @@
       "verification": {
         "verified_at": "2026-11-24",
         "method": "Opened official UPSC-hosted PDF and confirmed the 2024 Civil Services (Preliminary) Examination heading, Paper I label, and 100 numbered questions."
-      }
+      },
+      "answer_key_url": "https://www.upsc.gov.in/sites/default/files/AnsKey-CivilServicesPExam-2024-GeneralStudies-I-210525.pdf",
+      "answer_key_status": "source_found_not_verified",
+      "answer_key_note": "Official UPSC answer-key URL identified; PDF retrieval and question-by-question mapping are still pending."
     },
     {
       "id": "cse-prelims-2024-gs-paper-ii",
@@ -272,7 +275,10 @@
       "verification": {
         "verified_at": "2026-11-24",
         "method": "Opened official UPSC-hosted PDF and confirmed the 2024 Civil Services (Preliminary) Examination heading, Paper II (CSAT) label, and 80 numbered questions."
-      }
+      },
+      "answer_key_url": "https://www.upsc.gov.in/sites/default/files/AnsKey-CivilServicesPExam-2024-GeneralStudies-II-210525.pdf",
+      "answer_key_status": "source_found_not_verified",
+      "answer_key_note": "Official UPSC answer-key URL identified; PDF retrieval and question-by-question mapping are still pending."
     },
     {
       "id": "cse-prelims-2025-csat",
