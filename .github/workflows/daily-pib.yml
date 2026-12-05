@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: daily-content-main
+  group: pages-deployment
   cancel-in-progress: false
 
 permissions:
