@@ -4804,5 +4804,49 @@
       "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
     },
     "status": "published"
+  },
+  {
+    "id": "3e6aa832-7a2e-4eac-8d57-9955cbab6f24",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper II (CSAT) · Set B",
+    "year": 2024,
+    "subject": "Environment and economy",
+    "topic": "Food loss and waste: land productivity and carbon-footprint inferences",
+    "question_type": "mcq",
+    "question_number": "1",
+    "question": "Topic reference only (not verbatim): Food loss and waste: land productivity and carbon-footprint inferences.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Checked official UPSC-hosted 2024 General Studies Paper II (CSAT) PDF indexed English text for questions 1–2. The retrieved official PDF page identifies booklet code B. Records contain non-verbatim topic references only; no answer key or answer options are included."
+    },
+    "status": "published"
+  },
+  {
+    "id": "28942baa-d962-4701-9141-3a81505f8c87",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper II (CSAT) · Set B",
+    "year": 2024,
+    "subject": "Governance and ethics",
+    "topic": "Food loss and waste: assumptions about distribution systems and civic responsibility",
+    "question_type": "mcq",
+    "question_number": "2",
+    "question": "Topic reference only (not verbatim): Food loss and waste: assumptions about distribution systems and civic responsibility.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Checked official UPSC-hosted 2024 General Studies Paper II (CSAT) PDF indexed English text for questions 1–2. The retrieved official PDF page identifies booklet code B. Records contain non-verbatim topic references only; no answer key or answer options are included."
+    },
+    "status": "published"
   }
 ]
