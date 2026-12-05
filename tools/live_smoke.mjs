@@ -167,18 +167,23 @@ try {
     }, expected.subjects);
     const displayedChapterCount = Number(audit.chapterCounter.match(/\/\s*(\d+)/)?.[1] || -1);
     const expectedUpsc = expected.exam === 'UPSC CSE';
-    if (!audit.packLoaded || (!expectedUpsc && audit.countdownText !== 'Check notice') ||
-        audit.missingFolders.length || audit.weakLessonData.length ||
-        Object.values(audit.declaredCounts).some(count => count < 4) ||
-        audit.selectedExam !== expected.exam || audit.expectedChapterCount < 1 || audit.expectedChapterCount >= 300 ||
-        displayedChapterCount !== audit.expectedChapterCount ||
-        audit.sidebarChapterCount !== audit.expectedChapterCount ||
-        audit.notePackExam !== expected.exam ||
-        (expectedUpsc
-          ? (audit.notePackChapterCount < 1 || audit.notePackChapterCount > audit.expectedChapterCount)
-          : audit.notePackChapterCount !== audit.expectedChapterCount) ||
-        !audit.snapshotTitle.includes(expected.exam) || !audit.trackerTitle.includes(expected.exam)) {
-      throw new Error('Other-exam workspace or chapter totals are not scoped to ' + expected.exam + ': ' + JSON.stringify(audit));
+    const failures = [];
+    if (!audit.packLoaded) failures.push('packLoaded');
+    if (!expectedUpsc && audit.countdownText !== 'Check notice') failures.push('countdownText');
+    if (audit.missingFolders.length) failures.push('missingFolders');
+    if (audit.weakLessonData.length) failures.push('weakLessonData');
+    if (Object.values(audit.declaredCounts).some(count => count < 4)) failures.push('declaredCounts');
+    if (audit.selectedExam !== expected.exam) failures.push('selectedExam');
+    if (audit.expectedChapterCount < 1 || audit.expectedChapterCount >= 300) failures.push('expectedChapterCount');
+    if (displayedChapterCount !== audit.expectedChapterCount) failures.push('displayedChapterCount');
+    if (audit.sidebarChapterCount !== audit.expectedChapterCount) failures.push('sidebarChapterCount');
+    if (audit.notePackExam !== expected.exam) failures.push('notePackExam');
+    if (expectedUpsc ? (audit.notePackChapterCount < 1 || audit.notePackChapterCount > audit.expectedChapterCount)
+      : audit.notePackChapterCount !== audit.expectedChapterCount) failures.push('notePackChapterCount');
+    if (!audit.snapshotTitle.includes(expected.exam)) failures.push('snapshotTitle');
+    if (!audit.trackerTitle.includes(expected.exam)) failures.push('trackerTitle');
+    if (failures.length) {
+      throw new Error('Exam workspace checks failed for ' + expected.exam + ' [' + failures.join(', ') + ']: ' + JSON.stringify(audit));
     }
     examPackAudit.push({ exam: expected.exam, subjects: expected.subjects.length, chapters: displayedChapterCount });
   }
