@@ -68,21 +68,32 @@ function publishPack(data,exam){
  render();progressSummary();
  window.dispatchEvent(new CustomEvent("tad:notesStudioPackChange",{detail:{exam,chapters:pack.chapters.length}}));
 }
-async function loadPack(){
- const exam=activeExam();
+let loadingExam=null;
+async function loadPack(requestedExam){
+ const exam=String(requestedExam||activeExam()).trim()||"UPSC CSE";
+ if(loadingExam===exam)return;
+ loadingExam=exam;
  try{
   if(exam==="UPSC CSE"){
    const response=await fetch("data/notes/gs-foundations.json",{cache:"no-store"});
    if(!response.ok)throw Error("HTTP "+response.status);
-   publishPack(await response.json(),exam);
+   const data=await response.json();
+   if(activeExam()!==exam)return;
+   publishPack(data,exam);
   }else{
    const data=makeExamPack(exam);
+   if(activeExam()!==exam)return;
    publishPack(data,exam);
    if(!data.chapters.length)$("#nsChapterGrid").innerHTML='<p class="muted">No chapter notes are currently mapped to this exam. The syllabus outline remains available in the Syllabus Tracker.</p>';
   }
- }catch(err){$("#nsChapterGrid").textContent="Could not load notes: "+err.message}
+ }catch(err){if(activeExam()===exam)$("#nsChapterGrid").textContent="Could not load notes: "+err.message}
+ finally{if(loadingExam===exam)loadingExam=null}
 }
 window.addEventListener("tad:examChanged",event=>loadPack(event?.detail?.exam));
+// Keep Notes Studio in sync even when the exam selector changes independently of
+// the main app event bridge (for example, automated tests and embedded views).
+const examSelector=document.getElementById("globalExamSelector");
+if(examSelector)examSelector.addEventListener("change",()=>loadPack(examSelector.value));
 
 renderVault();
 })();
