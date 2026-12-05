@@ -74,6 +74,23 @@
       link.textContent = "Open official PDF";
       link.setAttribute("aria-label", "Open verified official UPSC paper: " + (doc.title || item.paper));
       td.append(link);
+      if (doc.answer_key_url && isOfficialUpscUrl(doc.answer_key_url)) {
+        const br = document.createElement("br");
+        const keyLink = document.createElement("a");
+        keyLink.href = doc.answer_key_url;
+        keyLink.target = "_blank";
+        keyLink.rel = "noopener noreferrer";
+        keyLink.textContent = "Official answer key PDF";
+        keyLink.dataset.pyqAnswerKey = "true";
+        keyLink.setAttribute("aria-label", "Open official UPSC answer key PDF for " + (doc.title || item.paper));
+        td.append(br, keyLink);
+        if (doc.answer_key_status === "source_found_not_verified") {
+          const note = document.createElement("small");
+          note.textContent = "Key source found · question mapping pending verification";
+          note.className = "pyq-source-unverified";
+          td.append(note);
+        }
+      }
     } else if (item.status === "source_found" && isOfficialUpscUrl(item.candidate_source_url)) {
       const link = document.createElement("a");
       link.href = item.candidate_source_url;
