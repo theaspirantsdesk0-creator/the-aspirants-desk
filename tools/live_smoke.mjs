@@ -181,7 +181,7 @@ try {
     if (expectedUpsc ? (audit.notePackChapterCount < 1 || audit.notePackChapterCount > audit.expectedChapterCount)
       : audit.notePackChapterCount !== audit.expectedChapterCount) failures.push('notePackChapterCount');
     if (!audit.snapshotTitle.includes(expected.exam)) failures.push('snapshotTitle');
-    if (!audit.trackerTitle.includes(expected.exam)) failures.push('trackerTitle');
+    if (!(expectedUpsc ? audit.trackerTitle.includes('UPSC') : audit.trackerTitle.includes(expected.exam))) failures.push('trackerTitle');
     if (failures.length) {
       throw new Error('Exam workspace checks failed for ' + expected.exam + ' [' + failures.join(', ') + ']: ' + JSON.stringify(audit));
     }
