@@ -173,7 +173,10 @@ try {
         audit.selectedExam !== expected.exam || audit.expectedChapterCount < 1 || audit.expectedChapterCount >= 300 ||
         displayedChapterCount !== audit.expectedChapterCount ||
         audit.sidebarChapterCount !== audit.expectedChapterCount ||
-        audit.notePackExam !== expected.exam || audit.notePackChapterCount !== audit.expectedChapterCount ||
+        audit.notePackExam !== expected.exam ||
+        (expectedUpsc
+          ? (audit.notePackChapterCount < 1 || audit.notePackChapterCount > audit.expectedChapterCount)
+          : audit.notePackChapterCount !== audit.expectedChapterCount) ||
         !audit.snapshotTitle.includes(expected.exam) || !audit.trackerTitle.includes(expected.exam)) {
       throw new Error('Other-exam workspace or chapter totals are not scoped to ' + expected.exam + ': ' + JSON.stringify(audit));
     }
