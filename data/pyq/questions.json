@@ -3934,5 +3934,677 @@
       "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper I PDF; confirmed the question/subpart identifier, topic and marks. The PDF image endpoint was inaccessible in this session, so the site stores only an original non-verbatim topic reference, not a visual-transcription claim."
     },
     "status": "published"
+  },
+  {
+    "id": "cd732191-6697-4fb0-b78f-c75f50df4145",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Comparative politics",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): The psychological approach to comparative politics.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "a620b669-f5fd-4853-bb75-8425d85bd530",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "International relations theory",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Neoliberalism's response to the pessimistic view of international politics associated with neorealism.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f2c0febf-487e-4813-ad21-dbb2a4b36954",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Security studies",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Non-traditional security threats illustrated through food insecurity and environmental crises.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "760bb70c-7b57-4632-8648-59863ab2b3a6",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political sociology",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Political socialisation in open and closed societies.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7ec7d2b6-f29b-4d3f-aaa0-5175833f8470",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Feminism",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): The Red Lipstick Movement in the context of feminist rights.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "edfdc66c-253f-41e9-a049-c19fee85f0cc",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Comparative politics",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): The apparent paradox of democratic backsliding occurring alongside democratic backlash around the world.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "9852535d-8f0e-4ad9-b374-7f28f9f0f7bf",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Global health governance",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): The consequences of US withdrawal from the World Health Organization and the case for rethinking global health governance.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "03d1682c-2e37-4391-90d7-cf722b1c9f53",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Transnational relations",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): How transnational actors reshape global politics through new ideas and forms of action.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "70fd6f0a-2d12-498a-ad54-fc8b54564831",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Political parties",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): The setbacks faced by centrist and centre-left parties alongside the rise of centre-right parties internationally.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2af5237b-727a-4c10-82a3-ccba9ce06aca",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "International security",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Similarities and differences between collective security and the Responsibility to Protect.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "df828dec-229a-45b8-982e-8c3400441884",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Globalisation",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): A Global South-sensitive model of globalisation as a response to excessive centralisation.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "aac818a8-7c5e-486f-88ae-5e6340066e41",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Regional organisations",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Latin American regional organisations and their limited success in challenging the US-led global economic order through sovereignty, integration and alternative development.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ec78566c-9b0c-4a5e-94f0-c8dbb48b330b",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Regional cooperation",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): The effectiveness of ASEAN Plus Three in addressing regional problems.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "57ce43da-5fa6-47a2-bb32-951b431b0b40",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Transatlantic relations",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): The effect of the US administration's return in 2025 on the European Union's incentives to invest in defence and economic and technological renewal.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b65a2165-bcf5-4f3e-8c18-d1ed80234c42",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "India and its neighbourhood",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): How China's growing presence and changing political dynamics in Bangladesh may weaken India's influence in Dhaka.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "95aa67b5-60e3-4f15-98f9-b5b492561f6f",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian foreign policy",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): The debate over India's more assertive, hyper-realist posture after the Pahalgam terrorist attack.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f5406f5f-920b-4424-aeed-f08364351b83",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Regional order",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): The relationship between a multipolar global order and the emergence of a multipolar Asia.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "30e5c607-936b-4f6b-a69e-727468f058f2",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Non-alignment",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): The future of the Non-Aligned Movement in light of India's changing engagement with non-alignment.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c06d9d13-948d-4394-a7d2-31d638e162b9",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "India–Japan relations",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): The development of historical India–Japan relations into a special strategic and global partnership.",
+    "marks": 10,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "90fed41a-b1ca-4e1a-addb-46551a5dbb62",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indian foreign policy",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): The phases of India's foreign policy since independence and the validity of describing the present phase as energetic diplomacy.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "fdac6409-2698-402a-835c-1400e51648a6",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Indo-Pacific",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): India's partnerships with countries that support a free and open Indo-Pacific and stronger global connectivity.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4fd26dd6-3193-4d70-8b23-8e0f08a2d5e4",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "India–EU relations",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): The impact of tariff threats on India–European Union relations and the value of their partnership.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "fea1b9bd-92e7-49c1-9250-6fe61f014c68",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Strategic autonomy",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): India's strategic autonomy in relations with the United States and Russia, including its positions on mediation over Kashmir and the Russia–Ukraine war.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "18653474-ae70-4fcd-b435-f2a8a34e0d0d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "World trade governance",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): The threat posed by unilateral reciprocal tariffs to the WTO-based multilateral trading system and options available to WTO members.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c4054433-3666-408a-b343-ade09d859d37",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Non-alignment",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): NonAlignment 2.0 and India's aspiration to contribute to an alternative form of universality.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d5881dde-5c07-404b-8ac0-b120f6db2922",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "Nuclear policy",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): The factors behind India's change in nuclear policy and its decision to conduct nuclear tests in 1998.",
+    "marks": 20,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "835b06b2-f087-41c0-954a-9663609a37dd",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "India–Africa relations",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): Drivers of India's renewed engagement with Africa and the prospect of long-term comparative advantage relative to China.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "39424b8f-8fda-48db-8e0f-7859d23afdb7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Political Science and International Relations",
+    "optional_subject": "Political Science and International Relations",
+    "topic": "South Asian regional cooperation",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): India's possible role in initiating trilateral economic engagement among India, China and Nepal.",
+    "marks": 15,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-03",
+      "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
+    },
+    "status": "published"
   }
 ]

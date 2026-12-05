@@ -71,6 +71,14 @@
 - Every stored description is labelled “Topic reference only (not verbatim)” and links to the direct official UPSC PDF.
 - PSIR Paper I subpart index: 28/28.
 
+### 11. 2025 PSIR Paper II — complete subpart topic index
+- The official UPSC-hosted Civil Services (Main) Examination 2025 PSIR Paper II PDF was opened as indexed text.
+- Confirmed the paper header, eight main questions, 28 subpart identifiers, topic prompts and marks across its English text.
+- Added all 28 question/subpart topic references to Supabase and the static fallback.
+- The page-image endpoint failed for the question pages in this session. The verification method records official indexed-text checking and does not claim visual page inspection.
+- Every stored description is labelled “Topic reference only (not verbatim)” and links to the official UPSC PDF.
+- PSIR Paper II subpart index: 28/28.
+
 ## Current repository inventory
 
 - Planned paper records: 2,575.
@@ -78,16 +86,16 @@
 - Official source found but not verified: 80.
 - Not checked: 2,466.
 - The document catalogue's `published_entries=0` is a document-inventory status count; it is not the Supabase question publication count.
-- Static `data/pyq/questions.json` now mirrors all 164 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
+- Static `data/pyq/questions.json` now mirrors all 192 verified Supabase records as a resilient fallback. Each record is explicitly a non-verbatim topic reference; the live archive still reads Supabase first and deduplicates the static mirror.
 - The inventory was regenerated from `coverage.json`, `2025-source-discovery.json`, and `verified-documents.json`; it reconciles to 29 verified, 80 source-found, and 2,466 not checked.
 
 ## Current question database
-- Total records: 164.
-- Source-verified: 164.
-- Published: 164.
+- Total records: 192.
+- Source-verified: 192.
+- Published: 192.
 - Unverified or test rows: 0.
-- Breakdown: Anthropology Papers I–II = 28 each; PSIR Paper I = 28; Essay = 8; General Studies Papers I–III = 20 each; General Studies Paper IV = 12.
-- All 164 are non-verbatim topic references with question/subpart numbers and official UPSC PDF links; no answer key is included.
+- Breakdown: Anthropology Papers I–II = 28 each; PSIR Papers I–II = 28 each; Essay = 8; General Studies Papers I–III = 20 each; General Studies Paper IV = 12.
+- All 192 are non-verbatim topic references with question/subpart numbers and official UPSC PDF links; no answer key is included.
 
 ## Validation limits
 - The pipeline recovery was merged and validated at commit `54733ef`: project quality checks passed, GitHub Pages build/deployment passed, and the live browser smoke test passed. The 48-record Essay/GS I/II, 32-record GS III/IV, and two 23-record Anthropology optional batches are mirrored into the static fallback in follow-up changes; each follow-up requires its own post-merge checks.
