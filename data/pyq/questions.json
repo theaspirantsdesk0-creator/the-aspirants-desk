@@ -4606,5 +4606,203 @@
       "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
     },
     "status": "published"
+  },
+  {
+    "id": "6eb223c9-bcf5-429d-ac00-7d18e74e8fb3",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Atmospheric science",
+    "topic": "Atmospheric heating and greenhouse-gas absorption",
+    "question_type": "mcq",
+    "question_number": "1",
+    "question": "Topic reference only (not verbatim): Atmospheric heating and greenhouse-gas absorption.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "742521d4-cbe8-45a8-9f00-353d9528ef4f",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Atmospheric science",
+    "topic": "Troposphere thickness and equatorial convection",
+    "question_type": "mcq",
+    "question_number": "2",
+    "question": "Topic reference only (not verbatim): Troposphere thickness and equatorial convection.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "5c24a7b4-45d2-495e-bf4b-3ab5c7eac6d3",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Geomorphology",
+    "topic": "Products of volcanic eruptions",
+    "question_type": "mcq",
+    "question_number": "3",
+    "question": "Topic reference only (not verbatim): Products of volcanic eruptions.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "519981ab-159d-4338-b406-f56697786672",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Climatology",
+    "topic": "January isotherms and ocean-current influence",
+    "question_type": "mcq",
+    "question_number": "4",
+    "question": "Topic reference only (not verbatim): January isotherms and ocean-current influence.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "49be5c44-3968-46a0-a247-5764fb6dfa57",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Indian geography · drainage",
+    "topic": "West-to-east sequence of Himalayan tributaries joining the Ganga downstream of Prayagraj",
+    "question_type": "mcq",
+    "question_number": "6",
+    "question": "Topic reference only (not verbatim): West-to-east sequence of Himalayan tributaries joining the Ganga downstream of Prayagraj.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2a032ba5-1b17-4bca-94a3-c1aae1b8b29a",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Geomorphology",
+    "topic": "Chemical weathering and gases dissolved in rainwater",
+    "question_type": "mcq",
+    "question_number": "7",
+    "question": "Topic reference only (not verbatim): Chemical weathering and gases dissolved in rainwater.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "aba90da9-aa6f-43cd-963e-679b7cca749d",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "World geography",
+    "topic": "Countries bordering the North Sea",
+    "question_type": "mcq",
+    "question_number": "8",
+    "question": "Topic reference only (not verbatim): Countries bordering the North Sea.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "73e3c7c6-6f82-4a2d-a69b-aa0cb5cf2408",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Indian geography",
+    "topic": "Matching Indian waterfalls with regions and rivers",
+    "question_type": "mcq",
+    "question_number": "9",
+    "question": "Topic reference only (not verbatim): Matching Indian waterfalls with regions and rivers.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "53832b5a-1a6e-4547-8e60-6f11c522a842",
+    "exam": "Civil Services Examination",
+    "stage": "Prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Geomorphology",
+    "topic": "Mountain ranges and their geological types",
+    "question_type": "mcq",
+    "question_number": "10",
+    "question": "Topic reference only (not verbatim): Mountain ranges and their geological types.",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
   }
 ]
