@@ -5950,5 +5950,365 @@
       "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
     },
     "status": "published"
+  },
+  {
+    "id": "2a032ba5-1b17-4bca-94a3-c1aae1b8b29a",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Geomorphology",
+    "optional_subject": null,
+    "topic": "Chemical weathering and gases dissolved in rainwater",
+    "question_type": "mcq",
+    "question_number": "7",
+    "question": "Topic reference only (not verbatim): Chemical weathering and gases dissolved in rainwater.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "53832b5a-1a6e-4547-8e60-6f11c522a842",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Geomorphology",
+    "optional_subject": null,
+    "topic": "Mountain ranges and their geological types",
+    "question_type": "mcq",
+    "question_number": "10",
+    "question": "Topic reference only (not verbatim): Mountain ranges and their geological types.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "742521d4-cbe8-45a8-9f00-353d9528ef4f",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Atmospheric science",
+    "optional_subject": null,
+    "topic": "Troposphere thickness and equatorial convection",
+    "question_type": "mcq",
+    "question_number": "2",
+    "question": "Topic reference only (not verbatim): Troposphere thickness and equatorial convection.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "73e3c7c6-6f82-4a2d-a69b-aa0cb5cf2408",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Indian geography",
+    "optional_subject": null,
+    "topic": "Matching Indian waterfalls with regions and rivers",
+    "question_type": "mcq",
+    "question_number": "9",
+    "question": "Topic reference only (not verbatim): Matching Indian waterfalls with regions and rivers.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6eb223c9-bcf5-429d-ac00-7d18e74e8fb3",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Atmospheric science",
+    "optional_subject": null,
+    "topic": "Atmospheric heating and greenhouse-gas absorption",
+    "question_type": "mcq",
+    "question_number": "1",
+    "question": "Topic reference only (not verbatim): Atmospheric heating and greenhouse-gas absorption.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "519981ab-159d-4338-b406-f56697786672",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Climatology",
+    "optional_subject": null,
+    "topic": "January isotherms and ocean-current influence",
+    "question_type": "mcq",
+    "question_number": "4",
+    "question": "Topic reference only (not verbatim): January isotherms and ocean-current influence.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "5c24a7b4-45d2-495e-bf4b-3ab5c7eac6d3",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Geomorphology",
+    "optional_subject": null,
+    "topic": "Products of volcanic eruptions",
+    "question_type": "mcq",
+    "question_number": "3",
+    "question": "Topic reference only (not verbatim): Products of volcanic eruptions.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "49be5c44-3968-46a0-a247-5764fb6dfa57",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "Indian geography · drainage",
+    "optional_subject": null,
+    "topic": "West-to-east sequence of Himalayan tributaries joining the Ganga downstream of Prayagraj",
+    "question_type": "mcq",
+    "question_number": "6",
+    "question": "Topic reference only (not verbatim): West-to-east sequence of Himalayan tributaries joining the Ganga downstream of Prayagraj.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "aba90da9-aa6f-43cd-963e-679b7cca749d",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper I · Set A",
+    "year": 2024,
+    "subject": "World geography",
+    "optional_subject": null,
+    "topic": "Countries bordering the North Sea",
+    "question_type": "mcq",
+    "question_number": "8",
+    "question": "Topic reference only (not verbatim): Countries bordering the North Sea.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Opened the official UPSC-hosted Civil Services (Preliminary) Examination 2024 General Studies Paper I PDF. Confirmed paper heading, booklet code A, 100-question structure, and each listed question number/topic from the English indexed text. Stored descriptions are non-verbatim topic references; answer-key mapping is not included because an official 2024 key was not independently verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "28942baa-d962-4701-9141-3a81505f8c87",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper II (CSAT) · Set A",
+    "year": 2024,
+    "subject": "Governance and ethics",
+    "optional_subject": null,
+    "topic": "Food loss and waste: assumptions about distribution systems and civic responsibility",
+    "question_type": "mcq",
+    "question_number": "2",
+    "question": "Topic reference only (not verbatim): Food loss and waste: assumptions about distribution systems and civic responsibility.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 questions. Official indexed English PDF pages for Q1–Q6 were checked; the cover explicitly identifies Test Booklet Series A (booklet identifier KSPC-B-GSPT). Six non-verbatim topic references were published for Series A. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "3e6aa832-7a2e-4eac-8d57-9955cbab6f24",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper II (CSAT) · Set A",
+    "year": 2024,
+    "subject": "Environment and economy",
+    "optional_subject": null,
+    "topic": "Food loss and waste: land productivity and carbon-footprint inferences",
+    "question_type": "mcq",
+    "question_number": "1",
+    "question": "Topic reference only (not verbatim): Food loss and waste: land productivity and carbon-footprint inferences.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 questions. Official indexed English PDF pages for Q1–Q6 were checked; the cover explicitly identifies Test Booklet Series A (booklet identifier KSPC-B-GSPT). Six non-verbatim topic references were published for Series A. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00ab1dd5-33d7-4abf-9ce4-4a876d79f3d9",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper II (CSAT) · Set A",
+    "year": 2024,
+    "subject": "Quantitative aptitude",
+    "optional_subject": null,
+    "topic": "Minimum cuts needed to divide a cube into 64 identical pieces",
+    "question_type": "mcq",
+    "question_number": "5",
+    "question": "Topic reference only (not verbatim): Minimum cuts needed to divide a cube into 64 identical pieces.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 questions. Official indexed English PDF pages for Q1–Q6 were checked; the cover explicitly identifies Test Booklet Series A (booklet identifier KSPC-B-GSPT). Six non-verbatim topic references were published for Series A. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "e4362cf3-c8eb-4fdf-a9de-a3cb8abf7438",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper II (CSAT) · Set A",
+    "year": 2024,
+    "subject": "Economy",
+    "optional_subject": null,
+    "topic": "Fiscal policy and government borrowing: inference and assumption testing",
+    "question_type": "mcq",
+    "question_number": "4",
+    "question": "Topic reference only (not verbatim): Fiscal policy and government borrowing: inference and assumption testing.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 questions. Official indexed English PDF pages for Q1–Q6 were checked; the cover explicitly identifies Test Booklet Series A (booklet identifier KSPC-B-GSPT). Six non-verbatim topic references were published for Series A. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "3381bae7-7d26-4f8a-9d37-9780e262ef0f",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper II (CSAT) · Set A",
+    "year": 2024,
+    "subject": "Economy",
+    "optional_subject": null,
+    "topic": "Fiscal and monetary policy coordination in controlling inflation",
+    "question_type": "mcq",
+    "question_number": "3",
+    "question": "Topic reference only (not verbatim): Fiscal and monetary policy coordination in controlling inflation.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 questions. Official indexed English PDF pages for Q1–Q6 were checked; the cover explicitly identifies Test Booklet Series A (booklet identifier KSPC-B-GSPT). Six non-verbatim topic references were published for Series A. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4c1882ff-685d-49ba-a59d-15dd038290c1",
+    "exam": "Civil Services Examination",
+    "stage": "prelims",
+    "paper": "General Studies Paper II (CSAT) · Set A",
+    "year": 2024,
+    "subject": "Quantitative aptitude",
+    "optional_subject": null,
+    "topic": "Arithmetic expression evaluation under restricted operator-use conditions",
+    "question_type": "mcq",
+    "question_number": "6",
+    "question": "Topic reference only (not verbatim): Arithmetic expression evaluation under restricted operator-use conditions.",
+    "marks": null,
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-05",
+      "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 questions. Official indexed English PDF pages for Q1–Q6 were checked; the cover explicitly identifies Test Booklet Series A (booklet identifier KSPC-B-GSPT). Six non-verbatim topic references were published for Series A. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
+    },
+    "status": "published"
   }
 ]
