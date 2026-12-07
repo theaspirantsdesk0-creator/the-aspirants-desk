@@ -4606,5 +4606,1349 @@
       "method": "Checked against the indexed text of the official UPSC-hosted Civil Services (Main) Examination 2025 Political Science and International Relations Paper II PDF. Confirmed all eight main questions, 28 subpart identifiers, topics and marks. The PDF page-image endpoint returned an access error in this session, so this is indexed-text verification, not a claim of visual page inspection. Stored wording is a non-verbatim topic reference."
     },
     "status": "published"
+  },
+  {
+    "id": "3f0b5b76-d41a-4a9a-b6fe-d61bc7bc7d9b",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "How queer kinship challenges traditional kinship systems",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): How queer kinship challenges traditional kinship systems.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "76451fff-6cb6-4f19-9e7a-d8d4691b0f66",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Reliability and its importance in social-science research",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): Reliability and its importance in social-science research.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "9320a806-1786-48c3-b29b-6e6f25a1281f",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Capability deprivation compared with social-capital deprivation in explaining chronic poverty",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Capability deprivation compared with social-capital deprivation in explaining chronic poverty.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c1244333-00d1-499e-9336-52aacb807f88",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Pressure groups as either a threat to or necessary element of democracy",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Pressure groups as either a threat to or necessary element of democracy.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d184d925-d395-492f-98bd-04ae29a0ba09",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Hypotheses and their significance in social research",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Hypotheses and their significance in social research.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "1f31bbd9-aa9d-4e83-8198-1ade7e165b55",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Recent trends in Indian marriage compared with traditional practices",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Recent trends in Indian marriage compared with traditional practices.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "63daa78f-7e40-49c0-becf-5b2b10c1e16d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Similarities and differences among the elite theories of Mosca, Michels and Pareto",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Similarities and differences among the elite theories of Mosca, Michels and Pareto.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "e934a326-59f9-4288-bd4c-da1760f5c9ff",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Sociological significance of the informal sector in developing economies",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): Sociological significance of the informal sector in developing economies.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c7ff353f-98c8-4a84-ab44-14a18be93bc0",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "The distinctive scope of sociology",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): The distinctive scope of sociology.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "e4b7e04e-8449-4191-b310-100e5e5d1fe6",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Common sense, common knowledge and their relationship with sociology",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Common sense, common knowledge and their relationship with sociology.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "aec4c02d-111e-408c-bdd8-cd1fd678e5ab",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Similarities and differences between sociology and history in scope and methodology",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Similarities and differences between sociology and history in scope and methodology.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d1740661-faef-4d8a-8018-8f1f1ca36e30",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Variables in social research and their types",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Variables in social research and their types.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6e52ac57-9859-425b-bf94-724da0a21345",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Relevance of Merton’s reference-group theory to identity formation in the digital world",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Relevance of Merton’s reference-group theory to identity formation in the digital world.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7b1b3b1c-6cd0-4c07-9c39-b4c33d6fa25c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Whether theories of social stratification are gender-blind",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): Whether theories of social stratification are gender-blind.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "6e6cf7d6-8f29-40ef-96eb-1908c0b1278c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Positivism and major criticisms of the positivist approach",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): Positivism and major criticisms of the positivist approach.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "87e35304-7466-46d3-b34e-1bd0b8b82340",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Marx’s historical materialism and its relevance to contemporary societies",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): Marx’s historical materialism and its relevance to contemporary societies.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "edf8c7ee-ce7b-4850-bf4f-97a5af6f8fc2",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Whether the structural-functionalist view of stratification supports the status quo",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): Whether the structural-functionalist view of stratification supports the status quo.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "4ec4b287-dc52-4412-b1ec-c36a22ed6c16",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Gender bias in formal workplaces",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): Gender bias in formal workplaces.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f795fb50-d199-4f9c-bf34-baf9a6933ea5",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Weber’s Verstehen and the objectivity–subjectivity debate",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): Weber’s Verstehen and the objectivity–subjectivity debate.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "3b7cff8a-e5c9-4dca-9319-e591a53202b1",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Education and skill development as agents of social change",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): Education and skill development as agents of social change.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "1d677272-e03c-4a45-8548-5af35f9a1bfd",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Science and the applicability of natural-science methods to sociology",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): Science and the applicability of natural-science methods to sociology.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "114a2f24-850e-43c3-8081-1b7fa0c45014",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Gender-based domestic division of labour and the effect of women’s formal employment",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): Gender-based domestic division of labour and the effect of women’s formal employment.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "df729cab-437c-469e-81f9-4e0f8eeab923",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Significance of social movements in the digital era",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Significance of social movements in the digital era.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "9a64e1b3-6cc3-4d7d-8dd0-260a6400a4d4",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Sampling methods in social research and their relative advantages and disadvantages",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Sampling methods in social research and their relative advantages and disadvantages.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f5b3ec93-cd1c-40f6-9568-1585370263c4",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Differences among Marx, Weber and Durkheim in their theories of religion",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Differences among Marx, Weber and Durkheim in their theories of religion.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "0a633043-ad5d-41c1-9a10-e924aed86ce2",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "The relationship between science and religion in modern society",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): The relationship between science and religion in modern society.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "393752b7-260d-404f-a109-628a8c88eac5",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Sustainable development and elements identified in the UNDP SDG report (2015)",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): Sustainable development and elements identified in the UNDP SDG report (2015).",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "8f79d742-9115-4bd5-ad8d-41c933da9a70",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper I",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "How NGOs and self-help groups contribute to grassroots social change",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): How NGOs and self-help groups contribute to grassroots social change.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "8dd5e349-390e-4832-b64d-fdd7a5ecf81c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Importance of the textual perspective in understanding the Indian social system",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Importance of the textual perspective in understanding the Indian social system.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "c7f80c28-de08-46f6-a53a-531b183c01a5",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Modernisation of Indian traditions and contributing factors",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Modernisation of Indian traditions and contributing factors.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "e276ac12-4cdc-417e-8752-5f3a25fc0cbc",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Role of social reform movements in improving women’s status",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Role of social reform movements in improving women’s status.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d36a18c4-0dc5-4841-8386-43b3cf5b624c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Effects of colonial policies on the socio-economic conditions of Indian tribes",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Effects of colonial policies on the socio-economic conditions of Indian tribes.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "f6b834a6-dde3-4185-85ee-f6578e38f217",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "G. S. Ghurye as a practitioner of theoretical pluralism",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): G. S. Ghurye as a practitioner of theoretical pluralism.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d86f82f4-b9ff-46c1-bb49-7eccb866efe9",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Orthogenetic change through differentiation and continuity in Indian society",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): Orthogenetic change through differentiation and continuity in Indian society.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "dfb554ad-a7eb-4ede-8ffa-e1afcf514fa5",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Changes in agrarian class structure under modern forces",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): Changes in agrarian class structure under modern forces.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "1121a53c-fa8b-47b9-a513-c16afdbfe2b5",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Same-sex marriage and population dynamics in India",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): Same-sex marriage and population dynamics in India.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "459723e1-5c1e-4eff-8599-4e96df3e6d01",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Nation-building and the role of religion",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Nation-building and the role of religion.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "26be9843-8d82-4109-8cb6-e2b6522df69d",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Whether British economic policies disrupted India’s older economic system",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Whether British economic policies disrupted India’s older economic system.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "3857fcd8-e64f-42e2-9e04-94b5f4c547b0",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Features of India’s new middle class compared with the old middle class",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Features of India’s new middle class compared with the old middle class.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "ba1e0da5-16b3-46a9-9049-2c1ec42309aa",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Pioneers and differing approaches in Indian village studies",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Pioneers and differing approaches in Indian village studies.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "e1396bf6-5f0e-4b9a-8ab8-51da09d300e7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Relationship between industrial class structure and Indian social structure",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Relationship between industrial class structure and Indian social structure.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "83ec97e8-4323-4190-9090-d1124583122a",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Kinship and G. P. Murdock’s contribution to its study",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): Kinship and G. P. Murdock’s contribution to its study.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "8b023186-8eb2-401c-8e5b-8ab6a1fca789",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Social transformation associated with transfer of agricultural land to non-cultivating owners",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): Social transformation associated with transfer of agricultural land to non-cultivating owners.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "9803c07f-ccb2-43e5-b274-92604a0aa4c7",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Factors responsible for the decline of village industries in India",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): Factors responsible for the decline of village industries in India.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "dbb1f955-16dd-4f52-8e8e-728ddee3da81",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Social bases of political mobilisation in independent India and changes over time",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): Social bases of political mobilisation in independent India and changes over time.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "9e9d1d78-dea0-413b-9318-1b9f8e60d267",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Problems faced by migrant workers in informal sectors across Indian states",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): Problems faced by migrant workers in informal sectors across Indian states.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "498562d1-82dd-485f-a4c3-a991a40afa5b",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Effectiveness of law in abolishing child labour in India",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): Effectiveness of law in abolishing child labour in India.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "bd279eb2-802e-4859-ad50-6b0e51426083",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Effects of constitutional provisions on the socio-economic and political conditions of SCs and STs",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): Effects of constitutional provisions on the socio-economic and political conditions of SCs and STs.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "7cc75300-391d-4254-aaf6-e53f5824e6ae",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Urbanisation trends and whether industrialisation is a necessary precondition",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): Urbanisation trends and whether industrialisation is a necessary precondition.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "70f36de9-36dd-4d54-a11c-e72bed8983cf",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Measures to prevent caste conflict in India",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Measures to prevent caste conflict in India.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "5bd24f25-0f88-4415-b4b4-def387f1cc28",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Public and private support networks for older people and challenges faced by caregivers",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Public and private support networks for older people and challenges faced by caregivers.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "1758a8f3-158e-4215-958a-f268e3ef389c",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Critical assessment of education as a panacea with reference to NEP 2020",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Critical assessment of education as a panacea with reference to NEP 2020.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "edd18395-ccb7-4b82-93ce-822d31531c90",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Dalit movements and identity formation",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): Dalit movements and identity formation.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "2d6028b9-2624-4528-92e4-8ee17d1e3441",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Feasibility of sustainable development in India, environmental issues and measures",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): Feasibility of sustainable development in India, environmental issues and measures.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "d24d3453-4021-4d10-a1e4-f85e592edcf1",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Forced displacement of labourers, deprivation and inequality in recent years",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): Forced displacement of labourers, deprivation and inequality in recent years.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
+  },
+  {
+    "id": "60712b9e-44f3-4b50-ace9-5e325c3b5657",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Sociology Paper II",
+    "year": 2025,
+    "subject": "Sociology",
+    "optional_subject": "Sociology",
+    "topic": "Indian poverty-alleviation schemes following the UN Sustainable Development Goals (2015)",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): Indian poverty-alleviation schemes following the UN Sustainable Development Goals (2015).",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-07",
+      "method": "Official UPSC-hosted PDF opened; paper heading, English question prompt, question identifier and marks checked against indexed PDF text; stored description is a paraphrased topic reference, not verbatim."
+    },
+    "status": "published"
   }
 ]
