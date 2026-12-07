@@ -20,8 +20,8 @@
   ],
   "inventory_summary": {
     "planned_entries": 2575,
-    "verified_entries": 29,
-    "source_found_entries": 80,
+    "verified_entries": 31,
+    "source_found_entries": 78,
     "published_entries": 0,
     "not_checked_entries": 2466
   },
@@ -13710,13 +13710,18 @@
       "paper": "Optional Paper I",
       "optional_subject": "Sociology",
       "optional_category": "optional",
-      "status": "source_found",
+      "status": "verified",
       "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SOCIOLOGY-PAPER-I-QP-CSM-25-010925.pdf",
       "candidate_source_id": "cse-2025-mains-optional-sociology-paper-i",
       "source_index_link_id": 227,
       "source_index_label": "Sociology Paper I",
       "source_discovered_at": "2026-11-29",
-      "source_discovery_note": ""
+      "source_discovery_note": "",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf",
+      "document_title": "Civil Services (Main) Examination, 2025 — Sociology Paper I",
+      "verified_at": "2026-12-07",
+      "verification_method": "Opened official UPSC-hosted PDF; heading, paper code SLPM-P-SOC, English question prompts, question identifiers and marks checked against indexed PDF text. Website records are non-verbatim topic references.",
+      "verified_document_id": "cse-mains-2025-sociology-paper-i"
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-sociology",
@@ -13726,13 +13731,18 @@
       "paper": "Optional Paper II",
       "optional_subject": "Sociology",
       "optional_category": "optional",
-      "status": "source_found",
+      "status": "verified",
       "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/SOCIOLOGY-PAPER-II-QP-CSM-25-010925.pdf",
       "candidate_source_id": "cse-2025-mains-optional-sociology-paper-ii",
       "source_index_link_id": 228,
       "source_index_label": "Sociology Paper II",
       "source_discovered_at": "2026-11-29",
-      "source_discovery_note": ""
+      "source_discovery_note": "",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf",
+      "document_title": "Civil Services (Main) Examination, 2025 — Sociology Paper II",
+      "verified_at": "2026-12-07",
+      "verification_method": "Opened official UPSC-hosted PDF; heading, paper code SLPM-B-SOC, English question prompts, question identifiers and marks checked against indexed PDF text. Website records are non-verbatim topic references.",
+      "verified_document_id": "cse-mains-2025-sociology-paper-ii"
     },
     {
       "id": "cse-mains-2001-optional-paper-i-statistics",
