@@ -500,6 +500,40 @@
         "verified_at": "2026-12-01",
         "method": "Opened official UPSC-hosted PDF. Page 1 confirms exam, year, Anthropology Paper I, 3 hours and 250 marks."
       }
+    },
+    {
+      "id": "cse-mains-2025-sociology-paper-i",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Sociology",
+      "paper": "Paper I",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Sociology Paper I",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-10.pdf",
+      "source": "UPSC official PDF",
+      "verification": {
+        "verified_at": "2026-12-07",
+        "method": "Opened official UPSC-hosted PDF; heading, paper code SLPM-P-SOC, English question prompts, question identifiers and marks checked against indexed PDF text. Website records are non-verbatim topic references."
+      }
+    },
+    {
+      "id": "cse-mains-2025-sociology-paper-ii",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Sociology",
+      "paper": "Paper II",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Sociology Paper II",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-10.pdf",
+      "source": "UPSC official PDF",
+      "verification": {
+        "verified_at": "2026-12-07",
+        "method": "Opened official UPSC-hosted PDF; heading, paper code SLPM-B-SOC, English question prompts, question identifiers and marks checked against indexed PDF text. Website records are non-verbatim topic references."
+      }
     }
   ]
 }
