@@ -1,5 +1,105 @@
 [
  {
+  "id": "pib-2348969",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "वैश्विक देखभाल अर्थव्यवस्था",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348969",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348976",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "प्रधानमंत्री ने कनाडा की गवर्नर जनरल से मुलाकात की",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348976",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348967",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "प्रधानमंत्री की कनाडा यात्रा",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348967",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348955",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "कनाडा के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348955",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348953",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "कनाडा-भारत व्यापक आर्थिक भागीदारी समझौते के लिए वार्ता पूरी होने पर संयुक्त वक्‍तव्‍य",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348953",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348974",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "पीएलआई 2.0 पर विशेष सत्र में भारत के चिकित्सा उपकरण विनिर्माण पारिस्थितिकी तंत्र को मजबूत करने के अवसरों पर प्रकाश डाला गया",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348974",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348971",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "केंद्रीय मंत्री श्री जे.पी. नड्डा ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि का उत्सव मनाया",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348971",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348973",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "उपराष्ट्रपति ने लाल किले में गुरु तेग बहादुर साहिब जी के 350 वें शहीदी वर्ष के समापन समारोह में भाग लिया, महान गुरु को श्रद्धांजलि अर्पित की",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348973",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348972",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "डीआरआई ने दो अभियानों में भारत में प्रतिबंधित चीनी कृषि उत्पादों की तस्करी करने वाले बड़े गिरोहों का भंडाफोड़ करते हुए 19 करोड़ रुपये कीमत वाले इन उत्पादों का भंडाफोड़ किया",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348972",
+  "w": "See the full release at the source link."
+ },
+ {
+  "id": "pib-2348970",
+  "k": "pib",
+  "p": "PIB",
+  "s": "PIB",
+  "d": "2026-12-13",
+  "t": "पंजाब में डीआरआई ने 259 किलोग्राम से अधिक गांजा जब्त किया; दो शख्स गिरफ्तार",
+  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348970",
+  "w": "See the full release at the source link."
+ },
+ {
   "id": "pib-2348681",
   "k": "pib",
   "p": "PIB",
@@ -2897,106 +2997,6 @@
   "d": "2026-11-19",
   "t": "केंद्रीय मंत्री श्री प्रतापराव जाधव ने अस्पतालों और विनिर्माताओं को ‘आयुष क्वालिटी मार्क’ प्रमाण पत्र वितरित किए",
   "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338685",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338669",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-19",
-  "t": "केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) की राजस्थान इकाई ने कोटा में कार में छिपाई गई 16.43 किलोग्राम अवैध अफीम जब्त की; दो संदिग्ध गिरफ्तार",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338669",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338664",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-19",
-  "t": "हिमालयी मर्मोट के मल से जलवायु परिवर्तन के संकेत मिल सकते हैं",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338664",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338084",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "भारत की राष्‍ट्रपति श्री राम कॉलेज ऑफ कॉमर्स के शताब्दी समारोहों के समापन कार्यक्रम में शामिल हुईं",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338084",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338080",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "केन्द्रीय गृह मंत्री श्री अमित शाह ने घाटी में लश्कर के अंतिम सक्रिय आतंकवादी, लतीफ भट को मार गिराने के लिए JKP, सेना, CRPF और खुफिया एजेंसियों के बहादुर जवानों को बधाई दी",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338080",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338091",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "समर्पित छात्रावास अवसंरचना के माध्यम से ओबीसी छात्राओं के लिए शैक्षणिक अवसरों को सुदृढ़ करना",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338091",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338095",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "युवा कार्यक्रम और खेल मंत्रालय नागरिकों को 18 से 26 नवंबर तक आयोजित होने वाले संविधान दिवस क्विज़ 2026 में भाग लेने के लिए आमंत्रित करता है; 500 विजेताओं को नकद पुरस्कार मिलेंगे",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338095",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338096",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "केंद्रीय मंत्री श्री प्रतापराव जाधव ने राष्ट्रीय यूनानी चिकित्सा संस्थान की 13वीं गवर्निंग बॉडी बैठक की अध्यक्षता की",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338096",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338092",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "रक्षा मंत्रालय ने भारतीय नौसेना के लिए बराक प्वाइंट डिफेंस मिसाइल प्रणाली के उन्नयन और पुराने पड़ रहे पुर्जों के प्रबंधन के लिए इजराइल एयरोस्पेस इंडस्ट्रीज के साथ 1,976.40 करोड़ रुपये का अनुबंध किया",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338092",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338098",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "रक्षा मंत्री ने योकोसुका स्थित जापान मैरीटाइम सेल्फ-डिफेंस फोर्स के नौसैनिक अड्डे का दौरा किया",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338098",
-  "w": "See the full release at the source link."
- },
- {
-  "id": "pib-2338090",
-  "k": "pib",
-  "p": "PIB",
-  "s": "PIB",
-  "d": "2026-11-18",
-  "t": "नमस्ते योजना ने केरल के पलक्कड़ में सफाई कर्मचारी श्री सिनु के लिए सुरक्षित कार्य परिस्थितियां और गरिमापूर्ण जीवन को बढ़ावा दिया",
-  "l": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2338090",
   "w": "See the full release at the source link."
  }
 ]
