@@ -20,8 +20,8 @@
   ],
   "inventory_summary": {
     "planned_entries": 2575,
-    "verified_entries": 33,
-    "source_found_entries": 76,
+    "verified_entries": 34,
+    "source_found_entries": 75,
     "published_entries": 0,
     "not_checked_entries": 2466
   },
@@ -12190,13 +12190,18 @@
       "paper": "Optional Paper II",
       "optional_subject": "Political Science and International Relations",
       "optional_category": "optional",
-      "status": "source_found",
+      "status": "verified",
       "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/POLITICAL-SCIENCE-INTERANATIONAL-RELATIONS-PAPER-II-QP-CSM-25-010925.pdf",
       "candidate_source_id": "cse-2025-mains-optional-political-science-and-international-relations-paper-ii",
       "source_index_link_id": 222,
       "source_index_label": "Political Science and International Relations Paper II",
       "source_discovered_at": "2026-11-29",
-      "source_discovery_note": ""
+      "source_discovery_note": "",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf",
+      "document_title": "Civil Services (Main) Examination, 2025 — Political Science and International Relations Paper II",
+      "verified_at": "2026-12-14",
+      "verification_method": "Official UPSC PDF opened; first page confirms CSE Mains 2025, Political Science and International Relations Paper II, code SLPM-B-POL, and the eight-page paper.",
+      "verified_document_id": "cse-mains-2025-psir-paper-ii"
     },
     {
       "id": "cse-mains-2001-optional-paper-i-psychology",
