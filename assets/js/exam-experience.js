@@ -43,7 +43,8 @@
       ["📘","Prelims GS & CSAT","Objective practice and mistake review","dailytest"],
       ["📜","Verified PYQ archive","Source-checked previous papers","pyq"],
       ["✍️","Mains answer writing","Structured answers and feedback","mains"],
-      ["🎓","Optional subject","Paper I, Paper II and topic learning","notes"]
+      ["🎓","Optional subject","Paper I, Paper II and topic learning","notes"],
+      ["📰","Daily PIB & current affairs","UPSC syllabus-linked press analysis","press"]
     ],
     "TNPSC Group 1": [
       ["🏛️","Tamil Nadu history","Regional history, culture and society","notes"],
