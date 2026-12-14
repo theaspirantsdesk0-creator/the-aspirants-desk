@@ -56,3 +56,5 @@
 #notesStudio .ns-daily-card a{display:inline-block;margin-top:.35rem;font-weight:650}
 #notesStudio .ns-daily-disclaimer{margin-top:.8rem;color:var(--muted);font-size:.8rem;line-height:1.5}
 @media(max-width:520px){#notesStudio .ns-daily-learning{padding:.75rem}#notesStudio .ns-daily-card{padding:.8rem}}
+
+#notesStudio .ns-daily-brainstorm{padding:.55rem .65rem;border:1px dashed var(--line);border-radius:9px;font-size:.88rem}
