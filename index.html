@@ -1181,8 +1181,8 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
   <section id="updates" class="view-sec">
     <div class="card gold-top">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem">
-        <h2 style="margin:0">Exam Notifications & Calendar</h2>
-        <span class="pill ok" id="updatesSyncBadge">Live Calendar</span>
+        <h2 id="examUpdatesTitle" style="margin:0">Exam Notifications & Calendar</h2>
+        <span class="pill ok" id="updatesSyncBadge">Selected exam only</span>
       </div>
       <p style="color:var(--muted)" id="examUpdatesSubtitle">Only updates for the selected examination are shown here. Always cross-verify final dates on the official commission portal.</p>
       <div class="exam-updates-wrap"><div id="examUpdatesFullList" class="exam-update-list" aria-live="polite"></div></div>
@@ -1452,6 +1452,7 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
         <div><label for="pyqDifficulty">Difficulty</label><select id="pyqDifficulty"><option value="ALL">All levels</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select></div>
       </div>
       <div id="pyqContainer" aria-live="polite"></div>
+      <div class="official-pyq-only">
       <hr style="border:0;border-top:1px solid var(--line);margin:1.4rem 0">
       <h3>Official UPSC Previous-Year Questions</h3>
       <p class="muted">This archive displays only question records verified against official UPSC documents. The question bank and the official PYQ archive remain separate. Answers and explanations appear only when independently supported.</p>
@@ -1513,6 +1514,7 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
           <select id="optionalPyqCoverageSubject"><option value="ALL">All subjects and literature options</option></select>
         </div>
         <div id="optionalPyqCoverageGrid" aria-live="polite"><p class="muted">Loading subject-wise coverage…</p></div>
+      </div>
       </div>
     </div>
   </section>
