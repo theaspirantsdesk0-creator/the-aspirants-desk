@@ -107,6 +107,10 @@ def main() -> int:
             check(required in html or required in (ROOT / "assets/js/question-review-dashboard.js").read_text(encoding="utf-8"),
                   f"Question review bulk import or history feature is missing: {required}")
         check('href="assets/css/ai-desk.css"' in html, "AI Desk stylesheet is not included")
+        check("How to read this PYQ archive" in html
+              and "topic references" in html
+              and "Original practice questions are kept in the separate practice bank" in html,
+              "PYQ archive must clearly distinguish verified topic references from verbatim questions and practice-bank content")
         for src in parser.external:
             check((ROOT / src).is_file(), f"Local script referenced by index.html is missing: {src}")
         for number, source in enumerate(parser.inline, start=1):
