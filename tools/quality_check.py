@@ -1136,6 +1136,19 @@ def main() -> int:
         check("data-subject-glossary" in smoke_source and "data-subject-test" in smoke_source,
               "Live browser smoke test must cover glossary and revision-test entry points")
 
+    if notes_css_path.is_file():
+        check(".ns-subject-glossary" in subject_css and ".ns-glossary-term" in subject_css
+              and ".ns-revision-test-head" in subject_css and ".ns-revision-result" in subject_css,
+              "Bilingual glossary and revision-test UI must have responsive theme-matched styling")
+    if notes_js_path.is_file():
+        glossary_term_count = notes_js.count('term:"')
+        check(glossary_term_count >= 55,
+              "Subject glossary must cover at least 55 distinct foundational terms")
+        for term in ("Ethnography", "Social Stratification", "Monsoon", "Photosynthesis",
+                     "Algorithm", "Reinforced Concrete", "Pedagogy", "Gross Domestic Product"):
+            check('term:"' + term + '"' in notes_js,
+                  f"Subject glossary is missing the {term} entry")
+
     # Exam-specific lesson packs must load before the app builds its subject list.
     other_exam_js_path = ROOT / "assets" / "js" / "other-exam-content.js"
     check(other_exam_js_path.is_file(), "Other-exam lesson pack is missing")
