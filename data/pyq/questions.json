@@ -6310,5 +6310,1349 @@
       "method": "Official UPSC-hosted PDF identifies the 2024 Civil Services (Preliminary) Examination, General Studies Paper II (CSAT), and 80 questions. Official indexed English PDF pages for Q1–Q6 were checked; the cover explicitly identifies Test Booklet Series A (booklet identifier KSPC-B-GSPT). Six non-verbatim topic references were published for Series A. No answer key was mapped; the official answer-key URL remains source_found_not_verified."
     },
     "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000001",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Public Choice: imperfect markets and political factors",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Public Choice: imperfect markets and political factors. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000002",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Decision-making and delegation",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Decision-making and delegation. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000003",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Media accountability and transparency",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Media accountability and transparency. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000004",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Herbert Simon’s critique of administrative principles as proverbs",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Herbert Simon’s critique of administrative principles as proverbs. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000005",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Administrative law and administration under law",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): Administrative law and administration under law. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000006",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "New Public Management as a transition towards New Public Governance",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): New Public Management as a transition towards New Public Governance. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000007",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Mary Parker Follett and the socio-psychological approach to organisations",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): Mary Parker Follett and the socio-psychological approach to organisations. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000008",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Public-private partnerships and organisational models",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): Public-private partnerships and organisational models. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000009",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Leadership in organisational conflict",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Leadership in organisational conflict. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000010",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Rule of law in Public Administration, NPM and Public Governance",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Rule of law in Public Administration, NPM and Public Governance. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000011",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Checks and balances as a constitutional value",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Checks and balances as a constitutional value. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000012",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Delegated legislation and control of administrative discretion",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Delegated legislation and control of administrative discretion. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000013",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Leadership, accountability and ownership of failures",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Leadership, accountability and ownership of failures. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000014",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Bureaucracy as the imaginary state",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): Bureaucracy as the imaginary state. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000015",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "E-advocacy and democratisation of public policy-making",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): E-advocacy and democratisation of public policy-making. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000016",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Neo-liberal policies and taxation opportunities",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): Neo-liberal policies and taxation opportunities. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000017",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Policy analysis and alternative policy options",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): Policy analysis and alternative policy options. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000018",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Global practices shaping civil-service values and ethics",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): Global practices shaping civil-service values and ethics. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000019",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Limits of economic development alone for women's empowerment",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): Limits of economic development alone for women's empowerment. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000020",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "F. W. Riggs’s industria-interdependent economy",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): F. W. Riggs’s industria-interdependent economy. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000021",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "The State’s role in development",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): The State’s role in development. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000022",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Affirmative action in public-service recruitment",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Affirmative action in public-service recruitment. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000023",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Government functions and expenditure despite LPG and NPM",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Government functions and expenditure despite LPG and NPM. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000024",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Comparative Public Administration approaches and theory-building",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Comparative Public Administration approaches and theory-building. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000025",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Competency mapping and civil-service delivery",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): Competency mapping and civil-service delivery. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000026",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Civil society and state institutions in development",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): Civil society and state institutions in development. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000027",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Tacit knowledge and experience in policy-making",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): Tacit knowledge and experience in policy-making. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000028",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Management aid tools and techniques",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): Management aid tools and techniques. Consult the official UPSC PDF for exact wording.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000029",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Kautilya’s Arthashastra and the livelihood economy",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Kautilya’s Arthashastra and the livelihood economy. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000030",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Limited effectiveness of NITI Aayog",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Limited effectiveness of NITI Aayog. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000031",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Constitutional and judicial measures for gender equality",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Constitutional and judicial measures for gender equality. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000032",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "District Collector: teamwork versus hierarchy",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): District Collector: teamwork versus hierarchy. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000033",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Field organisations implementing MGNREGA and Swachh Bharat",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): Field organisations implementing MGNREGA and Swachh Bharat. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000034",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Colonial administrative legacy after independence",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): Colonial administrative legacy after independence. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000035",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Union funding of State and Concurrent List subjects: fiscal federalism",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): Union funding of State and Concurrent List subjects: fiscal federalism. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000036",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Political and financial constraints on cooperative federalism",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): Political and financial constraints on cooperative federalism. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000037",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Institutions, civil society and citizens upholding constitutional values",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Institutions, civil society and citizens upholding constitutional values. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000038",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Liberalisation and public-enterprise efficiency",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Liberalisation and public-enterprise efficiency. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000039",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Centre-State administrative relations and a strong Centre",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Centre-State administrative relations and a strong Centre. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000040",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Political-populist motives in district reorganisation",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Political-populist motives in district reorganisation. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000041",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "State Secretariat and Directorate role demarcation",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): State Secretariat and Directorate role demarcation. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000042",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Decentralised planning, resources and social justice",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): Decentralised planning, resources and social justice. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000043",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Officials’ cyber awareness and administrative cybersecurity",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): Officials’ cyber awareness and administrative cybersecurity. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000044",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Guillotine in the budget process",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): Guillotine in the budget process. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000045",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "New localism and empowerment",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): New localism and empowerment. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000046",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Gram Sabha and community participation",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): Gram Sabha and community participation. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000047",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Government e-Marketplace implementation challenges",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): Government e-Marketplace implementation challenges. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000048",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "CPGRAMS and local grievance resolution",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): CPGRAMS and local grievance resolution. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000049",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Aadhaar, inclusive governance and credibility",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): Aadhaar, inclusive governance and credibility. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000050",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Smart and community policing",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Smart and community policing. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000051",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Barriers for elected women representatives in local government",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Barriers for elected women representatives in local government. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000052",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Socio-economic and political dimensions of budgets",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Socio-economic and political dimensions of budgets. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000053",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Government Process Reengineering and good governance",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): Government Process Reengineering and good governance. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000054",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Institutional complexity in metropolitan governance",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): Institutional complexity in metropolitan governance. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000055",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "Training versus capacity building",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): Training versus capacity building. Consult the official UPSC PDF for exact wording.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
+  },
+  {
+    "id": "00000000-2025-4000-8000-000000000056",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Public Administration",
+    "optional_subject": "Public Administration",
+    "topic": "AI in disaster management",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): AI in disaster management. Consult the official UPSC PDF for exact wording.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-14",
+      "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
+    },
+    "status": "published"
   }
 ]
