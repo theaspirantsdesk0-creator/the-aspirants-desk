@@ -17448,5 +17448,949 @@
         }
       ]
     }
+  ],
+  "chemistry": [
+    {
+      "paper": "I",
+      "unit": "Atomic structure, chemical bonding and periodic properties",
+      "topics": [
+        "Fundamental particles and atomic models",
+        "Quantum numbers, orbitals and electronic configuration",
+        "Periodic trends and chemical bonding"
+      ],
+      "notes": [
+        "Atoms contain protons and neutrons in a compact nucleus and electrons described by quantum states. The quantum-mechanical model uses orbitals—probability distributions—rather than fixed planetary paths. Principal, azimuthal, magnetic and spin quantum numbers describe permitted states.",
+        "Effective nuclear charge, shielding and shell distance explain periodic trends. Atomic size generally decreases across a period and increases down a group; first ionisation enthalpy generally shows the opposite pattern, with exceptions due to subshell stability and electron pairing.",
+        "Ionic bonding involves electrostatic attraction between ions; covalent bonding involves shared electron pairs. Molecular shape is explained qualitatively by electron-pair repulsion, while hybridisation and molecular orbital ideas refine bonding descriptions."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Atomic structure",
+            "explanation": "Atoms contain protons and neutrons in a compact nucleus and electrons described by quantum states. The quantum-mechanical model uses orbitals—probability distributions—rather than fixed planetary paths. Principal, azimuthal, magnetic and spin quantum numbers describe permitted states.",
+            "example": "For a ground-state carbon atom, the electronic configuration is 1s² 2s² 2p²."
+          },
+          {
+            "heading": "Periodic properties",
+            "explanation": "Effective nuclear charge, shielding and shell distance explain periodic trends. Atomic size generally decreases across a period and increases down a group; first ionisation enthalpy generally shows the opposite pattern, with exceptions due to subshell stability and electron pairing.",
+            "example": "Sodium has a larger atomic radius than chlorine in the same period."
+          },
+          {
+            "heading": "Chemical bonding",
+            "explanation": "Ionic bonding involves electrostatic attraction between ions; covalent bonding involves shared electron pairs. Molecular shape is explained qualitatively by electron-pair repulsion, while hybridisation and molecular orbital ideas refine bonding descriptions.",
+            "example": "Sodium chloride is predominantly ionic; methane has four equivalent C–H bonds in a tetrahedral arrangement."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Orbital",
+            "meaning": "A quantum state represented by a region of high electron probability."
+          },
+          {
+            "term": "Effective nuclear charge",
+            "meaning": "Net positive attraction experienced by an electron after shielding."
+          },
+          {
+            "term": "Electronegativity",
+            "meaning": "A measure of an atom's tendency to attract shared bonding electrons."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Niels Bohr",
+            "idea": "Introduced quantised energy levels in an early atomic model."
+          },
+          {
+            "scholar": "Erwin Schrödinger",
+            "idea": "Wave mechanics provides the mathematical basis for atomic orbitals."
+          }
+        ],
+        "answerPractice": "Explain how electronic configuration links periodic properties and bonding, using suitable examples.",
+        "revisionPrompt": "Revise quantum numbers, periodic trends and ionic versus covalent bonding."
+      },
+      "test": [
+        {
+          "q": "Which quantum number identifies the principal energy level?",
+          "o": [
+            "Azimuthal quantum number",
+            "Principal quantum number",
+            "Magnetic quantum number",
+            "Spin quantum number"
+          ],
+          "a": 1,
+          "w": "The principal quantum number n identifies the main shell and its energy level."
+        },
+        {
+          "q": "Across a period, atomic radius generally:",
+          "o": [
+            "Increases",
+            "Decreases",
+            "Remains constant",
+            "Changes randomly without a trend"
+          ],
+          "a": 1,
+          "w": "Increasing effective nuclear charge generally pulls electrons closer across a period."
+        },
+        {
+          "q": "The shape of a methane molecule is:",
+          "o": [
+            "Linear",
+            "Trigonal planar",
+            "Tetrahedral",
+            "Square planar"
+          ],
+          "a": 2,
+          "w": "Four bonding pairs around carbon arrange tetrahedrally."
+        },
+        {
+          "q": "An ionic bond is primarily based on:",
+          "o": [
+            "Sharing of a pair of electrons",
+            "Electrostatic attraction between oppositely charged ions",
+            "Overlap of only p orbitals",
+            "Hydrogen bonding"
+          ],
+          "a": 1,
+          "w": "Ionic solids are held together mainly by electrostatic attraction between cations and anions."
+        },
+        {
+          "q": "Which orbital can hold a maximum of two electrons?",
+          "o": [
+            "Any one orbital",
+            "Any one shell",
+            "A complete subshell",
+            "A complete atom"
+          ],
+          "a": 0,
+          "w": "By the Pauli exclusion principle, one orbital accommodates at most two electrons with opposite spins."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Chemical thermodynamics, equilibrium and electrochemistry",
+      "topics": [
+        "First and second laws of thermodynamics",
+        "Chemical equilibrium and Le Chatelier's principle",
+        "Electrochemical cells and the Nernst equation"
+      ],
+      "notes": [
+        "The first law expresses conservation of energy: internal-energy change equals heat supplied plus work done on the system under the chemistry sign convention. Enthalpy is useful for constant-pressure processes. The second law introduces entropy and explains the direction of spontaneous change.",
+        "At dynamic equilibrium, forward and reverse reaction rates are equal and macroscopic composition remains constant. The equilibrium constant depends on temperature. Concentration or pressure changes can shift the position of equilibrium, while a catalyst changes the rate of reaching equilibrium but not the equilibrium constant.",
+        "Galvanic cells convert spontaneous redox reactions into electrical work. Oxidation occurs at the anode and reduction at the cathode. Cell potential is related to reaction free energy, and the Nernst equation describes its dependence on composition."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Thermodynamic principles",
+            "explanation": "The first law expresses conservation of energy: internal-energy change equals heat supplied plus work done on the system under the chemistry sign convention. Enthalpy is useful for constant-pressure processes. The second law introduces entropy and explains the direction of spontaneous change.",
+            "example": "At constant pressure, heat exchanged by a system equals its enthalpy change when only pressure-volume work is relevant."
+          },
+          {
+            "heading": "Equilibrium",
+            "explanation": "At dynamic equilibrium, forward and reverse reaction rates are equal and macroscopic composition remains constant. The equilibrium constant depends on temperature. Concentration or pressure changes can shift the position of equilibrium, while a catalyst changes the rate of reaching equilibrium but not the equilibrium constant.",
+            "example": "Increasing pressure favours the side with fewer moles of gaseous species, if such a difference exists."
+          },
+          {
+            "heading": "Electrochemistry",
+            "explanation": "Galvanic cells convert spontaneous redox reactions into electrical work. Oxidation occurs at the anode and reduction at the cathode. Cell potential is related to reaction free energy, and the Nernst equation describes its dependence on composition.",
+            "example": "In a Daniell cell, zinc is oxidised at the anode and copper ions are reduced at the cathode."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Enthalpy",
+            "meaning": "A state function H = U + pV, useful for constant-pressure heat changes."
+          },
+          {
+            "term": "Equilibrium constant",
+            "meaning": "A temperature-dependent ratio of product and reactant activities at equilibrium."
+          },
+          {
+            "term": "Cell potential",
+            "meaning": "The electrical potential difference between the cathode and anode."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Josiah Willard Gibbs",
+            "idea": "Developed thermodynamic potentials and the criterion for equilibrium."
+          },
+          {
+            "scholar": "Walther Nernst",
+            "idea": "Related electrode potential to concentration through the Nernst equation."
+          }
+        ],
+        "answerPractice": "Discuss the links among Gibbs free energy, equilibrium and electrochemical cell potential.",
+        "revisionPrompt": "Practise sign conventions, equilibrium shifts and anode/cathode identification."
+      },
+      "test": [
+        {
+          "q": "The first law of thermodynamics expresses:",
+          "o": [
+            "Conservation of energy",
+            "Conservation of entropy",
+            "Conservation of pressure",
+            "Conservation of volume"
+          ],
+          "a": 0,
+          "w": "The first law is the energy-conservation principle."
+        },
+        {
+          "q": "At dynamic equilibrium:",
+          "o": [
+            "All reactions stop",
+            "Forward and reverse rates are equal",
+            "Reactant and product concentrations must be equal",
+            "The catalyst is consumed"
+          ],
+          "a": 1,
+          "w": "Equilibrium is dynamic: both directions continue at equal rates."
+        },
+        {
+          "q": "A catalyst at fixed temperature changes the:",
+          "o": [
+            "Equilibrium constant",
+            "Equilibrium composition",
+            "Rate of reaching equilibrium",
+            "Standard enthalpy of reaction"
+          ],
+          "a": 2,
+          "w": "A catalyst lowers activation barriers for both directions without changing equilibrium."
+        },
+        {
+          "q": "Oxidation occurs at the:",
+          "o": [
+            "Cathode",
+            "Anode",
+            "Salt bridge",
+            "Voltmeter"
+          ],
+          "a": 1,
+          "w": "Anode is the electrode where oxidation occurs."
+        },
+        {
+          "q": "For a spontaneous galvanic cell reaction under the stated conditions, cell potential is:",
+          "o": [
+            "Positive",
+            "Negative",
+            "Always zero",
+            "Undefined"
+          ],
+          "a": 0,
+          "w": "A spontaneous galvanic cell reaction has positive cell potential and negative reaction Gibbs energy."
+        }
+      ]
+    }
+  ],
+  "physics": [
+    {
+      "paper": "I",
+      "unit": "Classical mechanics: motion, forces and energy",
+      "topics": [
+        "Kinematics and Newton's laws",
+        "Work, energy and momentum",
+        "Rotational motion and gravitation"
+      ],
+      "notes": [
+        "Kinematics describes motion using displacement, velocity and acceleration without first analysing its cause. For constant acceleration, the standard equations connect initial velocity, final velocity, displacement and time.",
+        "Newton's laws connect net force with changes in motion. The second law is expressed as net force equals the rate of change of momentum; for constant mass it becomes F = ma. Free-body diagrams help identify forces and constraints.",
+        "Work transfers energy; conservative forces permit potential-energy descriptions. Momentum is conserved in an isolated system. Rotational dynamics parallels linear dynamics, with torque producing angular acceleration and angular momentum conserved when external torque is zero."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Kinematics",
+            "explanation": "Kinematics describes motion using displacement, velocity and acceleration without first analysing its cause. For constant acceleration, the standard equations connect initial velocity, final velocity, displacement and time.",
+            "example": "For constant acceleration, v = u + at and s = ut + ½at²."
+          },
+          {
+            "heading": "Newtonian dynamics",
+            "explanation": "Newton's laws connect net force with changes in motion. The second law is expressed as net force equals the rate of change of momentum; for constant mass it becomes F = ma. Free-body diagrams help identify forces and constraints.",
+            "example": "A block on a horizontal surface has weight downward and a normal reaction upward; friction acts parallel to the surface when relevant."
+          },
+          {
+            "heading": "Energy, momentum and rotation",
+            "explanation": "Work transfers energy; conservative forces permit potential-energy descriptions. Momentum is conserved in an isolated system. Rotational dynamics parallels linear dynamics, with torque producing angular acceleration and angular momentum conserved when external torque is zero.",
+            "example": "A skater rotating with reduced moment of inertia spins faster if external torque is negligible."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Acceleration",
+            "meaning": "Rate of change of velocity with time."
+          },
+          {
+            "term": "Impulse",
+            "meaning": "Change in momentum, equal to force integrated over time."
+          },
+          {
+            "term": "Torque",
+            "meaning": "Turning effect of a force, represented by the vector product of position and force."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Galileo Galilei",
+            "idea": "Helped establish mathematical study of motion and inertial reasoning."
+          },
+          {
+            "scholar": "Isaac Newton",
+            "idea": "Formulated the laws of motion and universal gravitation."
+          }
+        ],
+        "answerPractice": "Use conservation laws and Newton's laws to analyse a mechanical system.",
+        "revisionPrompt": "Review free-body diagrams, conservation of momentum and rotational analogies."
+      },
+      "test": [
+        {
+          "q": "The SI unit of momentum is:",
+          "o": [
+            "kg m s⁻¹",
+            "N m⁻¹",
+            "kg m²",
+            "J s⁻²"
+          ],
+          "a": 0,
+          "w": "Momentum is mass multiplied by velocity, giving kg m s⁻¹."
+        },
+        {
+          "q": "If net external force on a system is zero, its total linear momentum is:",
+          "o": [
+            "Always zero",
+            "Conserved",
+            "Always increasing",
+            "Equal to its kinetic energy"
+          ],
+          "a": 1,
+          "w": "Zero net external force implies constant total momentum."
+        },
+        {
+          "q": "Work done by a constant force perpendicular to displacement is:",
+          "o": [
+            "Maximum",
+            "Negative",
+            "Zero",
+            "Equal to power"
+          ],
+          "a": 2,
+          "w": "W = Fs cos θ; at 90 degrees, cos θ is zero."
+        },
+        {
+          "q": "The rotational analogue of mass in the equation τ = Iα is:",
+          "o": [
+            "Velocity",
+            "Moment of inertia",
+            "Linear momentum",
+            "Displacement"
+          ],
+          "a": 1,
+          "w": "Moment of inertia plays the role of rotational inertia."
+        },
+        {
+          "q": "Near Earth's surface, gravitational potential energy change for a small height change is approximately:",
+          "o": [
+            "mgh",
+            "½mv²",
+            "GMm/r²",
+            "ma"
+          ],
+          "a": 0,
+          "w": "For nearly constant g, the change in gravitational potential energy is mgh."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Electricity, magnetism, waves and modern physics",
+      "topics": [
+        "Electric fields, potential and circuits",
+        "Magnetic fields and electromagnetic induction",
+        "Wave optics and foundations of quantum physics"
+      ],
+      "notes": [
+        "Electric fields describe force per unit positive test charge. Potential is electric potential energy per unit charge. In simple resistive circuits, Ohm's law relates voltage, current and resistance, while Kirchhoff's rules express charge and energy conservation.",
+        "Moving charges and currents produce magnetic fields. A changing magnetic flux through a circuit induces an electromotive force; Lenz's law gives the direction that opposes the change in flux.",
+        "Interference and diffraction demonstrate wave behaviour of light. The photoelectric effect shows that light energy is exchanged in quantised packets, with photon energy proportional to frequency."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Electricity",
+            "explanation": "Electric fields describe force per unit positive test charge. Potential is electric potential energy per unit charge. In simple resistive circuits, Ohm's law relates voltage, current and resistance, while Kirchhoff's rules express charge and energy conservation.",
+            "example": "For a resistor of 4 ohms connected across 12 volts, the current is 3 amperes."
+          },
+          {
+            "heading": "Magnetism and induction",
+            "explanation": "Moving charges and currents produce magnetic fields. A changing magnetic flux through a circuit induces an electromotive force; Lenz's law gives the direction that opposes the change in flux.",
+            "example": "An electric generator uses electromagnetic induction to convert mechanical energy into electrical energy."
+          },
+          {
+            "heading": "Waves and quantum ideas",
+            "explanation": "Interference and diffraction demonstrate wave behaviour of light. The photoelectric effect shows that light energy is exchanged in quantised packets, with photon energy proportional to frequency.",
+            "example": "Increasing light frequency above the photoelectric threshold increases the maximum kinetic energy of emitted electrons."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Electric potential",
+            "meaning": "Electric potential energy per unit charge."
+          },
+          {
+            "term": "Magnetic flux",
+            "meaning": "A measure of magnetic field passing through a specified surface."
+          },
+          {
+            "term": "Photon",
+            "meaning": "A quantum of electromagnetic radiation with energy proportional to frequency."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "James Clerk Maxwell",
+            "idea": "Unified electricity, magnetism and light in electromagnetic theory."
+          },
+          {
+            "scholar": "Albert Einstein",
+            "idea": "Explained the photoelectric effect using light quanta."
+          }
+        ],
+        "answerPractice": "Explain how electromagnetic induction and the photoelectric effect demonstrate energy conversion and quantisation.",
+        "revisionPrompt": "Revise circuit laws, Faraday-Lenz law and photon energy."
+      },
+      "test": [
+        {
+          "q": "Ohm's law for an ohmic conductor at constant physical conditions is:",
+          "o": [
+            "V = IR",
+            "P = mv",
+            "F = ma",
+            "Q = It²"
+          ],
+          "a": 0,
+          "w": "Ohm's law states that potential difference equals current multiplied by resistance."
+        },
+        {
+          "q": "The direction of induced current is given by:",
+          "o": [
+            "Newton's law",
+            "Lenz's law",
+            "Snell's law",
+            "Boyle's law"
+          ],
+          "a": 1,
+          "w": "Lenz's law states that induced effects oppose the change in magnetic flux producing them."
+        },
+        {
+          "q": "The SI unit of magnetic flux is:",
+          "o": [
+            "Tesla",
+            "Weber",
+            "Henry per metre",
+            "Coulomb"
+          ],
+          "a": 1,
+          "w": "Magnetic flux is measured in webers."
+        },
+        {
+          "q": "Photon energy is proportional to:",
+          "o": [
+            "Wavelength squared",
+            "Frequency",
+            "Mass of the source",
+            "Amplitude only"
+          ],
+          "a": 1,
+          "w": "Photon energy is E = hf."
+        },
+        {
+          "q": "Diffraction is most noticeable when an aperture size is:",
+          "o": [
+            "Much larger than wavelength",
+            "Comparable to wavelength",
+            "Exactly zero",
+            "Independent of wavelength"
+          ],
+          "a": 1,
+          "w": "Diffraction effects become pronounced when obstacle or aperture dimensions are comparable to wavelength."
+        }
+      ]
+    }
+  ],
+  "mathematics": [
+    {
+      "paper": "I",
+      "unit": "Linear algebra, calculus and differential equations",
+      "topics": [
+        "Vector spaces, matrices and eigenvalues",
+        "Limits, continuity and differentiation",
+        "Integration and ordinary differential equations"
+      ],
+      "notes": [
+        "A vector space is a set with vector addition and scalar multiplication satisfying specified axioms. Matrices represent linear transformations and systems of equations. Eigenvectors retain their direction under a linear transformation, while eigenvalues give the scaling factor.",
+        "A limit describes the value approached by a function. Continuity requires the function value and the two-sided limit to agree. The derivative measures instantaneous rate of change and can be used to study monotonicity and extrema.",
+        "Integration accumulates quantities and reverses differentiation under suitable conditions. Differential equations relate an unknown function to its derivatives; initial or boundary conditions help determine a particular solution."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Linear algebra",
+            "explanation": "A vector space is a set with vector addition and scalar multiplication satisfying specified axioms. Matrices represent linear transformations and systems of equations. Eigenvectors retain their direction under a linear transformation, while eigenvalues give the scaling factor.",
+            "example": "For a diagonal matrix, the diagonal entries are its eigenvalues."
+          },
+          {
+            "heading": "Differential calculus",
+            "explanation": "A limit describes the value approached by a function. Continuity requires the function value and the two-sided limit to agree. The derivative measures instantaneous rate of change and can be used to study monotonicity and extrema.",
+            "example": "The derivative of x² is 2x, so the slope at x = 3 is 6."
+          },
+          {
+            "heading": "Integration and differential equations",
+            "explanation": "Integration accumulates quantities and reverses differentiation under suitable conditions. Differential equations relate an unknown function to its derivatives; initial or boundary conditions help determine a particular solution.",
+            "example": "The general solution of dy/dx = ky is y = Ce^(kx), where C is determined by an initial condition."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Eigenvalue",
+            "meaning": "A scalar by which an eigenvector is scaled under a linear transformation."
+          },
+          {
+            "term": "Derivative",
+            "meaning": "The limiting instantaneous rate of change of a function."
+          },
+          {
+            "term": "Differential equation",
+            "meaning": "An equation involving an unknown function and one or more derivatives."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Leonhard Euler",
+            "idea": "Made foundational contributions to analysis, notation and differential equations."
+          },
+          {
+            "scholar": "Carl Friedrich Gauss",
+            "idea": "Contributed deeply to algebra, number theory and mathematical methods."
+          }
+        ],
+        "answerPractice": "Explain how linear algebra and calculus support the modelling and solution of mathematical systems.",
+        "revisionPrompt": "Practise matrix operations, derivative rules and first-order differential equations."
+      },
+      "test": [
+        {
+          "q": "The determinant of the identity matrix of order n is:",
+          "o": [
+            "0",
+            "1",
+            "n",
+            "−1"
+          ],
+          "a": 1,
+          "w": "The identity matrix has determinant one."
+        },
+        {
+          "q": "The derivative of sin x with respect to x is:",
+          "o": [
+            "−sin x",
+            "cos x",
+            "tan x",
+            "−cos x"
+          ],
+          "a": 1,
+          "w": "The standard derivative is d(sin x)/dx = cos x."
+        },
+        {
+          "q": "A square matrix is singular when its determinant is:",
+          "o": [
+            "One",
+            "Non-zero",
+            "Zero",
+            "Equal to its trace"
+          ],
+          "a": 2,
+          "w": "A matrix is singular exactly when its determinant is zero."
+        },
+        {
+          "q": "An antiderivative of 2x is:",
+          "o": [
+            "x² + C",
+            "2x² + C",
+            "x + C",
+            "ln|x| + C"
+          ],
+          "a": 0,
+          "w": "Differentiating x² + C gives 2x."
+        },
+        {
+          "q": "The order of a differential equation is the order of the:",
+          "o": [
+            "Highest derivative present",
+            "Highest power of the independent variable",
+            "Number of constants",
+            "Number of terms"
+          ],
+          "a": 0,
+          "w": "Order is determined by the highest derivative appearing in the equation."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Real analysis, abstract algebra and probability",
+      "topics": [
+        "Sequences, series and convergence",
+        "Groups, rings and fields",
+        "Probability distributions and statistical inference"
+      ],
+      "notes": [
+        "Real analysis studies limits, continuity, differentiation, integration and convergence with rigorous definitions. A sequence converges when its terms approach a finite limit; series convergence is studied through partial sums and appropriate tests.",
+        "A group is a set with an associative operation, identity and inverses. Rings and fields add further algebraic structure. These concepts organise symmetry, modular arithmetic and polynomial operations.",
+        "Probability quantifies uncertainty using axioms and random variables. Expectation describes a distribution's mean, while variance measures spread. Statistical inference uses sample information to estimate or test claims about a population."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Real analysis",
+            "explanation": "Real analysis studies limits, continuity, differentiation, integration and convergence with rigorous definitions. A sequence converges when its terms approach a finite limit; series convergence is studied through partial sums and appropriate tests.",
+            "example": "The geometric series with common ratio r converges when |r| is less than one."
+          },
+          {
+            "heading": "Abstract algebra",
+            "explanation": "A group is a set with an associative operation, identity and inverses. Rings and fields add further algebraic structure. These concepts organise symmetry, modular arithmetic and polynomial operations.",
+            "example": "The integers under addition form a group; the non-zero real numbers under multiplication form a group."
+          },
+          {
+            "heading": "Probability",
+            "explanation": "Probability quantifies uncertainty using axioms and random variables. Expectation describes a distribution's mean, while variance measures spread. Statistical inference uses sample information to estimate or test claims about a population.",
+            "example": "For a fair six-sided die, the expected value is 3.5."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Convergence",
+            "meaning": "Approach of a sequence or series to a finite limit or sum."
+          },
+          {
+            "term": "Group",
+            "meaning": "A set with an associative binary operation, identity and inverses."
+          },
+          {
+            "term": "Expected value",
+            "meaning": "The probability-weighted average value of a random variable."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Augustin-Louis Cauchy",
+            "idea": "Helped formalise rigorous approaches to limits and convergence."
+          },
+          {
+            "scholar": "Évariste Galois",
+            "idea": "Developed foundational ideas in group theory and algebra."
+          }
+        ],
+        "answerPractice": "Compare convergence in real analysis with algebraic structure in abstract algebra, and show how probability models uncertainty.",
+        "revisionPrompt": "Review convergence tests, group axioms and expectation/variance calculations."
+      },
+      "test": [
+        {
+          "q": "A group must contain:",
+          "o": [
+            "Only a commutative operation",
+            "An identity element and inverses",
+            "A total ordering",
+            "A metric"
+          ],
+          "a": 1,
+          "w": "Identity and inverses, along with closure and associativity, are group axioms."
+        },
+        {
+          "q": "The geometric series Σ rⁿ from n = 0 converges when:",
+          "o": [
+            "r = 1 only",
+            "|r| < 1",
+            "|r| > 1",
+            "r is any real number"
+          ],
+          "a": 1,
+          "w": "The infinite geometric series converges exactly when the absolute value of its ratio is less than one."
+        },
+        {
+          "q": "The expected value of a fair six-sided die roll is:",
+          "o": [
+            "3",
+            "3.5",
+            "4",
+            "6"
+          ],
+          "a": 1,
+          "w": "The mean is (1+2+3+4+5+6)/6 = 3.5."
+        },
+        {
+          "q": "Variance is a measure of:",
+          "o": [
+            "Central tendency only",
+            "Dispersion around the mean",
+            "Sample size",
+            "Correlation direction"
+          ],
+          "a": 1,
+          "w": "Variance is the expected squared deviation from the mean."
+        },
+        {
+          "q": "A field differs from a general ring in that every non-zero element has:",
+          "o": [
+            "A unique square root",
+            "A multiplicative inverse",
+            "A positive value",
+            "A prime factorisation"
+          ],
+          "a": 1,
+          "w": "In a field, every non-zero element has a multiplicative inverse."
+        }
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "paper": "I",
+      "unit": "Probability theory, random variables and distributions",
+      "topics": [
+        "Probability axioms and conditional probability",
+        "Discrete and continuous random variables",
+        "Important probability distributions"
+      ],
+      "notes": [
+        "Probability assigns values from zero to one to events and obeys axioms of non-negativity, normalisation and additivity for disjoint events. Conditional probability updates event likelihood given information; independence means one event does not change the probability of the other.",
+        "A random variable maps outcomes to numerical values. Discrete variables use probability mass functions; continuous variables use probability density functions. The cumulative distribution function gives the probability that a variable is at most a specified value.",
+        "The binomial distribution models a fixed number of independent trials with two outcomes and constant success probability. The Poisson distribution models counts over a fixed interval under suitable assumptions. The normal distribution is a symmetric continuous model used widely in statistical theory."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Probability foundations",
+            "explanation": "Probability assigns values from zero to one to events and obeys axioms of non-negativity, normalisation and additivity for disjoint events. Conditional probability updates event likelihood given information; independence means one event does not change the probability of the other.",
+            "example": "For independent events A and B, P(A ∩ B) = P(A)P(B)."
+          },
+          {
+            "heading": "Random variables",
+            "explanation": "A random variable maps outcomes to numerical values. Discrete variables use probability mass functions; continuous variables use probability density functions. The cumulative distribution function gives the probability that a variable is at most a specified value.",
+            "example": "The number of heads in three coin tosses is a discrete random variable."
+          },
+          {
+            "heading": "Distributions",
+            "explanation": "The binomial distribution models a fixed number of independent trials with two outcomes and constant success probability. The Poisson distribution models counts over a fixed interval under suitable assumptions. The normal distribution is a symmetric continuous model used widely in statistical theory.",
+            "example": "A binomial model can describe the number of successes in a fixed number of independent trials."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Conditional probability",
+            "meaning": "Probability of an event given that another event has occurred."
+          },
+          {
+            "term": "Probability mass function",
+            "meaning": "Function giving probabilities for values of a discrete random variable."
+          },
+          {
+            "term": "Cumulative distribution function",
+            "meaning": "Function F(x) = P(X ≤ x)."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Andrey Kolmogorov",
+            "idea": "Established the modern axiomatic foundation of probability."
+          },
+          {
+            "scholar": "Thomas Bayes",
+            "idea": "Associated with conditional probability updating through Bayes' theorem."
+          }
+        ],
+        "answerPractice": "Distinguish discrete and continuous random variables and explain when binomial, Poisson and normal models are appropriate.",
+        "revisionPrompt": "Practise conditional probability, expectation and identifying distribution assumptions."
+      },
+      "test": [
+        {
+          "q": "For independent events A and B:",
+          "o": [
+            "P(A∩B)=P(A)+P(B)",
+            "P(A∩B)=P(A)P(B)",
+            "P(A|B)=0",
+            "P(A)=P(B)"
+          ],
+          "a": 1,
+          "w": "Independence gives the product rule for the intersection."
+        },
+        {
+          "q": "A probability density function for a continuous variable must integrate over its full support to:",
+          "o": [
+            "0",
+            "1",
+            "The mean",
+            "The variance"
+          ],
+          "a": 1,
+          "w": "Total probability across the support equals one."
+        },
+        {
+          "q": "The binomial distribution assumes:",
+          "o": [
+            "A random number of trials",
+            "A fixed number of independent trials with constant success probability",
+            "Only continuous outcomes",
+            "A changing success probability at every trial"
+          ],
+          "a": 1,
+          "w": "These are the defining trial assumptions of the binomial model."
+        },
+        {
+          "q": "The Poisson distribution is commonly used for:",
+          "o": [
+            "Counts of events in a fixed interval under suitable assumptions",
+            "Measurements that must be negative",
+            "Ranks only",
+            "A fixed population mean with no randomness"
+          ],
+          "a": 0,
+          "w": "Poisson models event counts over time, area or another fixed exposure interval."
+        },
+        {
+          "q": "The normal distribution is:",
+          "o": [
+            "Always skewed right",
+            "Symmetric about its mean",
+            "Discrete",
+            "Defined only for positive values"
+          ],
+          "a": 1,
+          "w": "The normal density is symmetric around its mean."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Statistical inference, regression and sampling",
+      "topics": [
+        "Estimation and confidence intervals",
+        "Hypothesis testing and errors",
+        "Correlation, regression and sampling methods"
+      ],
+      "notes": [
+        "A point estimator uses sample data to estimate a population parameter. Desirable properties include unbiasedness, consistency and efficiency. A confidence interval gives a procedure that, over repeated samples, captures the true parameter at the stated long-run rate.",
+        "A test begins with a null hypothesis and an alternative. A test statistic is compared with a reference distribution or a p-value threshold. Type I error rejects a true null; Type II error fails to reject a false null.",
+        "Correlation measures strength and direction of linear association but does not by itself establish causation. Regression models conditional relationships. Probability sampling methods give known selection chances and support design-based inference."
+      ],
+      "lesson": {
+        "objective": "Build a clear conceptual foundation, connect principles with applications, and practise analytical explanation.",
+        "sections": [
+          {
+            "heading": "Estimation",
+            "explanation": "A point estimator uses sample data to estimate a population parameter. Desirable properties include unbiasedness, consistency and efficiency. A confidence interval gives a procedure that, over repeated samples, captures the true parameter at the stated long-run rate.",
+            "example": "A sample mean is commonly used to estimate a population mean."
+          },
+          {
+            "heading": "Hypothesis testing",
+            "explanation": "A test begins with a null hypothesis and an alternative. A test statistic is compared with a reference distribution or a p-value threshold. Type I error rejects a true null; Type II error fails to reject a false null.",
+            "example": "A p-value is the probability, under the null model, of data at least as extreme as those observed."
+          },
+          {
+            "heading": "Regression and sampling",
+            "explanation": "Correlation measures strength and direction of linear association but does not by itself establish causation. Regression models conditional relationships. Probability sampling methods give known selection chances and support design-based inference.",
+            "example": "Simple random sampling gives each population unit an equal chance of selection."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Estimator",
+            "meaning": "A rule or statistic used to estimate an unknown population parameter."
+          },
+          {
+            "term": "Type I error",
+            "meaning": "Rejecting a null hypothesis when it is true."
+          },
+          {
+            "term": "Correlation coefficient",
+            "meaning": "A measure of direction and strength of linear association."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Ronald A. Fisher",
+            "idea": "Developed influential foundations of estimation, experimental design and significance testing."
+          },
+          {
+            "scholar": "Jerzy Neyman and Egon Pearson",
+            "idea": "Formalised hypothesis-testing frameworks and error considerations."
+          }
+        ],
+        "answerPractice": "Explain the logic of statistical inference and distinguish association from causation.",
+        "revisionPrompt": "Review confidence intervals, Type I/II errors and interpretation of regression output."
+      },
+      "test": [
+        {
+          "q": "A Type I error occurs when a test:",
+          "o": [
+            "Fails to reject a false null",
+            "Rejects a true null",
+            "Accepts every alternative",
+            "Uses a large sample"
+          ],
+          "a": 1,
+          "w": "Type I error is a false positive: rejecting a true null hypothesis."
+        },
+        {
+          "q": "A p-value is calculated under the assumption that:",
+          "o": [
+            "The alternative hypothesis is certainly true",
+            "The null hypothesis is true",
+            "The sample mean equals zero always",
+            "The population has no variance"
+          ],
+          "a": 1,
+          "w": "The p-value evaluates the observed data under the null model."
+        },
+        {
+          "q": "Correlation between two variables necessarily proves:",
+          "o": [
+            "Causation",
+            "A linear association only, not causation",
+            "Random assignment",
+            "No confounding"
+          ],
+          "a": 1,
+          "w": "Correlation alone cannot establish a causal relationship."
+        },
+        {
+          "q": "A confidence interval procedure with 95% confidence means that:",
+          "o": [
+            "This one interval has 95% probability of containing the fixed parameter",
+            "About 95% of intervals from repeated samples would contain the parameter",
+            "95% of observations lie inside the interval",
+            "The estimate has no sampling error"
+          ],
+          "a": 1,
+          "w": "The frequentist interpretation concerns long-run coverage across repeated samples."
+        },
+        {
+          "q": "In simple random sampling:",
+          "o": [
+            "Only the largest units are selected",
+            "Each population unit has an equal chance of selection",
+            "Selection depends on the outcome",
+            "The sample must equal the population"
+          ],
+          "a": 1,
+          "w": "Equal selection probability is the defining feature of simple random sampling."
+        }
+      ]
+    }
   ]
 }
