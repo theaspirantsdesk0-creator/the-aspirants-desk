@@ -321,6 +321,8 @@
   function applyExam(){
     const selected=exam();
     document.body.dataset.exam=selected;
+    const updateCategory=$("admUpdCat");
+    if(updateCategory&&[...updateCategory.options].some(option=>option.value===selected))updateCategory.value=selected;
     const tag=$("heroExamTag");if(tag)tag.textContent=(window.TAD&&window.TAD.OTHER_EXAM_CONTENT_META&&window.TAD.OTHER_EXAM_CONTENT_META.tracks&&selected==="UPSC CSE")?"UPSC CIVIL SERVICES PREPARATION":selected+" PREPARATION";
     const heading=$("examHomeHeadline"),intro=$("examHomeIntro");
     if(heading)heading.textContent="A clear workspace for "+selected;
