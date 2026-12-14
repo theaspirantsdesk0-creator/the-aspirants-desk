@@ -660,6 +660,7 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
 <link rel="stylesheet" href="assets/css/learning-snapshot.css">
 <link rel="stylesheet" href="assets/css/syllabus-tracker.css">
 <link rel="stylesheet" href="assets/css/weekly-planner.css">
+<link rel="stylesheet" href="assets/css/exam-experience.css">
 </head>
 <body>
 <a class="skip-link" href="#mainContent">Skip to main content</a>
@@ -831,14 +832,15 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
     <div class="dash-hero">
       <div>
         <span class="eyebrow" id="heroExamTag">UPSC Civil Services Ecosystem</span>
-        <h1>Structured Preparation. Zero Distractions.</h1>
-        <p>Your self-learner command center—subject notes, verified PYQs, live focus timer, active recall flashcards, timed Mains writing pad, and real-time Supabase cloud sync.</p>
+        <h1 id="examHomeHeadline">A clear workspace for your examination</h1>
+        <p id="examHomeIntro">Your syllabus, subject folders, practice, updates and study progress in one calm workspace.</p>
         <div class="btn-row">
           <button type="button" class="btn primary" id="heroActionBtn">🔐 Sign In to Unlock Workspace</button>
           <a href="#about-app" class="btn" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.25)" data-nav="about-app">How It Works</a>
         </div>
       </div>
-      <div class="card" style="background:rgba(255,255,255,.07);border-color:rgba(234,179,8,.4);color:#fff">
+      <div class="exam-hero-visual"><img src="assets/images/study-desk.svg" alt="Illustration of an open study book, textbooks, pencil, reading lamp and globe" loading="eager"></div>
+      <div class="card exam-hero-status" style="background:rgba(255,255,255,.07);border-color:rgba(234,179,8,.4);color:#fff">
         <div style="font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);font-weight:700">Live Sync Status</div>
         <h3 style="margin:.35rem 0;font-size:1.22rem" id="heroWelcomeTitle">Guest Visitor Mode</h3>
         <p style="font-size:.85rem;color:#cbd5e1;margin:0 0 .8rem" id="heroWelcomeSub">
@@ -851,6 +853,37 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
         </div>
       </div>
     </div>
+
+
+    <section class="exam-home" aria-label="Daily motivation and selected examination updates">
+      <article class="exam-quote-card">
+        <div class="exam-quote-mark" aria-hidden="true">“</div>
+        <p class="exam-quote-text" id="dailyMotivationQuote">A little progress, repeated with patience, becomes meaningful achievement.</p>
+        <div class="exam-quote-meta"><span id="dailyMotivationDate">TODAY'S THOUGHT</span><span>THE ASPIRANT'S DESK</span></div>
+      </article>
+      <article class="exam-updates-card">
+        <div class="exam-updates-head">
+          <div><span class="eyebrow">EXAM-SPECIFIC UPDATES</span><h3 id="examUpdatesLabel">UPSC CSE updates</h3></div>
+          <a class="btn" href="#updates" data-nav="updates">View all</a>
+        </div>
+        <div id="homeExamUpdates" class="exam-update-list" aria-live="polite">
+          <div class="exam-update-empty">Loading updates for the selected examination…</div>
+        </div>
+        <div class="exam-quote-meta"><span id="homeExamUpdateCount">0</span><span>updates in this exam folder</span></div>
+      </article>
+    </section>
+    <section class="exam-folder-section" aria-labelledby="examWorkspaceTitle">
+      <div class="exam-folder-heading">
+        <div><span class="eyebrow">YOUR ACTIVE EXAM</span><h2 id="examWorkspaceTitle">UPSC CSE study folders</h2><p id="examWorkspaceDescription">Your subjects and preparation tools, organised into clear folders.</p></div>
+        <span class="pill" id="examSubjectFolderCount">— subjects</span>
+      </div>
+      <div class="exam-focus-grid" id="examFocusFolders"></div>
+      <div class="exam-folder-head" style="margin-top:1rem"><h3>Subject folders</h3><span class="muted" style="font-size:.72rem">Choose a subject to open its notes</span></div>
+      <div class="exam-subject-grid" id="examSubjectFolders"></div>
+    </section>
+    <details class="exam-more-details">
+      <summary>Open your study analytics, reminders and additional tools</summary>
+      <div class="exam-more-content">
 
     <section class="tad-command-centre card" id="tadCommandCentre" aria-labelledby="tadCommandTitle">
       <div class="tad-command-head"><div><span class="eyebrow">YOUR PREPARATION AT A GLANCE</span><h2 id="tadCommandTitle">Personalised Study Command Centre</h2><p class="muted">A live summary of your saved preparation progress and next actions.</p></div><button type="button" class="btn" id="tadCommandRefresh">Refresh overview</button></div>
@@ -1022,6 +1055,8 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
         <button type="button" class="btn primary open-protected" data-target="tracker">Open Tracker</button>
       </div>
     </div>
+      </div>
+    </details>
   </section>
 
   <!-- UPSC 2027 COMMAND CENTRE -->
@@ -1149,7 +1184,8 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
         <h2 style="margin:0">Exam Notifications & Calendar</h2>
         <span class="pill ok" id="updatesSyncBadge">Live Calendar</span>
       </div>
-      <p style="color:var(--muted)">Updated dynamically from the Owner Admin Console. Always cross-verify final dates on official commission portals.</p>
+      <p style="color:var(--muted)" id="examUpdatesSubtitle">Only updates for the selected examination are shown here. Always cross-verify final dates on the official commission portal.</p>
+      <div class="exam-updates-wrap"><div id="examUpdatesFullList" class="exam-update-list" aria-live="polite"></div></div>
       <div class="table-wrap" style="margin-top:1rem">
         <table>
           <thead><tr><th>Exam / Category</th><th>Notification</th><th>Key Date</th><th>Details</th></tr></thead>
@@ -3553,7 +3589,8 @@ Only publish after verifying every question, key and source.</p>
         const key = String(q.subject).trim().toLowerCase() + "|" + String(q.q).trim().toLowerCase().replace(/\\s+/g, " ");
         if (seen.has(key)) return;
         seen.add(key);
-        bank.push([q.subject, q.q, q.a, ...q.w, q.e, String(q.difficulty).toLowerCase()]);
+        const inferredExam = q.exam || (file === "tnpsc.json" || q.subject === "TNPSC" ? "TNPSC" : file === "ssc.json" || q.subject === "SSC" ? "SSC" : file.includes("banking") ? "Banking" : file === "defence.json" ? "Defence" : "UPSC");
+        bank.push([q.subject, q.q, q.a, ...q.w, q.e, String(q.difficulty).toLowerCase(), inferredExam]);
         PRACTICE_BANK_LOAD.added++;
       });
     });
@@ -3577,7 +3614,7 @@ Only publish after verifying every question, key and source.</p>
           const key = String(q.subject).trim().toLowerCase() + "|" + String(q.question_text).trim().toLowerCase().replace(/\\s+/g, " ");
           if (seen.has(key)) return;
           seen.add(key);
-          bank.push([q.subject, q.question_text, q.correct_answer, ...q.wrong_options, q.explanation, String(q.difficulty).toLowerCase()]);
+          bank.push([q.subject, q.question_text, q.correct_answer, ...q.wrong_options, q.explanation, String(q.difficulty).toLowerCase(), q.exam || "All Exams"]);
           PRACTICE_BANK_LOAD.databaseAdded = (PRACTICE_BANK_LOAD.databaseAdded || 0) + 1;
         });
       }
@@ -3593,7 +3630,13 @@ Only publish after verifying every question, key and source.</p>
     const search = $("pyqSearch");
     const difficulty = $("pyqDifficulty");
     if (!host || !subject || !search || !difficulty) return;
-    const subjects = [...new Set(bank.map(row => row[0]).filter(Boolean))].sort();
+    const selectedExamName = $("globalExamSelector")?.value || localStorage.getItem("tad_exam") || "UPSC CSE";
+    const examBucket = /^TNPSC/i.test(selectedExamName) ? "TNPSC" : /^SSC/i.test(selectedExamName) ? "SSC" : /^Banking/i.test(selectedExamName) ? "Banking" : selectedExamName === "NDA" || selectedExamName === "CDS" ? "Defence" : selectedExamName === "UPSC CSE" ? "UPSC" : "Other";
+    const examBank = bank.filter(row => {
+      const tag = String(row[8] || "UPSC");
+      return tag === examBucket || tag === "All Exams";
+    });
+    const subjects = [...new Set(examBank.map(row => row[0]).filter(Boolean))].sort();
     const previous = subject.value || "ALL";
     subject.innerHTML = '<option value="ALL">All subjects</option>' +
       subjects.map(name => '<option value="' + esc(name) + '">' + esc(name) + '</option>').join("");
@@ -3601,13 +3644,13 @@ Only publish after verifying every question, key and source.</p>
     const query = search.value.trim().toLowerCase();
     const selectedSubject = subject.value;
     const selectedDifficulty = difficulty.value;
-    const rows = bank.filter(row => {
+    const rows = examBank.filter(row => {
       const matchesSubject = selectedSubject === "ALL" || row[0] === selectedSubject;
       const matchesDifficulty = selectedDifficulty === "ALL" || (row[7] || "medium") === selectedDifficulty;
       const matchesQuery = !query || [row[0], row[1], row[6]].join(" ").toLowerCase().includes(query);
       return matchesSubject && matchesDifficulty && matchesQuery;
     });
-    host.innerHTML = '<p class="muted" style="font-size:.82rem">' + rows.length + ' matching practice questions · Showing up to 30 at a time. ' + (PRACTICE_BANK_LOAD.loaded ? (PRACTICE_BANK_LOAD.added + ' additional published questions loaded from ' + PRACTICE_BANK_LOAD.files + ' topic files' + ((PRACTICE_BANK_LOAD.databaseAdded || 0) ? '; ' + PRACTICE_BANK_LOAD.databaseAdded + ' owner-approved live questions' : '') + (PRACTICE_BANK_LOAD.databaseFailed ? '; live question database unavailable' : '') + (PRACTICE_BANK_LOAD.failed ? '; ' + PRACTICE_BANK_LOAD.failed + ' files unavailable' : '') + '. ') : '') + 'Answers and explanations are expandable.</p>' +
+    host.innerHTML = '<p class="muted" style="font-size:.82rem">' + rows.length + ' matching ' + esc(selectedExamName) + ' practice questions · Showing up to 30 at a time. ' + (PRACTICE_BANK_LOAD.loaded ? (PRACTICE_BANK_LOAD.added + ' additional published questions loaded from ' + PRACTICE_BANK_LOAD.files + ' topic files' + ((PRACTICE_BANK_LOAD.databaseAdded || 0) ? '; ' + PRACTICE_BANK_LOAD.databaseAdded + ' owner-approved live questions' : '') + (PRACTICE_BANK_LOAD.databaseFailed ? '; live question database unavailable' : '') + (PRACTICE_BANK_LOAD.failed ? '; ' + PRACTICE_BANK_LOAD.failed + ' files unavailable' : '') + '. ') : '') + 'Answers and explanations are expandable.</p>' +
       (rows.length ? rows.slice(0, 30).map((row, index) => {
         const options = [row[2], ...row.slice(3, 6)];
         return '<article class="card" style="margin:.7rem 0"><div class="btn-row"><span class="pill">' + esc(row[0]) + '</span><span class="pill">' + esc(row[7] || "medium") + '</span><span class="pill">Practice question</span></div>' +
@@ -3616,6 +3659,9 @@ Only publish after verifying every question, key and source.</p>
       }).join("") : '<p class="muted">No matching practice questions. Try another subject or search term.</p>') +
       (rows.length > 30 ? '<p class="muted">Refine your search to see other questions in this subject.</p>' : "");
   }
+
+  window.TAD_RENDER_PRACTICE_BANK = renderPracticeBank;
+  window.addEventListener("tad:examChanged", renderPracticeBank);
 
   ["pyqSearch", "pyqSubject", "pyqDifficulty"].forEach(id => {
     const el = $(id);
@@ -3892,7 +3938,10 @@ Only publish after verifying every question, key and source.</p>
       if (dbNotes && dbNotes.length) notes = [...dbNotes, ...notes];
     }
 
-    $("publicExamTable").innerHTML = updates.map(u => `
+    window.TAD_EXAM_UPDATES = updates;
+    window.dispatchEvent(new CustomEvent("tad:examUpdatesLoaded"));
+    if (typeof window.TAD_RENDER_EXAM_UPDATES === "function") window.TAD_RENDER_EXAM_UPDATES();
+    else $("publicExamTable").innerHTML = updates.map(u => `
       <tr>
         <td><span class="pill ok">${u.category}</span></td>
         <td><b>${u.title}</b></td>
