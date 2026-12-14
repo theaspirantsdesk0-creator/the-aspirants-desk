@@ -50,9 +50,13 @@ try {
         mentor: document.querySelectorAll('#mentor').length,
         practiceBank: document.querySelectorAll('#pyqSearch').length,
         anbuuAnchor: document.querySelectorAll('#sidebar a.nav-link[data-nav="anbuu"]').length,
+        examWorkspaceController: Boolean(document.querySelector('script[src="assets/js/exam-experience.js"]')),
+        readerTheme: Boolean(document.querySelector('link[href="assets/css/reader-first-theme.css"]')),
+        examUpdatesRenderer: typeof window.TAD_RENDER_EXAM_UPDATES === 'function',
         bodyStart: document.body?.innerText?.slice(0, 220) || ''
       }));
-      if (lastDomAudit.mentor === 1 && lastDomAudit.practiceBank === 1 && lastDomAudit.anbuuAnchor === 1) {
+      if (lastDomAudit.mentor === 1 && lastDomAudit.practiceBank === 1 && lastDomAudit.anbuuAnchor === 1 &&
+          lastDomAudit.examWorkspaceController && lastDomAudit.readerTheme && lastDomAudit.examUpdatesRenderer) {
         publishedVersionReady = true;
         break;
       }
