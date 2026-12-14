@@ -15368,5 +15368,517 @@
         }
       ]
     }
+  ],
+  "economics": [
+    {
+      "paper": "I",
+      "unit": "Demand, supply and market equilibrium",
+      "topics": [
+        "Law of demand and determinants",
+        "Supply, production costs and market decisions",
+        "Equilibrium, shifts and elasticity"
+      ],
+      "notes": [
+        "Demand is the quantity consumers are willing and able to purchase at different prices over a period, other things equal.",
+        "Supply is the quantity producers are willing and able to sell at different prices, other things equal.",
+        "Equilibrium occurs where planned demand and supply are equal; changes in either curve alter equilibrium price and quantity."
+      ],
+      "lesson": {
+        "objective": "Understand how demand and supply interact to determine market price and quantity.",
+        "sections": [
+          {
+            "heading": "Demand and its determinants",
+            "explanation": [
+              "The law of demand states that quantity demanded generally falls as price rises, other things equal. Income, preferences, related-good prices and expectations can shift demand.",
+              "A movement along a demand curve follows a change in the good's own price; a shift reflects a change in another determinant."
+            ]
+          },
+          {
+            "heading": "Supply and production costs",
+            "explanation": [
+              "The law of supply states that quantity supplied generally rises with price, other things equal. Technology, input costs, taxes and subsidies can shift supply.",
+              "Improved technology can increase supply, while higher production costs may reduce supply at each price."
+            ]
+          },
+          {
+            "heading": "Equilibrium and elasticity",
+            "explanation": [
+              "Equilibrium is the price-quantity combination at which quantity demanded equals quantity supplied. A shortage or surplus creates pressure for adjustment in a competitive model.",
+              "Elasticity measures responsiveness and helps explain why identical price changes can produce different quantity responses."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Demand",
+            "meaning": "Quantity consumers are willing and able to buy at different prices."
+          },
+          {
+            "term": "Supply",
+            "meaning": "Quantity producers are willing and able to sell at different prices."
+          },
+          {
+            "term": "Equilibrium",
+            "meaning": "A position where quantity demanded equals quantity supplied."
+          },
+          {
+            "term": "Price elasticity",
+            "meaning": "Responsiveness of quantity demanded to a change in price."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Alfred Marshall",
+            "idea": "Systematised partial-equilibrium analysis of demand and supply."
+          },
+          {
+            "scholar": "Joan Robinson",
+            "idea": "Contributed to modern microeconomic analysis, including imperfect competition."
+          }
+        ],
+        "answerPractice": "Explain how changes in demand and supply determine market equilibrium, using suitable examples.",
+        "revisionPrompt": "Draw demand and supply diagrams for an increase in demand and a decrease in supply; label the new equilibrium."
+      },
+      "test": [
+        {
+          "q": "A movement along a demand curve is caused by:",
+          "o": [
+            "A change in the good's own price",
+            "A change in income only",
+            "A change in tastes only",
+            "A change in population only"
+          ],
+          "a": 0,
+          "w": "A change in the good's own price causes movement along its demand curve, other things equal."
+        },
+        {
+          "q": "An improvement in production technology generally:",
+          "o": [
+            "Shifts supply to the right",
+            "Shifts demand to the left",
+            "Eliminates scarcity",
+            "Makes all goods free"
+          ],
+          "a": 0,
+          "w": "Improved technology can lower costs and increase supply at each price."
+        },
+        {
+          "q": "Market equilibrium occurs when:",
+          "o": [
+            "Quantity demanded equals quantity supplied",
+            "Demand is zero",
+            "Supply always exceeds demand",
+            "Government fixes every price"
+          ],
+          "a": 0,
+          "w": "Equilibrium is where planned demand and supply are equal."
+        },
+        {
+          "q": "Price elasticity of demand measures:",
+          "o": [
+            "Responsiveness of quantity demanded to price",
+            "Total population",
+            "Government revenue only",
+            "Physical weight of a product"
+          ],
+          "a": 0,
+          "w": "Elasticity measures how responsive quantity demanded is to a price change."
+        },
+        {
+          "q": "A shortage occurs when:",
+          "o": [
+            "Quantity demanded exceeds quantity supplied",
+            "Quantity supplied exceeds demand",
+            "Demand and supply are equal",
+            "No one wants the good"
+          ],
+          "a": 0,
+          "w": "At a price below equilibrium, quantity demanded may exceed quantity supplied."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "National income: GDP, GVA and measurement",
+      "topics": [
+        "GDP, GVA and related aggregates",
+        "Production, income and expenditure approaches",
+        "Nominal and real measures; limits of GDP"
+      ],
+      "notes": [
+        "GDP measures the value of final goods and services produced within a country's domestic territory during a period.",
+        "Production, income and expenditure approaches are conceptually linked methods of measuring economic activity, subject to statistical adjustments.",
+        "GDP is not a complete welfare measure because it does not fully capture distribution, unpaid work, environmental costs or quality of life."
+      ],
+      "lesson": {
+        "objective": "Understand national income aggregates and evaluate what GDP can and cannot tell us.",
+        "sections": [
+          {
+            "heading": "Core concepts",
+            "explanation": [
+              "GDP measures domestic production of final goods and services. GVA measures value added by producers and is linked to GDP through taxes on products less subsidies on products.",
+              "Gross and net measures differ by consumption of fixed capital; domestic and national measures differ in their treatment of cross-border income."
+            ]
+          },
+          {
+            "heading": "Three measurement approaches",
+            "explanation": [
+              "The production approach sums value added across activities to avoid double counting intermediate goods.",
+              "The income approach adds incomes generated in production; the expenditure approach adds final consumption, investment, government expenditure and net exports."
+            ]
+          },
+          {
+            "heading": "Real GDP and welfare",
+            "explanation": [
+              "Nominal GDP uses current prices; real GDP adjusts for price changes to better track changes in output volume.",
+              "GDP per capita is an average and can hide inequality. GDP also incompletely captures unpaid care work, environmental depletion and quality of life."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "GDP",
+            "meaning": "Value of final goods and services produced within domestic territory in a period."
+          },
+          {
+            "term": "GVA",
+            "meaning": "Value of output minus intermediate consumption."
+          },
+          {
+            "term": "Real GDP",
+            "meaning": "GDP measured after adjusting for changes in prices."
+          },
+          {
+            "term": "Double counting",
+            "meaning": "Counting intermediate inputs again in final output."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Simon Kuznets",
+            "idea": "Led foundational work on national income measurement and cautioned against equating national income with welfare."
+          },
+          {
+            "scholar": "Amartya Sen",
+            "idea": "Emphasised capabilities and well-being beyond income aggregates."
+          }
+        ],
+        "answerPractice": "Explain the methods of measuring national income and discuss why GDP alone is an incomplete measure of welfare.",
+        "revisionPrompt": "Compare GDP, GVA, nominal GDP, real GDP and GDP per capita; note one limitation of each."
+      },
+      "test": [
+        {
+          "q": "GDP measures production:",
+          "o": [
+            "Within a country's domestic territory",
+            "Only by citizens abroad",
+            "Only by government departments",
+            "Only in agriculture"
+          ],
+          "a": 0,
+          "w": "GDP follows the domestic-territory principle."
+        },
+        {
+          "q": "GVA is calculated as:",
+          "o": [
+            "Value of output minus intermediate consumption",
+            "Exports minus imports only",
+            "Tax revenue plus debt",
+            "Population divided by income"
+          ],
+          "a": 0,
+          "w": "GVA measures the additional value created by producers."
+        },
+        {
+          "q": "Real GDP differs from nominal GDP because it:",
+          "o": [
+            "Adjusts for price changes",
+            "Counts only exports",
+            "Excludes all services",
+            "Is always larger"
+          ],
+          "a": 0,
+          "w": "Real GDP adjusts for price changes to estimate output-volume changes."
+        },
+        {
+          "q": "The expenditure approach includes:",
+          "o": [
+            "Consumption, investment, government spending and net exports",
+            "Only wages",
+            "Only taxes",
+            "Only intermediate inputs"
+          ],
+          "a": 0,
+          "w": "These are the main components of aggregate expenditure."
+        },
+        {
+          "q": "A limitation of GDP as a welfare measure is that it:",
+          "o": [
+            "Does not fully capture distribution and unpaid work",
+            "Never measures production",
+            "Cannot be compared over time",
+            "Includes no services"
+          ],
+          "a": 0,
+          "w": "GDP is a production measure, not a complete measure of well-being."
+        }
+      ]
+    }
+  ],
+  "philosophy": [
+    {
+      "paper": "I",
+      "unit": "Indian philosophy: traditions and basic concepts",
+      "topics": [
+        "Vedic and non-Vedic traditions",
+        "Āstika and nāstika classifications",
+        "Knowledge, reality, self and liberation"
+      ],
+      "notes": [
+        "Indian philosophy includes diverse debates about knowledge, reality, self, ethics and liberation.",
+        "The conventional āstika/nāstika distinction concerns acceptance or rejection of Vedic authority, not a simple division between theism and atheism.",
+        "Schools disagree internally; careful study distinguishes their epistemological, metaphysical and ethical arguments."
+      ],
+      "lesson": {
+        "objective": "Map the broad traditions of Indian philosophy and understand the criteria used to classify major schools.",
+        "sections": [
+          {
+            "heading": "Plurality of traditions",
+            "explanation": [
+              "Indian philosophy developed through Vedic, Buddhist, Jain, materialist and other intellectual traditions. Texts, debates and commentaries shaped their development.",
+              "The six commonly grouped āstika systems are Nyaya, Vaisheshika, Samkhya, Yoga, Mimamsa and Vedanta. Buddhist, Jain and Charvaka traditions are commonly classified as nāstika in relation to Vedic authority."
+            ]
+          },
+          {
+            "heading": "Knowledge and reality",
+            "explanation": [
+              "Schools debate valid sources of knowledge (pramanas), the nature of self, causation, substance, consciousness and the external world.",
+              "Nyaya develops realist logic and epistemology, while Buddhist traditions include influential analyses of impermanence and no-self."
+            ]
+          },
+          {
+            "heading": "Ethics and liberation",
+            "explanation": [
+              "Many traditions connect philosophical understanding with ethical discipline and liberation, though they differ on the meaning of bondage and freedom.",
+              "Comparative study should identify shared questions and genuine doctrinal differences rather than force all schools into one framework."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Āstika",
+            "meaning": "A classification traditionally referring to acceptance of Vedic authority."
+          },
+          {
+            "term": "Nāstika",
+            "meaning": "A classification traditionally referring to rejection of Vedic authority."
+          },
+          {
+            "term": "Pramana",
+            "meaning": "A valid means or source of knowledge."
+          },
+          {
+            "term": "Moksha",
+            "meaning": "Liberation from bondage, understood differently across traditions."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Sarvepalli Radhakrishnan",
+            "idea": "Presented influential comparative interpretations of Indian philosophical traditions."
+          },
+          {
+            "scholar": "Daya Krishna",
+            "idea": "Encouraged critical and dialogical engagement with Indian philosophical arguments."
+          }
+        ],
+        "answerPractice": "Explain the āstika–nāstika distinction and show why it should not be reduced to a simple theism–atheism divide.",
+        "revisionPrompt": "Compare Nyaya, Samkhya, Buddhism, Jainism and Charvaka on authority, self and knowledge."
+      },
+      "test": [
+        {
+          "q": "The āstika–nāstika distinction is conventionally based on:",
+          "o": [
+            "Acceptance or rejection of Vedic authority",
+            "Acceptance of modern science",
+            "Belief in one creator only",
+            "Use of written language"
+          ],
+          "a": 0,
+          "w": "The distinction concerns Vedic authority, not simply belief in God."
+        },
+        {
+          "q": "Pramana refers to:",
+          "o": [
+            "A valid means of knowledge",
+            "A ritual object only",
+            "A political office",
+            "A tax"
+          ],
+          "a": 0,
+          "w": "Pramana is a means or source of valid knowledge."
+        },
+        {
+          "q": "Which is commonly classified as a nāstika tradition?",
+          "o": [
+            "Buddhism",
+            "Nyaya",
+            "Mimamsa",
+            "Vedanta"
+          ],
+          "a": 0,
+          "w": "Buddhist traditions reject Vedic authority."
+        },
+        {
+          "q": "The six commonly listed āstika systems include:",
+          "o": [
+            "Nyaya and Vaisheshika",
+            "Buddhism and Jainism",
+            "Charvaka and Buddhism",
+            "Stoicism and Epicureanism"
+          ],
+          "a": 0,
+          "w": "Nyaya and Vaisheshika are among the six traditional āstika systems."
+        },
+        {
+          "q": "A sound comparative study should:",
+          "o": [
+            "Identify shared questions and doctrinal differences",
+            "Assume all schools teach the same doctrine",
+            "Ignore epistemology",
+            "Treat all traditions as one text"
+          ],
+          "a": 0,
+          "w": "The traditions share questions but offer distinct arguments and conclusions."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "Nyaya philosophy: logic and valid knowledge",
+      "topics": [
+        "Four pramanas recognised by Nyaya",
+        "Structure of inference and syllogism",
+        "Error, debate and valid reasoning"
+      ],
+      "notes": [
+        "Classical Nyaya recognises perception, inference, comparison and verbal testimony as valid sources of knowledge.",
+        "Inference proceeds from an observed sign to what is to be established, supported by a recognised relation between them.",
+        "Nyaya treats reasoning as a disciplined means of removing error and distinguishes valid argument from fallacy."
+      ],
+      "lesson": {
+        "objective": "Understand Nyaya epistemology and explain how inference supports valid knowledge.",
+        "sections": [
+          {
+            "heading": "Four pramanas",
+            "explanation": [
+              "Nyaya recognises perception, inference, comparison and verbal testimony. Each has conditions under which it can yield knowledge.",
+              "Perception is grounded in an appropriate relation between sense faculties and objects; testimony depends on reliable communication."
+            ]
+          },
+          {
+            "heading": "Inference",
+            "explanation": [
+              "Inference moves from a known sign to something not directly perceived, relying on a relation between them. A familiar example infers fire from smoke when the relevant relation is established.",
+              "Nyaya analysis examines the subject, reason and example, and identifies errors such as an inconclusive or contradicted reason."
+            ]
+          },
+          {
+            "heading": "Reasoning and debate",
+            "explanation": [
+              "Nyaya developed tools for evaluating arguments and identifying fallacies. Its logical methods connect to a broader account of knowledge and liberation.",
+              "The tradition illustrates how philosophical reasoning can be systematic without assuming every claim is equally justified."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Pratyaksha",
+            "meaning": "Perception as a means of knowledge."
+          },
+          {
+            "term": "Anumana",
+            "meaning": "Inference from a sign or reason to a conclusion."
+          },
+          {
+            "term": "Upamana",
+            "meaning": "Comparison or analogy as a means of knowledge."
+          },
+          {
+            "term": "Shabda",
+            "meaning": "Reliable verbal testimony as a means of knowledge."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Gautama (Akshapada)",
+            "idea": "Traditionally associated with the Nyaya Sutra and the systematisation of Nyaya."
+          },
+          {
+            "scholar": "Udayana",
+            "idea": "A major Nyaya philosopher known for rigorous argumentation on knowledge and metaphysical questions."
+          }
+        ],
+        "answerPractice": "Explain the four pramanas accepted by Nyaya and discuss the role of inference in establishing valid knowledge.",
+        "revisionPrompt": "Construct a simple inference and identify its subject, reason and example; then give one possible fallacy."
+      },
+      "test": [
+        {
+          "q": "Classical Nyaya recognises how many principal pramanas?",
+          "o": [
+            "Four",
+            "One",
+            "Two",
+            "Sixteen"
+          ],
+          "a": 0,
+          "w": "The four are perception, inference, comparison and verbal testimony."
+        },
+        {
+          "q": "Anumana means:",
+          "o": [
+            "Inference",
+            "Perception",
+            "Comparison",
+            "Verbal testimony"
+          ],
+          "a": 0,
+          "w": "Anumana is inferential knowledge."
+        },
+        {
+          "q": "Upamana is most closely associated with:",
+          "o": [
+            "Comparison or analogy",
+            "Direct perception",
+            "Memory alone",
+            "Moral duty"
+          ],
+          "a": 0,
+          "w": "Upamana is knowledge through comparison or analogy."
+        },
+        {
+          "q": "In the familiar Nyaya example, smoke is used to infer:",
+          "o": [
+            "Fire",
+            "Water",
+            "Earthquake",
+            "Rainfall"
+          ],
+          "a": 0,
+          "w": "The inference relies on an established relation between smoke and fire."
+        },
+        {
+          "q": "Nyaya's analysis of fallacies aims to:",
+          "o": [
+            "Identify defective reasons and arguments",
+            "Reject all reasoning",
+            "Replace evidence with authority",
+            "Prove every claim automatically"
+          ],
+          "a": 0,
+          "w": "Fallacy analysis distinguishes sound inference from defective reasoning."
+        }
+      ]
+    }
   ]
 }
