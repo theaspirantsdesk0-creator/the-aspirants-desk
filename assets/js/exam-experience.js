@@ -43,7 +43,8 @@
       ["📘","Prelims GS & CSAT","Objective practice and mistake review","dailytest"],
       ["📜","Verified PYQ archive","Source-checked previous papers","pyq"],
       ["✍️","Mains answer writing","Structured answers and feedback","mains"],
-      ["🎓","Optional subject","Paper I, Paper II and topic learning","notes"]
+      ["🎓","Optional subject","Paper I, Paper II and topic learning","notes"],
+      ["📰","Daily PIB & current affairs","UPSC syllabus-linked press analysis","press"]
     ],
     "TNPSC Group 1": [
       ["🏛️","Tamil Nadu history","Regional history, culture and society","notes"],
@@ -96,26 +97,26 @@
     "GATE Civil": [
       ["🏗️","Civil engineering","Technical subject folders","notes"],
       ["📐","Engineering mathematics","Applied mathematics","notes"],
-      ["📝","Technical practice","Topic-wise practice and revision","dailytest"],
-      ["📅","Exam updates","GATE-specific notices","updates"]
+      ["📚","Technical study notes","Civil engineering concepts and examples","notes"],
+      ["🗓️","Study planner","Plan topic-wise technical revision","planner"]
     ],
     "ESE Civil": [
       ["🏗️","Civil engineering","Technical subject folders","notes"],
       ["📐","Engineering mathematics","Applied mathematics","notes"],
-      ["📝","Technical practice","Prelims and Mains preparation","dailytest"],
-      ["📅","Exam updates","Engineering Services notices","updates"]
+      ["📚","Technical study notes","Civil engineering concepts and examples","notes"],
+      ["🗓️","Study planner","Plan technical revision and practice","planner"]
     ],
     "RRB NTPC": [
       ["🔢","Mathematics","Arithmetic and numerical foundations","notes"],
       ["🧩","Reasoning","General intelligence and logic","notes"],
       ["🌏","General awareness","Current affairs and general knowledge","notes"],
-      ["📝","CBT practice","Railway examination question practice","dailytest"]
+      ["📅","Railway exam updates","Track RRB notifications and dates","updates"]
     ],
     "RRB JE Civil": [
       ["🏗️","Civil engineering","Technical subject folders","notes"],
       ["📐","Engineering mathematics","Applied mathematics","notes"],
       ["🧩","Reasoning","General intelligence and logic","notes"],
-      ["📝","Technical practice","Railway JE question practice","dailytest"]
+      ["🗓️","Study planner","Plan technical topic revision","planner"]
     ],
     "NDA": [
       ["🔢","Mathematics","Core mathematics foundations","notes"],
@@ -133,7 +134,7 @@
       ["🎓","Teaching aptitude","Teaching-learning concepts","notes"],
       ["🔬","Research aptitude","Research methods and ethics","notes"],
       ["📊","Reasoning & data interpretation","Logical and quantitative reasoning","notes"],
-      ["📝","Paper I practice","Teaching and research aptitude practice","dailytest"]
+      ["🗓️","Study planner","Plan teaching and research aptitude revision","planner"]
     ]
   };
 
@@ -233,10 +234,13 @@
 
   function updateNavScope(){
     const selected=exam(),isUpsc=selected==="UPSC CSE";
-    const onlyUpsc=new Set(["upsc-2027","concept-map","mains"]);
+    const familyName=family(selected);
+    const hasPractice=["UPSC","TNPSC","SSC","Banking","Defence"].includes(familyName);
+    const onlyUpsc=new Set(["upsc-2027","concept-map","mains","press","mockexams","flashcards"]);
     document.querySelectorAll("#sidebar .nav-link[data-nav]").forEach(link=>{
       const route=link.dataset.nav;
-      link.hidden=onlyUpsc.has(route)&&!isUpsc;
+      link.hidden=(onlyUpsc.has(route)&&!isUpsc) ||
+        (!hasPractice&&["dailytest","pyq"].includes(route));
     });
     document.querySelectorAll("#sidebar .nav-folder").forEach(folder=>{
       const links=[...folder.querySelectorAll(".nav-link")];
@@ -245,6 +249,12 @@
     const roadmap=$("upsc-2027");if(roadmap)roadmap.hidden=!isUpsc;
     const mains=$("mains");if(mains)mains.hidden=!isUpsc;
     const concept=$("concept-map");if(concept)concept.hidden=!isUpsc;
+    const pressView=$("press");if(pressView)pressView.hidden=!isUpsc;
+    const mockView=$("mockexams");if(mockView)mockView.hidden=!isUpsc;
+    const flashcardView=$("flashcards");if(flashcardView)flashcardView.hidden=!isUpsc;
+    const practiceView=$("dailytest");if(practiceView)practiceView.hidden=!hasPractice;
+    const pyqView=$("pyq");if(pyqView)pyqView.hidden=!hasPractice;
+    const syllabusTracker=$("tadSyllabusTracker");if(syllabusTracker)syllabusTracker.hidden=!isUpsc;
     const notes=$("notes");
     if(notes){
       const optional=$("optionalSyllabusWorkspace"),change=$("openOptionalSetup");
@@ -289,7 +299,7 @@
     if(label)label.textContent=selected+" updates";
     if(subtitle)subtitle.textContent="Only notifications and detailed updates filed under "+selected+" are shown here.";
     const empty='<div class="exam-update-empty">No updates have been published for '+esc(selected)+' yet. Updates added for another examination will not appear in this folder.</div>';
-    const list=records.slice().sort((a,b)=>String(a.key_date||"9999-99-99").localeCompare(String(b.key_date||"9999-99-99")));
+    const list=records.slice().sort((a,b)=>String(b.key_date||"0000-00-00").localeCompare(String(a.key_date||"0000-00-00")));
     function card(item,large){
       const date=item.key_date?new Date(String(item.key_date).slice(0,10)+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):"Date TBA";
       const note=String(item.note||"Details will be added by the site owner.");
@@ -311,6 +321,8 @@
   function applyExam(){
     const selected=exam();
     document.body.dataset.exam=selected;
+    const updateCategory=$("admUpdCat");
+    if(updateCategory&&[...updateCategory.options].some(option=>option.value===selected))updateCategory.value=selected;
     const tag=$("heroExamTag");if(tag)tag.textContent=(window.TAD&&window.TAD.OTHER_EXAM_CONTENT_META&&window.TAD.OTHER_EXAM_CONTENT_META.tracks&&selected==="UPSC CSE")?"UPSC CIVIL SERVICES PREPARATION":selected+" PREPARATION";
     const heading=$("examHomeHeadline"),intro=$("examHomeIntro");
     if(heading)heading.textContent="A clear workspace for "+selected;
@@ -325,8 +337,10 @@
     const dtExam=$("dtExam");
     if(dtExam){
       const bucket=family(selected);
-      const wanted=bucket==="TNPSC"?"TNPSC":bucket==="SSC"?"SSC":bucket==="Banking"?"Banking":bucket==="Defence"?"Defence":bucket==="UPSC"?"UPSC":"ALL";
+      const wanted=bucket==="TNPSC"?"TNPSC":bucket==="SSC"?"SSC":bucket==="Banking"?"Banking":bucket==="Defence"?"Defence":bucket==="UPSC"?"UPSC":"Other";
       if([...dtExam.options].some(option=>option.value===wanted)){dtExam.value=wanted;dtExam.dispatchEvent(new Event("change",{bubbles:true}));}
+      dtExam.disabled=true;
+      dtExam.setAttribute("aria-label","Practice bank locked to the active exam family");
     }
   }
 
