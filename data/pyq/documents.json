@@ -13198,13 +13198,18 @@
       "paper": "Optional Paper I",
       "optional_subject": "Public Administration",
       "optional_category": "optional",
-      "status": "source_found",
+      "status": "verified",
       "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PUBLIC-ADMINISTRATION-PAPER-I-QP-CSM-25-010925.pdf",
       "candidate_source_id": "cse-2025-mains-optional-public-administration-paper-i",
       "source_index_link_id": 225,
       "source_index_label": "Public Administration Paper I",
       "source_discovered_at": "2026-11-29",
-      "source_discovery_note": ""
+      "source_discovery_note": "",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf",
+      "document_title": "Civil Services (Main) Examination, 2025 — Public Administration Paper I",
+      "verified_at": "2026-12-14",
+      "verification_method": "Official PDF opened; confirmed CSE Mains 2025, Public Administration Paper I, code SLPM-P-PBD, question/subpart text and marks.",
+      "verified_document_id": "cse-mains-2025-public-administration-paper-i"
     },
     {
       "id": "cse-mains-2025-optional-paper-ii-public-administration",
@@ -13214,13 +13219,18 @@
       "paper": "Optional Paper II",
       "optional_subject": "Public Administration",
       "optional_category": "optional",
-      "status": "source_found",
+      "status": "verified",
       "candidate_source_url": "https://www.upsc.gov.in/sites/default/files/PUBLIC-ADMINISTRATION-PAPER-II-QP-CSM-25-010925.pdf",
       "candidate_source_id": "cse-2025-mains-optional-public-administration-paper-ii",
       "source_index_link_id": 226,
       "source_index_label": "Public Administration Paper II",
       "source_discovered_at": "2026-11-29",
-      "source_discovery_note": ""
+      "source_discovery_note": "",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf",
+      "document_title": "Civil Services (Main) Examination, 2025 — Public Administration Paper II",
+      "verified_at": "2026-12-14",
+      "verification_method": "Official PDF opened; confirmed CSE Mains 2025, Public Administration Paper II, code SLPM-B-PBD, question/subpart text and marks.",
+      "verified_document_id": "cse-mains-2025-public-administration-paper-ii"
     },
     {
       "id": "cse-mains-2001-optional-paper-i-sociology",
