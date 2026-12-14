@@ -16,7 +16,7 @@ from pyq import validate_records, build_coverage_report
 from question_bank_audit import audit_question_bank
 from sync_pyq_inventory import reconcile_inventory
 from build_pyq_inventory import build_inventory
-from audit_pyq_documents import audit_documents
+from audit_pyq_documents import audit_documents, build_inventory_coverage
 
 ROOT = Path(__file__).resolve().parents[1]
 ERRORS: list[str] = []
@@ -583,6 +583,15 @@ def main() -> int:
     except (OSError, json.JSONDecodeError, ValueError) as exc:
         check(False, f"PYQ inventory regeneration check failed: {exc}")
     inventory_rows = document_inventory.get("documents", [])
+    inventory_coverage = build_inventory_coverage(document_inventory)
+    check(not inventory_coverage["errors"],
+          "Year-by-year PYQ inventory report must reject invalid rows")
+    check(len(inventory_coverage["yearly_coverage"]) == 25
+          and inventory_coverage["yearly_coverage"][0]["year"] == 2001
+          and inventory_coverage["yearly_coverage"][-1]["year"] == 2025,
+          "PYQ document coverage report must include every year from 2001 through 2025")
+    check(sum(inventory_coverage["status_totals"].values()) == inventory_coverage["planned_entries"],
+          "PYQ document status totals must reconcile with all planned paper rows")
     discovery_payload = json.loads((ROOT / "data/pyq/2025-source-discovery.json").read_text(encoding="utf-8"))
     discovery_documents = discovery_payload.get("documents", [])
     candidate_rows = [row for row in inventory_rows if row.get("candidate_source_id")]
