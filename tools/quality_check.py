@@ -519,10 +519,11 @@ def main() -> int:
     # Official PYQ records must be source-attributed and explicitly verified.
     pyq_manifest = json.loads((ROOT / "data/pyq/sources.json").read_text(encoding="utf-8"))
     pyq_records = json.loads((ROOT / "data/pyq/questions.json").read_text(encoding="utf-8"))
-    check(validate_records(pyq_records, pyq_manifest) == [],
+    pyq_verified = json.loads((ROOT / "data/pyq/verified-documents.json").read_text(encoding="utf-8"))
+    check(validate_records(pyq_records, pyq_manifest, pyq_verified) == [],
           "Published official PYQs must pass source and verification checks")
     invalid_pyq = [{"id": "fake", "year": 2025, "status": "published", "question": "Invented sample question", "source": {}, "verification": {}}]
-    check(bool(validate_records(invalid_pyq, pyq_manifest)),
+    check(bool(validate_records(invalid_pyq, pyq_manifest, pyq_verified)),
           "PYQ validator must reject records without official source and verification metadata")
     # Optional Paper I/II identifiers repeat across subjects; they must be scoped
     # by optional_subject, while duplicates within one optional remain rejected.
@@ -532,7 +533,7 @@ def main() -> int:
             "stage": "Mains", "paper": "Optional Paper I", "year": 2025,
             "subject": "Anthropology", "optional_subject": "Anthropology",
             "question_number": "1(a)", "question": "Topic reference only: Anthropology fixture.",
-            "source": {"id": "upsc-question-paper-archive", "document_url": "https://www.upsc.gov.in/examinations/previous-question-papers"},
+            "source": {"id": "upsc-question-paper-archive", "document_url": "https://upsc.gov.in/fixture/anthropology-paper-i.pdf"},
             "verification": {"status": "verified", "verified_at": "2026-12-03", "method": "Quality-check fixture."},
             "status": "published"
         },
@@ -542,17 +543,29 @@ def main() -> int:
             "subject": "Political Science and International Relations",
             "optional_subject": "Political Science and International Relations",
             "question_number": "1(a)", "question": "Topic reference only: PSIR fixture.",
-            "source": {"id": "upsc-question-paper-archive", "document_url": "https://www.upsc.gov.in/examinations/previous-question-papers"},
+            "source": {"id": "upsc-question-paper-archive", "document_url": "https://upsc.gov.in/fixture/psir-paper-i.pdf"},
             "verification": {"status": "verified", "verified_at": "2026-12-03", "method": "Quality-check fixture."},
             "status": "published"
         }
     ]
-    check(validate_records(optional_fixture, pyq_manifest) == [],
+    fixture_verified = {"documents": [
+        {"year": 2025, "stage": "Mains", "paper": "Paper I", "subject": "Anthropology",
+         "status": "verified", "document_url": "https://www.upsc.gov.in/fixture/anthropology-paper-i.pdf"},
+        {"year": 2025, "stage": "Mains", "paper": "Paper I", "subject": "Political Science and International Relations",
+         "status": "verified", "document_url": "https://upsc.gov.in/fixture/psir-paper-i.pdf"}
+    ]}
+    check(validate_records(optional_fixture, pyq_manifest, fixture_verified) == [],
           "Different optional subjects may reuse question numbers in Optional Paper I/II")
     duplicate_optional = optional_fixture + [{**optional_fixture[0], "id": "optional-anthropology-q1a-copy"}]
     check(any("duplicate year/stage/paper/question number" in error
-              for error in validate_records(duplicate_optional, pyq_manifest)),
+              for error in validate_records(duplicate_optional, pyq_manifest, fixture_verified)),
           "Duplicate question numbers within the same optional subject must still be rejected")
+    unregistered_pdf = [{**optional_fixture[0], "source": {
+        "id": "upsc-question-paper-archive", "document_url": "https://upsc.gov.in/fixture/not-verified.pdf"
+    }}]
+    check(any("verified-document register entry" in error
+              for error in validate_records(unregistered_pdf, pyq_manifest, fixture_verified)),
+          "PYQ validator must reject official-host URLs absent from the verified-document register")
 
     # Official PYQ coverage reports counts only; zero records must never be labelled complete.
     coverage_data = json.loads((ROOT / "data/pyq/coverage.json").read_text(encoding="utf-8"))
