@@ -13,23 +13,20 @@ The AI Desk adds a role-aware assistant to The Aspirant's Desk.
 - The learner progress report includes all-time lesson counts by status and the five most recently updated lesson records, alongside mock-test and mistake-topic summaries. These counts are filtered to the authenticated learner on the server.
 - Marking a guided lesson complete atomically adds one learner-owned revision task to Anbuu's pending task list. The task uses a deterministic lesson-based ID, so repeated completion requests do not create duplicates; reopening and completing the lesson again reactivates the same task. The same task is also listed in the Revision Planner, where it can be marked done or reopened.
 - Lesson-history records are accessible only through the authenticated `ai-assistant` Edge Function; direct `anon` and `authenticated` table grants are revoked and RLS remains enabled.
-- Gemini-first provider selection and Groq fallback for Gemini HTTP 429 or 5xx responses.
+- Interactive Anbuu uses Gemini only. It stops on quota, rate-limit or provider errors; it does not use Groq, paid fallback, automatic retries or model switching.
 - AI-generated MCQs use the site's question JSON fields and are explicitly drafts, not approved/published questions.
 
 ## Required provider secrets
 
-Open Supabase Dashboard → Project `theaspirantsdesk` → Edge Functions → Secrets. Add at least one provider key:
+Open Supabase Dashboard → Project `theaspirantsdesk` → Edge Functions → Secrets and configure:
 
-- `GEMINI_API_KEY` — recommended primary provider key.
-- `GROQ_API_KEY` — optional fallback provider key.
-- `GEMINI_MODEL` — optional; default `gemini-2.5-flash`.
+- `GEMINI_API_KEY` — required for interactive Anbuu chat and Mains evaluation.
 
-Gemini is the primary provider whenever `GEMINI_API_KEY` is present. The admin-only **Test AI connection** action sends a small generation request and checks that Gemini actually returns text; an HTTP success without generated text is not counted as a successful test. The test is specifically for Gemini and does not report a Groq fallback as a Gemini success. In the Anbuu admin panel, the provider status identifies Gemini as primary and indicates when Groq is available only as fallback.
-- `GROQ_MODEL` — optional; default `llama-3.3-70b-versatile`.
+The deployed Anbuu Edge Function pins `gemini-3.8-flash`; its model is not overridden by a browser setting or optional environment variable. The admin-only **Test AI connection** action sends a generation request and checks that Gemini returns usable text; an HTTP success without generated text is not counted as a successful test.
+
+Interactive Anbuu uses Gemini as its only provider. On free-quota limits, rate limits or provider errors it stops and reports the problem. It does not use Groq, a paid provider, automatic retries or model switching. The 20-message limit is enforced per account per UTC calendar day in the private quota table. Provider availability and free-tier terms are controlled by Google and can change; this configuration does not guarantee permanent free availability or $0 usage.
 
 The Supabase runtime supplies the project's Supabase URL and server keys. Do not put provider keys, service-role keys, or private keys in `index.html`, `config.js`, GitHub commits, or browser storage.
-
-The app can be used with one configured provider. With both configured, Gemini is tried first and Groq is used when Gemini returns a rate-limit (429) or server (5xx) response. A provider's free quota, model availability, age/region eligibility, and terms are controlled by that provider and may change. This code does not guarantee $0 usage or a permanent free tier.
 
 ## Daily PIB automation secrets
 
@@ -38,7 +35,7 @@ The scheduled PIB workflow is separate from the chat Edge Function and reads Git
 - `GEMINI_API_KEY` — optional primary provider for PIB explanations.
 - `GROQ_API_KEY` — optional fallback provider.
 
-These are separate secret stores: add the same provider keys to Supabase Edge Function Secrets for interactive AI Desk chat, and to GitHub Actions secrets for scheduled PIB explanations. Do not put either key in `config.js`, `index.html`, or a committed workflow file. If no GitHub Actions key is configured, the PIB updater still saves official headlines and source links but leaves the AI explanation fields at their safe fallback text.
+These are separate secret stores. Supabase Edge Function Secrets need only `GEMINI_API_KEY` for interactive Anbuu. GitHub Actions may use `GEMINI_API_KEY` plus optional `GROQ_API_KEY` for the separate scheduled PIB updater, which has its own Gemini-first/Groq-fallback behaviour. Groq is not used by interactive Anbuu. Do not put either key in `config.js`, `index.html`, or a committed workflow file. If no GitHub Actions provider key is configured, the PIB updater still saves official headlines and source links but leaves the AI explanation fields at their safe fallback text.
 
 ## Role assignment
 
@@ -99,7 +96,7 @@ The learner experience is branded as Anbuu and adds a structured teaching workfl
 
 ### Persistent state and privacy
 
-The table `public.anbuu_mentor_state` stores one row per learner: `active_study_plan`, `doubt_log`, `pending_tasks`, and `updated_at`. Although it is in the public schema so the Edge Function can access it through Supabase's Data API, RLS is enabled and all table privileges are revoked from `PUBLIC`, `anon`, and `authenticated`; only `service_role` has access. The authenticated `ai-assistant` Edge Function verifies the caller, checks the database-assigned role, and filters every state read/write by the caller's user ID. Browser clients cannot read or write the table directly. The UI receives only that learner's state. Task completion is saved immediately.
+The table `private.anbuu_mentor_state` stores one row per learner: `active_study_plan`, `doubt_log`, `pending_tasks`, and `updated_at`. The live database review on 14 December 2026 found RLS disabled on this table. However, the `private` schema does not grant `USAGE` to `anon`, and neither `anon` nor `authenticated` has table privileges; `service_role` has access. The Supabase security advisor still flags disabled RLS as a defense-in-depth issue. Owner review is required before changing its policies; do not assume RLS is enabled. The authenticated `ai-assistant` Edge Function verifies the caller, checks the database-assigned role, and filters every state read/write by the caller's user ID. Browser clients cannot read or write the table directly. The UI receives only that learner's state. Task completion is saved immediately.
 
 The model emits a machine-readable state block that the Edge Function validates and strips before returning the visible answer. Invalid or missing state blocks are ignored; existing saved state is retained. Do not place learner names or contact details in doubt logs or task descriptions.
 
