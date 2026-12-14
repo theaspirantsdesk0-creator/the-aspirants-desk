@@ -106,6 +106,10 @@ try {
   await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'SSC CGL');
   await page.selectOption('#globalExamSelector', 'UPSC CSE');
   await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'UPSC CSE');
+  // The subject library lives inside the Chapter Notes view; open that view before interaction.
+  await page.locator('#sidebar a.nav-link[data-nav="notes"]').click();
+  await page.waitForFunction(() => !document.getElementById('notes')?.classList.contains('hidden') &&
+    getComputedStyle(document.getElementById('nsSubjectLibrary')).visibility !== 'hidden');
   await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary [data-subject-open]').length > 0, { timeout: 20000 });
   const subjectLibraryAudit = await page.evaluate(() => ({
     title: document.getElementById('nsSubjectLibraryTitle')?.textContent || '',
