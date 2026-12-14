@@ -1117,6 +1117,24 @@ def main() -> int:
         check(".ns-subject-grid" in subject_css and ".ns-subject-progress" in subject_css,
               "Subject learning library must have responsive cards and progress styling")
 
+    # Bilingual glossary and subject revision workflow must stay exam-scoped.
+    if notes_js_path.is_file():
+        check("const SUBJECT_GLOSSARY_TERMS=" in notes_js and "function subjectGlossary(subject)" in notes_js,
+              "Subject glossary must use an explicit reviewed bilingual term catalogue")
+        check("function subjectRevisionQuestions(subject,rows)" in notes_js and "function startSubjectTest(subject)" in notes_js,
+              "Subject revision tests must draw questions from mapped lesson content")
+        check("function submitSubjectTest()" in notes_js and "subjectTestProgressKey(session.exam,session.subject)" in notes_js,
+              "Revision test attempts and best scores must be stored by exam and subject")
+        check("data-revision-choice" in notes_js and "data-revision-recall" in notes_js,
+              "Revision test must support MCQ answers and active-recall self-checks")
+    if index.is_file():
+        check('id="nsRevisionTest"' in index_html,
+              "Notes Studio must provide a dedicated subject revision-test host")
+    if smoke_path.is_file():
+        smoke_source = smoke_path.read_text(encoding="utf-8")
+        check("data-subject-glossary" in smoke_source and "data-subject-test" in smoke_source,
+              "Live browser smoke test must cover glossary and revision-test entry points")
+
     # Exam-specific lesson packs must load before the app builds its subject list.
     other_exam_js_path = ROOT / "assets" / "js" / "other-exam-content.js"
     check(other_exam_js_path.is_file(), "Other-exam lesson pack is missing")
