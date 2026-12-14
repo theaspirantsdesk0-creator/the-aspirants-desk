@@ -26,6 +26,15 @@ The coverage manifest targets 2001–2025 for Prelims GS I and CSAT, Mains Essay
 
 The 2025 source-discovery manifest now records 91 direct PDF links listed by the official UPSC 2025 Civil Services index: seven core papers, 50 optional-subject papers and 34 optional-literature papers. These are labelled `source_found`, not `verified`. Each link remains ineligible for question publication until its PDF heading and metadata are checked. Two links with inconsistent archive labels/filenames (Animal Husbandry Paper II and Kannada Paper I) carry explicit review notes.
 
+
+
+## Question-level archive snapshot (14 December 2026)
+
+The static fallback and live Supabase `public.pyq_questions` table contain 319 published, source-verified, non-verbatim topic references. The first 2024 batches account for 15 references: nine for Prelims GS Paper I (Q1–Q4 and Q6–Q10; Q5 withheld because the English and Hindi indexed text disagree) and six for CSAT (Q1–Q6, Series A). The remaining 304 references are from 2025 Mains papers. The dated 5 December research reports below record the smaller 201/207-record totals at that time; they are historical batch audits, not the current archive total.
+
+- `research/pyq-weekly/2026-12-05-2024-prelims-gs1-q1-10.md`
+- `research/pyq-weekly/2026-12-05-2024-csat-q1-q2.md`
+
 ## Copyright and provenance
 
 Prefer linking to official UPSC PDFs rather than reproducing full paper text. Preserve source URL, year, stage, paper and verification method for each record. Never convert discovery-only records into published question records automatically.
