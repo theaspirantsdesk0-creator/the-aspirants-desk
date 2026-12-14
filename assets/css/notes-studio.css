@@ -78,3 +78,20 @@
 #notesStudio .ns-subject-card p{font-size:.8rem;margin:.5rem 0;line-height:1.45}
 #notesStudio .ns-subject-card .btn{width:100%;margin-top:.25rem}
 #notesStudio .ns-subject-note{margin:.5rem 0 0;color:var(--muted);font-size:.8rem;line-height:1.5}
+
+/* Subject-linked published practice questions. */
+#notesStudio .ns-chapter-practice{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:13px;background:var(--surface-alt)}
+#notesStudio .ns-practice-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem;flex-wrap:wrap;margin-bottom:.7rem}
+#notesStudio .ns-practice-head h4{margin:.3rem 0}
+#notesStudio .ns-practice-head p{margin:.25rem 0}
+#notesStudio .ns-practice-question{padding:.8rem 0;border-top:1px solid var(--line)}
+#notesStudio .ns-practice-question>p{font-weight:600;line-height:1.5}
+#notesStudio .ns-practice-number{font-size:.78rem;color:var(--muted)}
+#notesStudio .ns-practice-options{display:grid;gap:.45rem}
+#notesStudio .ns-practice-option{display:flex;gap:.5rem;align-items:flex-start;text-align:left;padding:.65rem .75rem;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);cursor:pointer;line-height:1.45}
+#notesStudio .ns-practice-option:hover:not(:disabled),#notesStudio .ns-practice-option.is-selected{border-color:var(--accent);background:var(--surface-alt)}
+#notesStudio .ns-practice-option:disabled{opacity:1;cursor:default}
+#notesStudio .ns-practice-feedback{margin-top:.65rem;padding:.7rem;border-radius:9px;background:var(--surface)}
+#notesStudio .ns-practice-feedback.is-correct{border-left:3px solid #16a34a}
+#notesStudio .ns-practice-feedback.is-incorrect{border-left:3px solid #d97706}
+#notesStudio .ns-practice-feedback p{margin:.35rem 0;line-height:1.5}
