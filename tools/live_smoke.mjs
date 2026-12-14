@@ -106,6 +106,31 @@ try {
   await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'SSC CGL');
   await page.selectOption('#globalExamSelector', 'UPSC CSE');
   await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'UPSC CSE');
+  await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary [data-subject-open]').length > 0, { timeout: 20000 });
+  const subjectLibraryAudit = await page.evaluate(() => ({
+    title: document.getElementById('nsSubjectLibraryTitle')?.textContent || '',
+    exam: document.getElementById('nsSubjectLibraryExam')?.textContent || '',
+    cards: document.querySelectorAll('#nsSubjectLibrary .ns-subject-card').length,
+    buttons: document.querySelectorAll('#nsSubjectLibrary [data-subject-open]').length,
+    progressBars: document.querySelectorAll('#nsSubjectLibrary [role="progressbar"]').length
+  }));
+  if (!subjectLibraryAudit.title.includes('Subject Learning Library') ||
+      !subjectLibraryAudit.exam.includes('UPSC CSE') || subjectLibraryAudit.cards < 1 ||
+      subjectLibraryAudit.buttons !== subjectLibraryAudit.cards ||
+      subjectLibraryAudit.progressBars !== subjectLibraryAudit.cards) {
+    throw new Error('Subject Learning Library failed its subject/progress checks: ' + JSON.stringify(subjectLibraryAudit));
+  }
+  await page.locator('#nsSubjectLibrary [data-subject-open]').first().click();
+  await page.waitForFunction(() => document.querySelector('#nsFilters [aria-pressed="true"]')?.textContent !== 'All');
+  const subjectNavigationAudit = await page.evaluate(() => ({
+    selectedFilter: document.querySelector('#nsFilters [aria-pressed="true"]')?.textContent || '',
+    openedLesson: Boolean(document.querySelector('#nsChapterGrid [data-open]')),
+    expandedLesson: Boolean(document.querySelector('#nsChapterGrid .ns-chapter-body'))
+  }));
+  if (!subjectNavigationAudit.selectedFilter || !subjectNavigationAudit.openedLesson ||
+      !subjectNavigationAudit.expandedLesson) {
+    throw new Error('Subject folder did not open its next lesson: ' + JSON.stringify(subjectNavigationAudit));
+  }
 
   // Check account recovery, personal reminder controls and the learner note
   // workspace are present in the public app shell. Sending a reset email or
