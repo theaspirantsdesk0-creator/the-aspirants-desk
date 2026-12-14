@@ -534,6 +534,40 @@
         "verified_at": "2026-12-07",
         "method": "Opened official UPSC-hosted PDF; heading, paper code SLPM-B-SOC, English question prompts, question identifiers and marks checked against indexed PDF text. Website records are non-verbatim topic references."
       }
+    },
+    {
+      "id": "cse-mains-2025-public-administration-paper-i",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Public Administration",
+      "paper": "Paper I",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Public Administration Paper I",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-10.pdf",
+      "source": "UPSC official PDF",
+      "verification": {
+        "verified_at": "2026-12-14",
+        "method": "Official PDF opened; confirmed CSE Mains 2025, Public Administration Paper I, code SLPM-P-PBD, question/subpart text and marks."
+      }
+    },
+    {
+      "id": "cse-mains-2025-public-administration-paper-ii",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Public Administration",
+      "paper": "Paper II",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Public Administration Paper II",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-10.pdf",
+      "source": "UPSC official PDF",
+      "verification": {
+        "verified_at": "2026-12-14",
+        "method": "Official PDF opened; confirmed CSE Mains 2025, Public Administration Paper II, code SLPM-B-PBD, question/subpart text and marks."
+      }
     }
   ]
 }
