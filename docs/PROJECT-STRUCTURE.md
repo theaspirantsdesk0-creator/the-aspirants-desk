@@ -5,6 +5,7 @@ This repository is organised by responsibility. Keep new work in the matching fo
 - index.html — application shell, shared navigation, page containers and core authentication bootstrap.
 - assets/css/ — one stylesheet per feature or design layer. reader-first-theme.css is the final visual override and should remain the single source for the active reading palette.
 - assets/js/ — independent feature controllers (exam workspace, Notes Studio, mock exams, Anbuu, PYQ inventory, planner, analytics and publishing).
+- assets/js/exam-curricula/ — one syllabus-backed lesson pack per exam, plus a small registry that adds exact exam-specific subject folders to the Notes and Notes Studio engines.
 - assets/images/ — original educational illustrations and icons used by the interface.
 - data/ — static, version-controlled learning content, split by exam and subject where possible.
 - data/pyq/ — source-verification inventory and editorial topic references for official previous-year papers.
