@@ -1,0 +1,209 @@
+/* The Aspirant's Desk — calm, exam-first workspace theme */
+:root{
+  --bg:#f4f6f3;
+  --surface:#ffffff;
+  --surface-alt:#edf3ef;
+  --ink:#22312d;
+  --muted:#63736d;
+  --line:#dce6df;
+  --navy:#173b37;
+  --navy-2:#22554d;
+  --accent:#2f766b;
+  --gold:#d7a64b;
+  --gold-ink:#302516;
+  --ok:#28734d;
+  --warn:#99661c;
+  --bad:#ad4545;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(27,57,48,.055);
+  --shadow-lg:0 16px 38px rgba(27,57,48,.10);
+  --focus-ring:3px solid #397c71;
+}
+:root[data-theme="dark"]{
+  --bg:#101a18;
+  --surface:#192522;
+  --surface-alt:#202f2a;
+  --ink:#edf4ef;
+  --muted:#adbbb3;
+  --line:#31433b;
+  --navy:#101b18;
+  --navy-2:#1c302a;
+  --accent:#82b8a7;
+  --gold:#e0b765;
+  --gold-ink:#282015;
+  --ok:#83c59a;
+  --warn:#e4bb70;
+  --bad:#ef9a9a;
+  --focus-ring:3px solid #92c9b7;
+  --shadow:0 8px 26px rgba(0,0,0,.20);
+  --shadow-lg:0 16px 38px rgba(0,0,0,.30);
+}
+html{background:var(--bg)}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  letter-spacing:0;
+  font-size:.94rem;
+  line-height:1.65;
+}
+h1,h2,h3,h4,.display{letter-spacing:-.025em}
+a{color:var(--accent)}
+.sidebar{
+  background:linear-gradient(180deg,#183b35 0%,#214b43 100%);
+  border-right:1px solid rgba(255,255,255,.09);
+  box-shadow:5px 0 24px rgba(20,55,47,.10);
+  padding:.9rem .72rem;
+}
+:root[data-theme="dark"] .sidebar{background:linear-gradient(180deg,#101c19,#1b3029)}
+.brand-box{padding:.7rem .55rem 1rem}
+.brand-badge{background:linear-gradient(145deg,#efd49b,#d7a64b);color:#283b34;box-shadow:none;border-radius:13px}
+.brand-box small{color:#e7c982}
+.nav-folder{
+  display:block;
+  margin:.52rem 0 0;
+  padding:.22rem .1rem .35rem;
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.nav-folder summary{
+  list-style:none;
+  display:flex;
+  align-items:center;
+  gap:.55rem;
+  cursor:pointer;
+  padding:.45rem .58rem;
+  color:#d3e2d9;
+  text-transform:uppercase;
+  letter-spacing:.10em;
+  font:800 .64rem "Plus Jakarta Sans",sans-serif;
+}
+.nav-folder summary::-webkit-details-marker{display:none}
+.nav-folder summary:after{
+  content:"＋";
+  margin-left:auto;
+  font-size:.75rem;
+  opacity:.7;
+}
+.nav-folder[open] summary:after{content:"−"}
+.nav-folder .nav-link{margin:.12rem .25rem;padding:.52rem .65rem;min-height:40px;font-size:.82rem;border-radius:9px}
+.nav-folder .nav-link.active{background:#e8d3a4;color:#263a33;box-shadow:none}
+.nav-folder .nav-link:hover{background:rgba(255,255,255,.11);transform:none}
+.nav-folder .nav-link.active:hover{background:#efdcb6}
+.side-footer{gap:.35rem;flex-wrap:wrap}
+.side-btn{border-radius:9px;font-size:.72rem;padding:.4rem .3rem}
+.topbar{
+  background:color-mix(in srgb,var(--surface) 94%,transparent);
+  box-shadow:0 2px 14px rgba(27,57,48,.04);
+  border-color:var(--line);
+}
+.exam-select{border:1px solid var(--line);background:var(--surface-alt);color:var(--ink);border-radius:10px;max-width:min(36vw,270px);font-size:.82rem}
+.breadcrumb{color:var(--ink);font-size:.96rem}
+.main-wrap{max-width:1380px;padding:clamp(.85rem,2vw,1.6rem)}
+.card{border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);transition:border-color .16s ease,box-shadow .16s ease}
+.card:hover{box-shadow:0 10px 25px rgba(27,57,48,.07);border-color:color-mix(in srgb,var(--accent) 25%,var(--line))}
+.card.gold-top{border-top:3px solid var(--gold)}
+.btn{border-radius:10px;font-weight:700;box-shadow:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:none}
+:root[data-theme="dark"] .btn.primary{color:#13231e}
+input,select,textarea{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:9px}
+.eyebrow{color:var(--accent);letter-spacing:.12em;font-size:.66rem}
+.pill{border-radius:7px}
+.view-sec.active{animation:none}
+.dash-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(220px,.75fr) minmax(190px,.62fr);
+  align-items:center;
+  gap:1.1rem;
+  min-height:260px;
+  border-radius:20px;
+  padding:clamp(1.25rem,3vw,2rem);
+  background:linear-gradient(120deg,#183d37 0%,#24584e 70%,#39786a 100%);
+  box-shadow:0 16px 36px rgba(28,68,57,.12);
+}
+.dash-hero:after{display:none}
+.dash-hero h1{font-size:clamp(1.8rem,3.2vw,2.7rem);line-height:1.12;max-width:18ch;color:#fff}
+.dash-hero p{color:#dbe9e1;max-width:58ch;font-size:.9rem}
+.dash-hero .eyebrow{color:#f1d69a}
+.dash-hero .btn.primary{background:#e6c98e;border-color:#e6c98e;color:#253b33}
+.dash-hero .btn:not(.primary){color:#fff!important}
+.exam-hero-visual{min-width:0;display:grid;place-items:center}
+.exam-hero-visual img{display:block;width:100%;max-width:310px;max-height:210px;object-fit:contain;filter:drop-shadow(0 12px 15px rgba(0,0,0,.14))}
+.exam-hero-status{min-width:0;padding:1rem;border:1px solid rgba(255,255,255,.18);border-radius:13px;background:rgba(255,255,255,.09);color:#fff}
+.exam-hero-status h3{color:#fff}
+.exam-hero-status p{font-size:.78rem;color:#dce8e1}
+.exam-home{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:.9rem;margin:1rem 0 1.15rem;align-items:stretch}
+.exam-quote-card,.exam-updates-card,.exam-focus-card,.exam-subject-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:1.05rem;
+  min-width:0;
+}
+.exam-quote-card{display:flex;flex-direction:column;justify-content:center;min-height:170px;background:linear-gradient(135deg,var(--surface),var(--surface-alt))}
+.exam-quote-mark{font:700 2.2rem Georgia,serif;line-height:.8;color:var(--gold)}
+.exam-quote-text{font:600 clamp(1rem,1.5vw,1.2rem) "Source Serif 4",Georgia,serif;line-height:1.5;margin:.45rem 0 .6rem;max-width:48ch}
+.exam-quote-meta{font-size:.72rem;color:var(--muted);display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.exam-updates-head,.exam-folder-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.65rem;margin-bottom:.65rem}
+.exam-updates-head h3,.exam-folder-head h3{font-size:1rem;margin:0}
+.exam-update-list{display:grid;gap:.55rem}
+.exam-update-item{display:grid;grid-template-columns:68px minmax(0,1fr);gap:.7rem;padding:.62rem 0;border-top:1px solid var(--line)}
+.exam-update-date{font-size:.68rem;color:var(--muted);font-weight:800;line-height:1.4}
+.exam-update-item strong{display:block;font-size:.82rem;line-height:1.4}
+.exam-update-item p{font-size:.75rem;color:var(--muted);margin:.16rem 0 0;line-height:1.5}
+.exam-update-item a{font-size:.72rem;font-weight:700;text-decoration:none}
+.exam-update-empty{padding:.8rem;border-radius:10px;background:var(--surface-alt);color:var(--muted);font-size:.8rem}
+.exam-folder-section{margin:1rem 0 1.2rem}
+.exam-folder-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:.8rem;flex-wrap:wrap;margin-bottom:.65rem}
+.exam-folder-heading h2{font-size:1.12rem;margin:.15rem 0}
+.exam-folder-heading p{font-size:.78rem;color:var(--muted);margin:0}
+.exam-focus-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+.exam-focus-card{display:flex;flex-direction:column;gap:.4rem;text-decoration:none;color:var(--ink);min-height:122px;transition:border-color .16s,transform .16s}
+.exam-focus-card:hover{border-color:var(--accent);transform:translateY(-2px);color:var(--ink)}
+.exam-focus-icon{width:31px;height:31px;display:grid;place-items:center;background:var(--surface-alt);border-radius:9px;font-size:1rem}
+.exam-focus-card strong{font-size:.83rem;line-height:1.35}
+.exam-focus-card span:last-child{font-size:.72rem;color:var(--muted);line-height:1.45}
+.exam-subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.55rem}
+.exam-subject-card{display:flex;align-items:center;gap:.55rem;text-align:left;color:var(--ink);font:700 .78rem "Plus Jakarta Sans",sans-serif;cursor:pointer;padding:.72rem}
+.exam-subject-card:hover{border-color:var(--accent);background:var(--surface-alt)}
+.exam-subject-dot{flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.exam-more-details{margin:1rem 0;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:.15rem .9rem}
+.exam-more-details>summary{cursor:pointer;list-style:none;padding:.85rem .2rem;font-weight:800;color:var(--accent);font-size:.82rem}
+.exam-more-details>summary::-webkit-details-marker{display:none}
+.exam-more-details>summary:after{content:"Show more ＋";float:right;color:var(--muted);font-size:.72rem;font-weight:600}
+.exam-more-details[open]>summary:after{content:"Show less −"}
+.exam-more-content{padding:.2rem 0 .8rem}
+#updates .exam-updates-wrap{margin:0 0 1rem}
+#updates .exam-update-item{grid-template-columns:90px minmax(0,1fr);padding:.8rem 0}
+#updates .exam-update-item strong{font-size:.92rem}
+#updates .exam-update-item p{font-size:.82rem}
+#updates .exam-update-link{display:inline-block;margin-top:.25rem}
+#notes #optionalSyllabusWorkspace[hidden],#notes #openOptionalSetup[hidden]{display:none!important}
+#pyq.non-upsc-mode .pyq-source-links,
+#pyq.non-upsc-mode #pyqInventorySnapshot,
+#pyq.non-upsc-mode .pyq-explorer,
+#pyq.non-upsc-mode #verifiedPyqDocuments,
+#pyq.non-upsc-mode #optionalPyqCoverageGrid,
+#pyq.non-upsc-mode #archivedPyqDocuments{display:none!important}
+#pyq.non-upsc-mode .pyq-practice-caption{display:block}
+#home .tad-command-centre{margin-top:.2rem}
+:root[data-theme="dark"] .exam-quote-card,:root[data-theme="dark"] .exam-updates-card,:root[data-theme="dark"] .exam-focus-card,:root[data-theme="dark"] .exam-subject-card{background:var(--surface)}
+:root[data-theme="dark"] .exam-update-empty{background:var(--surface-alt)}
+@media(max-width:1040px){
+ .dash-hero{grid-template-columns:minmax(0,1fr) minmax(190px,.7fr)}
+ .exam-hero-status{grid-column:1/-1}
+ .exam-focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ .exam-home{grid-template-columns:1fr}
+ .dash-hero{grid-template-columns:minmax(0,1fr);gap:.75rem}
+ .exam-hero-visual{display:none}
+ .exam-hero-status{grid-column:auto}
+ .exam-focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:430px){
+ .main-wrap{padding:.7rem}
+ .exam-focus-grid{grid-template-columns:minmax(0,1fr)}
+ .exam-update-item{grid-template-columns:58px minmax(0,1fr)}
+ .exam-subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .exam-quote-card,.exam-updates-card{padding:.9rem}
+}
+@media(prefers-reduced-motion:reduce){.exam-focus-card,.exam-subject-card{transition:none}.exam-focus-card:hover{transform:none}}
