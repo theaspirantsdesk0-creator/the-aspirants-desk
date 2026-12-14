@@ -95,3 +95,31 @@
 #notesStudio .ns-practice-feedback.is-correct{border-left:3px solid #16a34a}
 #notesStudio .ns-practice-feedback.is-incorrect{border-left:3px solid #d97706}
 #notesStudio .ns-practice-feedback p{margin:.35rem 0;line-height:1.5}
+
+
+/* Bilingual glossary and subject revision assessment. */
+#notesStudio .ns-subject-glossary{margin:.75rem 0;padding:.65rem .75rem;border:1px solid var(--line);border-radius:10px;background:var(--surface-alt)}
+#notesStudio .ns-subject-glossary summary{cursor:pointer;font-weight:650;color:var(--ink)}
+#notesStudio .ns-glossary-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.55rem;margin-top:.65rem}
+#notesStudio .ns-glossary-term{min-width:0;padding:.7rem;border:1px solid var(--line);border-radius:9px;background:var(--surface)}
+#notesStudio .ns-glossary-term b{display:block;line-height:1.5}
+#notesStudio .ns-glossary-term p{margin:.35rem 0 0;font-size:.84rem;line-height:1.55;overflow-wrap:anywhere}
+#notesStudio .ns-glossary-term [lang="ta"]{line-height:1.65}
+#notesStudio .ns-subject-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:.5rem;margin-top:.75rem}
+#notesStudio .ns-subject-actions .btn{width:100%;margin:0}
+#notesStudio #nsRevisionTest{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:14px;background:var(--surface-alt);scroll-margin-top:1rem}
+#notesStudio #nsRevisionTest[hidden]{display:none}
+#notesStudio .ns-revision-test-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem;flex-wrap:wrap;padding-bottom:.7rem;border-bottom:1px solid var(--line)}
+#notesStudio .ns-revision-test-head h3{margin:.3rem 0}
+#notesStudio .ns-revision-test-head p{margin:.25rem 0;line-height:1.5}
+#notesStudio .ns-revision-meta{margin:.65rem 0;color:var(--muted);font-size:.85rem}
+#notesStudio .ns-revision-item{padding:.85rem 0;border-bottom:1px solid var(--line)}
+#notesStudio .ns-revision-item>p{line-height:1.55}
+#notesStudio .ns-revision-item details{padding:.5rem .65rem;border-radius:8px;background:var(--surface)}
+#notesStudio .ns-revision-result{margin-top:.8rem;padding:.85rem;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+#notesStudio .ns-revision-result p{margin:.35rem 0 0;color:var(--muted)}
+@media(max-width:520px){
+ #notesStudio #nsRevisionTest{padding:.75rem}
+ #notesStudio .ns-revision-test-head{align-items:stretch}
+ #notesStudio .ns-revision-test-head>.btn{align-self:flex-start}
+}
