@@ -1102,6 +1102,21 @@ def main() -> int:
             check('assets/js/daily-learning.js' in sw_source,
                   "Daily Learning module must be included in the offline service-worker shell")
 
+    # Subject learning library must expose exam-scoped folders and existing progress.
+    if index.is_file():
+        check('id="nsSubjectLibraryTitle"' in index_html and 'id="nsSubjectLibrary"' in index_html,
+              "Notes Studio must render the subject-wise learning library")
+    if notes_js_path.is_file():
+        check("function renderSubjectLibrary()" in notes_js
+              and "data-subject-open" in notes_js
+              and "progressbar" in notes_js
+              and "renderSubjectLibrary();" in notes_js,
+              "Subject folders must show per-subject progress and open mapped lessons")
+    if notes_css_path.is_file():
+        subject_css = notes_css_path.read_text(encoding="utf-8")
+        check(".ns-subject-grid" in subject_css and ".ns-subject-progress" in subject_css,
+              "Subject learning library must have responsive cards and progress styling")
+
     # Exam-specific lesson packs must load before the app builds its subject list.
     other_exam_js_path = ROOT / "assets" / "js" / "other-exam-content.js"
     check(other_exam_js_path.is_file(), "Other-exam lesson pack is missing")
