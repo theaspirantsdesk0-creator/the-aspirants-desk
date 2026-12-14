@@ -91,11 +91,15 @@ try {
     feedExam: document.getElementById('nsDailyExam')?.textContent || '',
     cards: document.querySelectorAll('#nsDailyCards .ns-daily-card').length,
     sourceLinks: [...document.querySelectorAll('#nsDailyCards .ns-daily-card a')].every(a => a.href.startsWith('https://')),
-    brainstorms: document.querySelectorAll('#nsDailyCards .ns-daily-brainstorm').length
+    brainstorms: document.querySelectorAll('#nsDailyCards .ns-daily-brainstorm').length,
+    lessons: document.querySelectorAll('#nsDailyCards .ns-micro-lesson').length,
+    tamil: document.querySelectorAll('#nsDailyCards .ns-micro-lesson [lang="ta"]').length,
+    practice: document.querySelectorAll('#nsDailyCards .ns-micro-question').length
   }));
   if (!dailyBriefAudit.section || !dailyBriefAudit.script || dailyBriefAudit.cards < 1 ||
       dailyBriefAudit.feedExam !== dailyBriefAudit.selectedExam || !dailyBriefAudit.sourceLinks ||
-      dailyBriefAudit.brainstorms !== dailyBriefAudit.cards) {
+      dailyBriefAudit.brainstorms !== dailyBriefAudit.cards || dailyBriefAudit.lessons !== dailyBriefAudit.cards ||
+      dailyBriefAudit.tamil !== dailyBriefAudit.cards || dailyBriefAudit.practice !== dailyBriefAudit.cards) {
     throw new Error('Daily Learning Brief failed its source/exam/brainstorm checks: ' + JSON.stringify(dailyBriefAudit));
   }
   await page.selectOption('#globalExamSelector', 'SSC CGL');
