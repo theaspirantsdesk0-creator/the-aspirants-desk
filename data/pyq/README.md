@@ -30,7 +30,7 @@ The 2025 source-discovery manifest now records 91 direct PDF links listed by the
 
 ## Question-level archive snapshot (14 December 2026)
 
-The static fallback and live Supabase `public.pyq_questions` table contain 319 published, source-verified, non-verbatim topic references. The first 2024 batches account for 15 references: nine for Prelims GS Paper I (Q1–Q4 and Q6–Q10; Q5 withheld because the English and Hindi indexed text disagree) and six for CSAT (Q1–Q6, Series A). The remaining 304 references are from 2025 Mains papers. The dated 5 December research reports below record the smaller 201/207-record totals at that time; they are historical batch audits, not the current archive total.
+The static fallback and live Supabase `public.pyq_questions` table contain 319 published, source-verified, non-verbatim topic references. The first 2024 batches account for 15 references: nine for Prelims GS Paper I (Q1–Q4 and Q6–Q10; Q5 withheld because the English and Hindi indexed text disagree) and six for CSAT (Q1–Q6, Series A). The remaining 304 references are from 2025 Mains papers. The 2025 Mains references cover Essay, GS I–IV, Anthropology I–II, PSIR I–II, Sociology I–II and Public Administration I–II. The official verified-document register now contains 34 PDFs; the 2025 PSIR Paper II PDF was added after opening the official eight-page document and confirming its heading/code. These are topic references, not verbatim reproductions of UPSC question text. The dated 5 December research reports below record the smaller 201/207-record totals at that time; they are historical batch audits, not the current archive total.
 
 - `research/pyq-weekly/2026-12-05-2024-prelims-gs1-q1-10.md`
 - `research/pyq-weekly/2026-12-05-2024-csat-q1-q2.md`
