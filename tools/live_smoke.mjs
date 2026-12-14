@@ -83,7 +83,7 @@ try {
   await page.waitForTimeout(4000);
 
   // Daily Learning Brief must load real source-linked items and follow the selected exam.
-  await page.waitForFunction(() => document.querySelectorAll('#nsDailyCards .ns-daily-card').length > 0, { timeout: 20000 });
+  await page.waitForFunction(() => document.querySelectorAll('#nsDailyCards .ns-daily-card').length > 0, null, { timeout: 20000 }).catch(async error => { const audit = await page.evaluate(() => ({ status: document.getElementById('nsDailyStatus')?.textContent || '', exam: document.getElementById('nsDailyExam')?.textContent || '', cards: document.getElementById('nsDailyCards')?.innerText || '', script: Boolean(document.querySelector('script[src="assets/js/daily-learning.js"]')) })); throw new Error('Daily Learning Brief did not populate: ' + JSON.stringify(audit) + ' :: ' + error.message); });
   const dailyBriefAudit = await page.evaluate(() => ({
     section: Boolean(document.getElementById('nsDailyLearning')),
     script: Boolean(document.querySelector('script[src="assets/js/daily-learning.js"]')),
@@ -132,6 +132,19 @@ try {
     throw new Error('Subject folder did not open its next lesson: ' + JSON.stringify(subjectNavigationAudit));
   }
 
+  // Subject lesson should expose published practice-bank MCQs and answer explanations.
+  await page.selectOption('#globalExamSelector', 'UPSC CSE');
+  await page.waitForFunction(() => document.getElementById('nsSubjectLibraryExam')?.textContent.includes('UPSC CSE'), null, { timeout: 15000 });
+  await page.locator('#nsSubjectLibrary [data-subject-open]').first().click();
+  await page.waitForFunction(() => document.querySelector('#nsChapterGrid .ns-chapter-practice'), null, { timeout: 15000 });
+  const practicePanel = await page.locator('#nsChapterGrid .ns-chapter-practice').innerText();
+  if (!practicePanel.includes('Topic practice')) throw new Error('Topic practice panel is missing');
+  const practiceChoices = page.locator('#nsChapterGrid [data-practice-choice]');
+  if (await practiceChoices.count()) {
+    await practiceChoices.first().click();
+    await page.locator('#nsChapterGrid [data-practice-check]').click();
+    if (!(await page.locator('#nsChapterGrid .ns-practice-feedback').count())) throw new Error('Practice answer feedback did not appear');
+  }
   // Check account recovery, personal reminder controls and the learner note
   // workspace are present in the public app shell. Sending a reset email or
   // requesting browser notification permission requires a real user action,
