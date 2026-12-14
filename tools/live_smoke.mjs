@@ -1059,6 +1059,49 @@ try {
     throw new Error('The login-protected PYQ view must not be visible to a guest');
   }
 
+  // Optional-subject catalogue regression: each populated subject must have
+  // its own structured units and MCQs; empty subjects must not be represented
+  // as fake placeholder lessons.
+  const optionalCatalogueResponse = await page.request.get(base + 'data/upsc/optional-syllabus.json');
+  if (!optionalCatalogueResponse.ok()) throw new Error('Optional-subject syllabus JSON is not publicly readable');
+  const optionalCatalogue = await optionalCatalogueResponse.json();
+  const optionalCatalogueAudit = await page.evaluate((catalogue) => {
+    const subjectSelect = document.getElementById('optionalSubjectSelect');
+    const visibleSubjects = subjectSelect ? [...subjectSelect.options].map(option => option.value) : [];
+    const populated = (catalogue.subjects || []).map(subject => {
+      const units = catalogue[subject.toLowerCase()];
+      return {
+        subject,
+        units: Array.isArray(units) ? units.length : 0,
+        mcqs: Array.isArray(units) ? units.reduce((sum, unit) => sum + (Array.isArray(unit.test) ? unit.test.length : 0), 0) : 0,
+        malformed: Array.isArray(units) && units.some(unit =>
+          !unit.unit || !unit.paper || !Array.isArray(unit.topics) ||
+          !unit.lesson || !Array.isArray(unit.lesson.sections) ||
+          !Array.isArray(unit.test) || unit.test.some(question =>
+            !question.q || !Array.isArray(question.o) || question.o.length !== 4 ||
+            !Number.isInteger(question.a) || question.a < 0 || question.a > 3 || !question.w
+          )
+        )
+      };
+    });
+    return {
+      visibleSubjects,
+      missingSelectorSubjects: (catalogue.subjects || []).filter(subject => !visibleSubjects.includes(subject)),
+      populated: populated.filter(item => item.units > 0),
+      malformed: populated.filter(item => item.malformed),
+      totalUnits: populated.reduce((sum, item) => sum + item.units, 0),
+      totalMcqs: populated.reduce((sum, item) => sum + item.mcqs, 0)
+    };
+  }, optionalCatalogue);
+  if (optionalCatalogueAudit.missingSelectorSubjects.length ||
+      optionalCatalogueAudit.malformed.length ||
+      optionalCatalogueAudit.totalUnits < 109 ||
+      optionalCatalogueAudit.totalMcqs < 620 ||
+      !['History', 'Geography', 'Economics', 'Philosophy'].every(subject =>
+        optionalCatalogueAudit.populated.some(item => item.subject === subject && item.units > 0))) {
+    throw new Error('Optional-subject content regression: ' + JSON.stringify(optionalCatalogueAudit));
+  }
+
   // Deep links must not bypass the owner/mentor role gate. Use fresh pages
   // so each fragment is present on the initial document load.
   const anbuuDeepLinkPage = await browser.newPage();
