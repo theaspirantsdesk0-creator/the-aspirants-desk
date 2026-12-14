@@ -16400,5 +16400,565 @@
         }
       ]
     }
+  ],
+  "agriculture": [
+    {
+      "paper": "I",
+      "unit": "Agricultural ecology and cropping systems",
+      "topics": [
+        "Agro-ecological zones and resource endowments",
+        "Cropping patterns, crop rotation, mixed cropping and intercropping",
+        "Soil health, water management and sustainable production"
+      ],
+      "notes": [
+        [
+          "Agricultural production depends on interactions among climate, soil, water, organisms, technology and institutions. Agro-ecological planning matches crops and practices to local resource conditions rather than assuming one package suits every region.",
+          "Rainfall variability, temperature, soil texture, slope and groundwater availability influence crop choice, sowing windows and yield stability."
+        ],
+        [
+          "A cropping pattern is the yearly sequence and spatial arrangement of crops on a farm or in a region. Crop rotation changes the crop sequence over seasons; intercropping grows two or more crops together in a planned arrangement; mixed cropping grows multiple crops together with less rigid row arrangement.",
+          "Diversification can spread production and price risks, improve soil cover and support nutrient cycling, but the suitable combination depends on local ecology, labour, markets and water."
+        ],
+        [
+          "Soil health includes physical structure, chemical fertility and biological activity. Erosion, salinity, nutrient imbalance and declining organic matter can reduce long-term productivity.",
+          "Efficient irrigation, rainwater harvesting, mulching, contour measures and balanced nutrient management help conserve resources. Sustainable intensification seeks better output per unit of land and water while maintaining ecological functions."
+        ]
+      ],
+      "lesson": {
+        "objective": "Explain how climate, soil, water and farm decisions shape cropping systems and agricultural sustainability.",
+        "sections": [
+          {
+            "heading": "Agriculture as an ecological system",
+            "explanation": [
+              "Agricultural production depends on interactions among climate, soil, water, organisms, technology and institutions. Agro-ecological planning matches crops and practices to local resource conditions rather than assuming one package suits every region.",
+              "Rainfall variability, temperature, soil texture, slope and groundwater availability influence crop choice, sowing windows and yield stability."
+            ],
+            "example": "A rainfed millet system in a semi-arid region requires different water and soil strategies from irrigated paddy cultivation in a delta."
+          },
+          {
+            "heading": "Cropping patterns and intensity",
+            "explanation": [
+              "A cropping pattern is the yearly sequence and spatial arrangement of crops on a farm or in a region. Crop rotation changes the crop sequence over seasons; intercropping grows two or more crops together in a planned arrangement; mixed cropping grows multiple crops together with less rigid row arrangement.",
+              "Diversification can spread production and price risks, improve soil cover and support nutrient cycling, but the suitable combination depends on local ecology, labour, markets and water."
+            ],
+            "example": "A cereal-legume rotation can diversify output and may improve soil nitrogen management when properly designed."
+          },
+          {
+            "heading": "Soil and water stewardship",
+            "explanation": [
+              "Soil health includes physical structure, chemical fertility and biological activity. Erosion, salinity, nutrient imbalance and declining organic matter can reduce long-term productivity.",
+              "Efficient irrigation, rainwater harvesting, mulching, contour measures and balanced nutrient management help conserve resources. Sustainable intensification seeks better output per unit of land and water while maintaining ecological functions."
+            ],
+            "example": "Drip irrigation can reduce water applied to suitable crops, while soil testing helps farmers make more balanced nutrient decisions."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Agro-ecology",
+            "meaning": "Study and application of ecological principles in agricultural systems."
+          },
+          {
+            "term": "Cropping intensity",
+            "meaning": "The extent to which the same land is cropped more than once in a year."
+          },
+          {
+            "term": "Intercropping",
+            "meaning": "Growing two or more crops together in a planned spatial arrangement."
+          },
+          {
+            "term": "Soil health",
+            "meaning": "The continuing capacity of soil to function as a living ecosystem supporting plants, animals and people."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "M. S. Swaminathan",
+            "idea": "Associated with agricultural science and food security in India; his work also emphasised an evergreen revolution that combines productivity with ecological sustainability."
+          },
+          {
+            "scholar": "A. K. Sen",
+            "idea": "His entitlement approach highlights that food security depends not only on aggregate food availability but also on people's access to food."
+          }
+        ],
+        "answerPractice": "In 150–200 words, explain how agro-ecological planning can improve productivity and resilience. Use one Indian regional example and address both water and soil management.",
+        "revisionPrompt": "Compare crop rotation, mixed cropping and intercropping; state one potential benefit and one limitation of each."
+      },
+      "test": [
+        {
+          "q": "Agro-ecological planning primarily seeks to:",
+          "o": [
+            "Apply an identical crop package everywhere",
+            "Match farming practices to local ecological conditions",
+            "Replace soil assessment with market prices",
+            "Maximise irrigation regardless of water availability"
+          ],
+          "a": 1,
+          "w": "Agro-ecological planning adapts crops and practices to climate, soil, water and other local conditions."
+        },
+        {
+          "q": "Which practice involves changing the crop grown on the same field across successive seasons?",
+          "o": [
+            "Crop rotation",
+            "Monoculture",
+            "Fallowing only",
+            "Terrace construction"
+          ],
+          "a": 0,
+          "w": "Crop rotation changes the sequence of crops over time on the same land."
+        },
+        {
+          "q": "Intercropping refers to:",
+          "o": [
+            "Growing crops in separate years only",
+            "Growing two or more crops together in a planned arrangement",
+            "Growing only one crop continuously",
+            "Leaving land permanently uncultivated"
+          ],
+          "a": 1,
+          "w": "Intercropping combines crops in a planned spatial arrangement."
+        },
+        {
+          "q": "Soil health is best understood as:",
+          "o": [
+            "Only the amount of nitrogen in soil",
+            "The soil's continuing ability to function as a living ecosystem",
+            "The market value of farmland",
+            "The colour of the topsoil alone"
+          ],
+          "a": 1,
+          "w": "Soil health includes physical, chemical and biological functions."
+        },
+        {
+          "q": "A key objective of sustainable water management in agriculture is to:",
+          "o": [
+            "Increase water application in every crop",
+            "Improve water-use efficiency while protecting long-term availability",
+            "Eliminate rainwater harvesting",
+            "Depend only on groundwater extraction"
+          ],
+          "a": 1,
+          "w": "Sustainable water management improves efficiency and safeguards water resources."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Agricultural development, food security and rural institutions",
+      "topics": [
+        "Agricultural development and regional disparities",
+        "Land reforms, tenancy and institutional credit",
+        "Food security, procurement, storage and public distribution"
+      ],
+      "notes": [
+        [
+          "Agricultural development includes productivity, farm incomes, resilience, equitable access to resources and the sustainability of natural systems. Regional differences in irrigation, infrastructure, market access and public investment shape outcomes.",
+          "Small and marginal farmers may face constraints in credit, storage, bargaining power and access to extension services. Farmer organisations and cooperatives can improve aggregation and access where governance is effective."
+        ],
+        [
+          "Land reforms in India included abolition of intermediaries, tenancy reforms, ceilings on landholdings and consolidation. Their implementation varied across states and historical settings.",
+          "Secure and transparent land records can support access to institutional credit and public programmes. Tenant farmers and cultivators without formal title may remain excluded unless policy design recognises actual cultivation."
+        ],
+        [
+          "Food security has dimensions of availability, access, utilisation and stability. Aggregate production alone does not ensure that every household can obtain adequate and nutritious food.",
+          "Public procurement, buffer stocks and the public distribution system can support access and stabilise supplies. Nutrition outcomes also depend on health, sanitation, dietary diversity, care practices and safe water."
+        ]
+      ],
+      "lesson": {
+        "objective": "Analyse the institutional and policy factors that influence agricultural development and household food security in India.",
+        "sections": [
+          {
+            "heading": "Agricultural development beyond output",
+            "explanation": [
+              "Agricultural development includes productivity, farm incomes, resilience, equitable access to resources and the sustainability of natural systems. Regional differences in irrigation, infrastructure, market access and public investment shape outcomes.",
+              "Small and marginal farmers may face constraints in credit, storage, bargaining power and access to extension services. Farmer organisations and cooperatives can improve aggregation and access where governance is effective."
+            ],
+            "example": "A farmer-producer organisation may help members aggregate produce and negotiate with buyers, although management capacity and market links determine its performance."
+          },
+          {
+            "heading": "Land relations and rural institutions",
+            "explanation": [
+              "Land reforms in India included abolition of intermediaries, tenancy reforms, ceilings on landholdings and consolidation. Their implementation varied across states and historical settings.",
+              "Secure and transparent land records can support access to institutional credit and public programmes. Tenant farmers and cultivators without formal title may remain excluded unless policy design recognises actual cultivation."
+            ],
+            "example": "A cultivator who leases land informally may have difficulty proving eligibility for some formal credit or support mechanisms."
+          },
+          {
+            "heading": "Food security and public policy",
+            "explanation": [
+              "Food security has dimensions of availability, access, utilisation and stability. Aggregate production alone does not ensure that every household can obtain adequate and nutritious food.",
+              "Public procurement, buffer stocks and the public distribution system can support access and stabilise supplies. Nutrition outcomes also depend on health, sanitation, dietary diversity, care practices and safe water."
+            ],
+            "example": "A household may have access to subsidised cereals but still need pulses, vegetables and health services for a diverse nutritious diet."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Land reform",
+            "meaning": "Policy measures changing ownership, tenancy or distribution and use of agricultural land."
+          },
+          {
+            "term": "Tenancy",
+            "meaning": "An arrangement in which a cultivator uses land owned by another person under agreed terms."
+          },
+          {
+            "term": "Food security",
+            "meaning": "Reliable physical, social and economic access to sufficient, safe and nutritious food."
+          },
+          {
+            "term": "Buffer stock",
+            "meaning": "Publicly held food reserves used for supply management and food-security purposes."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Amartya Sen",
+            "idea": "The entitlement approach explains famine and food insecurity through failures of people's command over food, not simply a shortage of food in aggregate."
+          },
+          {
+            "scholar": "M. S. Swaminathan",
+            "idea": "Highlighted the need to connect food production with access, nutrition, farmer welfare and ecological sustainability."
+          }
+        ],
+        "answerPractice": "In 200 words, discuss how land institutions, market access and public food distribution influence agricultural development and food security.",
+        "revisionPrompt": "Explain the four dimensions of food security and give one policy instrument relevant to each."
+      },
+      "test": [
+        {
+          "q": "Which of the following is a recognised dimension of food security?",
+          "o": [
+            "Availability",
+            "Access",
+            "Utilisation",
+            "All of the above"
+          ],
+          "a": 3,
+          "w": "Food security includes availability, access, utilisation and stability."
+        },
+        {
+          "q": "A major purpose of land-record modernisation is to:",
+          "o": [
+            "Remove the need for cultivators",
+            "Improve clarity of land rights and records",
+            "Guarantee identical farm sizes",
+            "Replace all rural institutions"
+          ],
+          "a": 1,
+          "w": "Clearer records can reduce disputes and improve access to services, though records alone do not resolve every land-rights issue."
+        },
+        {
+          "q": "The entitlement approach to food security is associated with:",
+          "o": [
+            "Amartya Sen",
+            "Gregor Mendel",
+            "Louis Pasteur",
+            "Max Weber"
+          ],
+          "a": 0,
+          "w": "Amartya Sen's entitlement approach examines people's command over food."
+        },
+        {
+          "q": "Buffer stocks are primarily maintained to:",
+          "o": [
+            "Support supply management and food security",
+            "Set all retail prices permanently",
+            "Replace agricultural production",
+            "Eliminate crop diversification"
+          ],
+          "a": 0,
+          "w": "Buffer stocks help manage supply and support public food-security objectives."
+        },
+        {
+          "q": "A limitation faced by some tenant cultivators is:",
+          "o": [
+            "Automatic access to all land titles",
+            "Difficulty proving cultivation or tenancy for formal support",
+            "Guaranteed ownership of leased land",
+            "Exemption from all market risks"
+          ],
+          "a": 1,
+          "w": "Informal tenancy can make it difficult to establish eligibility for some formal schemes and credit."
+        }
+      ]
+    }
+  ],
+  "psychology": [
+    {
+      "paper": "I",
+      "unit": "Research methods and psychological testing",
+      "topics": [
+        "Scientific method and research designs in psychology",
+        "Observation, survey, experiment and case study",
+        "Reliability, validity, norms and ethical testing"
+      ],
+      "notes": [
+        [
+          "Psychology studies behaviour and mental processes using systematic observation, measurement and theory. Research questions guide the choice of method; no single method is suitable for every question.",
+          "A hypothesis is a testable proposition. Operational definitions specify how concepts such as memory, stress or motivation will be measured in a particular study."
+        ],
+        [
+          "Experiments manipulate an independent variable and measure its effect on a dependent variable while attempting to control alternative explanations. Random assignment can strengthen causal inference.",
+          "Surveys collect self-reported information; observation records behaviour in context; case studies examine an individual or small unit in depth; correlational designs examine association but do not by themselves establish causation."
+        ],
+        [
+          "A psychological test is a standardised procedure for sampling behaviour or mental attributes. Reliability concerns consistency of measurement; validity concerns whether evidence supports the intended interpretation and use.",
+          "Norms help interpret an individual's score relative to an appropriate reference group. Ethical practice requires informed consent, confidentiality, competence, fairness and careful communication of limitations."
+        ]
+      ],
+      "lesson": {
+        "objective": "Distinguish major psychological research methods and explain the qualities and ethical use of psychological tests.",
+        "sections": [
+          {
+            "heading": "Psychology as an empirical discipline",
+            "explanation": [
+              "Psychology studies behaviour and mental processes using systematic observation, measurement and theory. Research questions guide the choice of method; no single method is suitable for every question.",
+              "A hypothesis is a testable proposition. Operational definitions specify how concepts such as memory, stress or motivation will be measured in a particular study."
+            ],
+            "example": "A study of memory might define performance as the number of correctly recalled items after a specified interval."
+          },
+          {
+            "heading": "Research designs and methods",
+            "explanation": [
+              "Experiments manipulate an independent variable and measure its effect on a dependent variable while attempting to control alternative explanations. Random assignment can strengthen causal inference.",
+              "Surveys collect self-reported information; observation records behaviour in context; case studies examine an individual or small unit in depth; correlational designs examine association but do not by themselves establish causation."
+            ],
+            "example": "A correlation between study time and examination scores does not alone prove that study time caused the difference; prior preparation and other factors may matter."
+          },
+          {
+            "heading": "Psychological tests and ethics",
+            "explanation": [
+              "A psychological test is a standardised procedure for sampling behaviour or mental attributes. Reliability concerns consistency of measurement; validity concerns whether evidence supports the intended interpretation and use.",
+              "Norms help interpret an individual's score relative to an appropriate reference group. Ethical practice requires informed consent, confidentiality, competence, fairness and careful communication of limitations."
+            ],
+            "example": "A test developed for one language or population should not automatically be assumed valid for another without suitable adaptation and evidence."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Operational definition",
+            "meaning": "A precise statement of how a concept or variable will be measured or manipulated."
+          },
+          {
+            "term": "Reliability",
+            "meaning": "The consistency or dependability of measurement."
+          },
+          {
+            "term": "Validity",
+            "meaning": "The extent to which evidence supports the intended interpretation and use of a measure."
+          },
+          {
+            "term": "Correlation",
+            "meaning": "A statistical association between variables that does not by itself establish causation."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Lee J. Cronbach",
+            "idea": "Contributed influential work on psychological measurement and reliability, including coefficient alpha."
+          },
+          {
+            "scholar": "Donald T. Campbell",
+            "idea": "Helped develop approaches to research design and validity, including threats to causal inference."
+          }
+        ],
+        "answerPractice": "In 150–200 words, distinguish reliability from validity and explain why both matter in psychological testing.",
+        "revisionPrompt": "Choose a research question and identify a suitable method, one limitation and one ethical safeguard."
+      },
+      "test": [
+        {
+          "q": "An operational definition specifies:",
+          "o": [
+            "A broad philosophical belief",
+            "How a variable will be measured or manipulated",
+            "The researcher's preferred conclusion",
+            "The sample's final ranking"
+          ],
+          "a": 1,
+          "w": "Operational definitions translate concepts into observable or measurable procedures."
+        },
+        {
+          "q": "Which research design is best suited to testing a causal effect under controlled conditions?",
+          "o": [
+            "Experiment",
+            "Unstructured opinion poll",
+            "A single anecdote",
+            "A purely descriptive biography"
+          ],
+          "a": 0,
+          "w": "Experiments manipulate variables and control alternative explanations to support causal inference."
+        },
+        {
+          "q": "A correlation between two variables establishes that:",
+          "o": [
+            "One variable definitely causes the other",
+            "The variables are associated",
+            "No other variable can matter",
+            "The relationship must be positive"
+          ],
+          "a": 1,
+          "w": "Correlation indicates association, not causation."
+        },
+        {
+          "q": "Reliability in psychological testing refers to:",
+          "o": [
+            "Consistency of measurement",
+            "The popularity of a test",
+            "Its visual design",
+            "The cost of administration"
+          ],
+          "a": 0,
+          "w": "Reliability concerns the consistency or dependability of scores."
+        },
+        {
+          "q": "Which is an essential ethical safeguard in research involving participants?",
+          "o": [
+            "Assuming consent",
+            "Informed and voluntary consent",
+            "Publishing identifiable data by default",
+            "Withholding all information about participation"
+          ],
+          "a": 1,
+          "w": "Participants should understand the study and agree voluntarily; confidentiality and other protections also matter."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "Biological basis of behaviour and cognition",
+      "topics": [
+        "Neurons, synaptic transmission and nervous-system organisation",
+        "Brain systems and behaviour",
+        "Endocrine influences, arousal, emotion and cognition"
+      ],
+      "notes": [
+        [
+          "Neurons receive, integrate and transmit information. Dendrites commonly receive signals, the cell body integrates inputs, and the axon carries impulses toward terminals. Communication between many neurons occurs at synapses.",
+          "Neurotransmitters are chemical messengers released by neurons. Their effects depend on receptor type, neural pathway and context; a single neurotransmitter should not be treated as having only one simple behavioural function."
+        ],
+        [
+          "The central nervous system consists of the brain and spinal cord. The peripheral nervous system connects the central system with the rest of the body and includes somatic and autonomic divisions.",
+          "Brain functions are distributed across interacting networks. Some regions have specialised contributions, but complex activities such as language, attention and memory rely on coordinated systems rather than a single isolated centre."
+        ],
+        [
+          "The endocrine system releases hormones into the bloodstream. Hormones influence growth, metabolism, stress responses and other functions, interacting with neural processes.",
+          "Behaviour is shaped by multiple levels: biological processes, learning, social relationships and environment. Biological explanations are most useful when integrated with psychological and social evidence."
+        ]
+      ],
+      "lesson": {
+        "objective": "Describe how neural and endocrine systems contribute to behaviour, emotion and cognitive functioning.",
+        "sections": [
+          {
+            "heading": "Neurons and communication",
+            "explanation": [
+              "Neurons receive, integrate and transmit information. Dendrites commonly receive signals, the cell body integrates inputs, and the axon carries impulses toward terminals. Communication between many neurons occurs at synapses.",
+              "Neurotransmitters are chemical messengers released by neurons. Their effects depend on receptor type, neural pathway and context; a single neurotransmitter should not be treated as having only one simple behavioural function."
+            ],
+            "example": "Learning involves changes in the strength and organisation of connections across neural networks."
+          },
+          {
+            "heading": "Nervous-system organisation",
+            "explanation": [
+              "The central nervous system consists of the brain and spinal cord. The peripheral nervous system connects the central system with the rest of the body and includes somatic and autonomic divisions.",
+              "Brain functions are distributed across interacting networks. Some regions have specialised contributions, but complex activities such as language, attention and memory rely on coordinated systems rather than a single isolated centre."
+            ],
+            "example": "Attention during a task involves interacting sensory, control and memory systems."
+          },
+          {
+            "heading": "Endocrine system and behaviour",
+            "explanation": [
+              "The endocrine system releases hormones into the bloodstream. Hormones influence growth, metabolism, stress responses and other functions, interacting with neural processes.",
+              "Behaviour is shaped by multiple levels: biological processes, learning, social relationships and environment. Biological explanations are most useful when integrated with psychological and social evidence."
+            ],
+            "example": "A stress response can involve autonomic activation and hormonal processes, while coping is also shaped by appraisal, support and learned strategies."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Neuron",
+            "meaning": "A specialised cell that receives and transmits information in the nervous system."
+          },
+          {
+            "term": "Synapse",
+            "meaning": "A junction through which a neuron communicates with another cell."
+          },
+          {
+            "term": "Neurotransmitter",
+            "meaning": "A chemical messenger involved in communication between neurons."
+          },
+          {
+            "term": "Endocrine system",
+            "meaning": "A network of glands that release hormones into the bloodstream."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Donald O. Hebb",
+            "idea": "Proposed a influential account of learning through changes in connections among simultaneously active neurons."
+          },
+          {
+            "scholar": "Roger Sperry",
+            "idea": "Contributed to understanding functional specialisation and interaction between cerebral hemispheres."
+          }
+        ],
+        "answerPractice": "In 150–200 words, explain how neural communication and endocrine activity contribute to behaviour, using an integrated biopsychosocial perspective.",
+        "revisionPrompt": "Draw a simple neuron and label its major parts; then explain why complex behaviour cannot be reduced to one brain region or one hormone."
+      },
+      "test": [
+        {
+          "q": "The basic information-processing cell of the nervous system is the:",
+          "o": [
+            "Neuron",
+            "Red blood cell",
+            "Osteocyte",
+            "Platelet"
+          ],
+          "a": 0,
+          "w": "Neurons are specialised cells that receive and transmit information."
+        },
+        {
+          "q": "A synapse is:",
+          "o": [
+            "A type of bone",
+            "A junction involved in communication between cells",
+            "A hormone-producing gland",
+            "A part of the digestive tract"
+          ],
+          "a": 1,
+          "w": "Synapses are junctions through which neurons communicate with other cells."
+        },
+        {
+          "q": "Neurotransmitters are best described as:",
+          "o": [
+            "Chemical messengers used in neural communication",
+            "Structural proteins in bone",
+            "Digestive enzymes",
+            "Blood cells"
+          ],
+          "a": 0,
+          "w": "Neurotransmitters transmit signals across many synapses."
+        },
+        {
+          "q": "The central nervous system consists of:",
+          "o": [
+            "Brain and spinal cord",
+            "Heart and lungs",
+            "Muscles and bones",
+            "Glands and skin"
+          ],
+          "a": 0,
+          "w": "The brain and spinal cord form the central nervous system."
+        },
+        {
+          "q": "Which statement about complex behaviour is most accurate?",
+          "o": [
+            "It is controlled by one isolated brain area",
+            "It results from interacting biological, psychological and social processes",
+            "It is determined only by hormones",
+            "It is unrelated to learning"
+          ],
+          "a": 1,
+          "w": "Complex behaviour emerges from interacting neural, endocrine, psychological and social processes."
+        }
+      ]
+    }
   ]
 }
