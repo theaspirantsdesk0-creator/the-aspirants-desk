@@ -126,6 +126,15 @@ try {
       subjectLibraryAudit.progressBars !== subjectLibraryAudit.cards) {
     throw new Error('Subject Learning Library failed its subject/progress checks: ' + JSON.stringify(subjectLibraryAudit));
   }
+  const glossarySearch = page.locator('#nsGlossarySearch');
+  await glossarySearch.fill('Constitution');
+  await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary .ns-glossary-term:not([hidden])').length > 0);
+  const glossarySearchCount = await page.locator('#nsGlossarySearchStatus').innerText();
+  if (!glossarySearchCount.includes('found')) throw new Error('Glossary search did not report matching terms');
+  await glossarySearch.fill('zz-no-glossary-match-zz');
+  await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary .ns-glossary-term:not([hidden])').length === 0);
+  if ((await page.locator('#nsSubjectLibrary [data-subject-open]').count()) < 1) throw new Error('Glossary filtering must not hide subject navigation');
+  await glossarySearch.fill('');
   const glossaryAudit = await page.locator('#nsSubjectLibrary [data-subject-glossary]').count();
   if (glossaryAudit !== subjectLibraryAudit.cards) throw new Error('Every subject folder should expose a glossary section');
   const firstGlossary = page.locator('#nsSubjectLibrary [data-subject-glossary]').first();
