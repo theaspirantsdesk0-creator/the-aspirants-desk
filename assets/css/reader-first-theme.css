@@ -43,7 +43,9 @@ p{max-width:78ch}
 .exam-focus-card strong{font-size:.88rem}
 .exam-focus-card span:last-child{font-size:.76rem;line-height:1.55}
 .exam-subject-card{min-height:48px;font-size:.82rem}
-.exam-folder-section{margin-top:1.25rem}
+.exam-folder-section{position:relative;isolation:isolate;margin-top:1.25rem}
+.exam-folder-section::after{content:"";position:absolute;z-index:-1;top:0;right:0;width:170px;height:94px;background:url("../images/learning-path.svg") center/contain no-repeat;opacity:.15;pointer-events:none}
+:root[data-theme="dark"] .exam-folder-section::after{opacity:.08}
 .exam-folder-heading h2{font-size:1.25rem}
 #updates .card{padding:clamp(1rem,2vw,1.5rem)}
 #updates .exam-update-item p{font-size:.88rem;line-height:1.7}
