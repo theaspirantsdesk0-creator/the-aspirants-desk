@@ -75,7 +75,7 @@ The technical-exam expansion adds dedicated, syllabus-organised beginner lesson 
 - SSC JE Civil: 3 folders / 13 lessons, separated into Paper I foundations and Civil technical areas.
 - RRB NTPC: 3 folders / 12 lessons, based on the RRB NTPC Undergraduate CEN 07/2025 subject areas.
 - RRB JE Civil: 3 folders / 12 lessons, based on the RRB JE CEN 05/2025 Civil & Allied Engineering syllabus.
-- UGC NET Paper 1: 5 folders / 20 lessons covering all ten Paper I units.
+- UGC NET Paper 1: 5 folders / 25 lessons covering all ten Paper I units, including applied lessons on inclusive communication, logical inference, digital information security, biodiversity and conservation, and equity in higher education.
 
 Each folder has its own subject key and official source link. The app adds these packs to the Notes and Notes Studio engines only after the exam-specific curriculum registry loads. The selector uses the exact folder names for the selected exam; unsupported exam tracks do not fall back to UPSC chapters or question banks.
 
