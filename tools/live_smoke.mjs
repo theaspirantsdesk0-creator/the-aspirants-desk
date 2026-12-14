@@ -733,8 +733,8 @@ try {
   // The device controls are inside the collapsed dashboard details panel.
   // Expand it explicitly before testing the learner-facing diagnostics.
   await page.locator('.brand-box[data-nav="home"]').click();
-  const extraTools = page.locator('#home details.exam-more-details');
-  if (await extraTools.count() === 1 && !(await extraTools.evaluate(el => el.open))) await extraTools.locator('summary').click();
+  const extraTools = page.locator('#home > details.exam-more-details');
+  if (await extraTools.count() === 1 && !(await extraTools.evaluate(el => el.open))) await extraTools.locator(':scope > summary').click();
   await page.locator('#checkPushBtn').click();
   await page.locator('#pushDiagnostics').waitFor({ state: 'visible' });
   await page.waitForFunction(() => document.querySelector('#pushDiagnostics')?.innerText.includes('Account:'), { timeout: 10000 });
