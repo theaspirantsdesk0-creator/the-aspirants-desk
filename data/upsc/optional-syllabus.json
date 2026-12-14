@@ -16960,5 +16960,493 @@
         }
       ]
     }
+  ],
+  "botany": [
+    {
+      "paper": "I",
+      "unit": "Plant diversity, classification and evolution",
+      "topics": [
+        "Principles of plant classification and systematics",
+        "Algae, bryophytes, pteridophytes, gymnosperms and angiosperms",
+        "Plant evolution, adaptations and biodiversity"
+      ],
+      "notes": [
+        "Plant systematics studies plant diversity and relationships, including identification, nomenclature and classification. Taxonomic evidence may include morphology, anatomy, reproductive structures, chromosomes and molecular data. Modern classification aims to reflect evolutionary relationships rather than superficial resemblance alone.",
+        "Algae are diverse, mostly aquatic photosynthetic organisms. Bryophytes are non-vascular plants in which the gametophyte is dominant and water is generally needed for fertilisation. Pteridophytes are vascular plants that reproduce by spores. Gymnosperms bear exposed ovules and seeds, while angiosperms produce flowers and seeds enclosed within fruits.",
+        "Plant evolution involved important changes such as protected embryos, vascular tissues, seeds and flowers. These innovations supported life in diverse terrestrial environments. Adaptations such as thick cuticles, reduced leaves, water-storage tissues and specialised roots help plants cope with environmental stress."
+      ],
+      "lesson": {
+        "objective": "Explain major groups of plants and the principles used to classify and understand their evolutionary relationships.",
+        "sections": [
+          {
+            "heading": "Plant systematics and classification",
+            "explanation": "Plant systematics studies plant diversity and relationships, including identification, nomenclature and classification. Taxonomic evidence may include morphology, anatomy, reproductive structures, chromosomes and molecular data. Modern classification aims to reflect evolutionary relationships rather than superficial resemblance alone.",
+            "example": "Flower structure and DNA evidence can both contribute to identifying relationships among flowering plants."
+          },
+          {
+            "heading": "Major groups of plants",
+            "explanation": "Algae are diverse, mostly aquatic photosynthetic organisms. Bryophytes are non-vascular plants in which the gametophyte is dominant and water is generally needed for fertilisation. Pteridophytes are vascular plants that reproduce by spores. Gymnosperms bear exposed ovules and seeds, while angiosperms produce flowers and seeds enclosed within fruits.",
+            "example": "Mosses are bryophytes, ferns are pteridophytes, cycads are gymnosperms and mango is an angiosperm."
+          },
+          {
+            "heading": "Evolution and adaptation",
+            "explanation": "Plant evolution involved important changes such as protected embryos, vascular tissues, seeds and flowers. These innovations supported life in diverse terrestrial environments. Adaptations such as thick cuticles, reduced leaves, water-storage tissues and specialised roots help plants cope with environmental stress.",
+            "example": "Many desert plants show water-conserving features, while mangroves possess adaptations to waterlogged and saline habitats."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Systematics",
+            "meaning": "Study of biological diversity and evolutionary relationships, including classification."
+          },
+          {
+            "term": "Bryophyte",
+            "meaning": "A non-vascular land plant with a dominant gametophyte stage."
+          },
+          {
+            "term": "Gymnosperm",
+            "meaning": "A seed plant whose ovules are not enclosed in an ovary."
+          },
+          {
+            "term": "Angiosperm",
+            "meaning": "A flowering plant whose seeds develop within an ovary that typically becomes a fruit."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Carl Linnaeus",
+            "idea": "Established a widely influential system of binomial nomenclature and hierarchical classification."
+          },
+          {
+            "scholar": "Charles Darwin",
+            "idea": "Evolution by natural selection provided a framework for interpreting adaptation and common descent."
+          }
+        ],
+        "answerPractice": "In 150–200 words, trace major evolutionary innovations in plants and explain how they supported adaptation to terrestrial environments.",
+        "revisionPrompt": "Prepare a comparison table of bryophytes, pteridophytes, gymnosperms and angiosperms using vascular tissue, dominant generation and reproductive structures."
+      },
+      "test": [
+        {
+          "q": "Which group is characterised by a dominant gametophyte and absence of vascular tissue?",
+          "o": [
+            "Bryophytes",
+            "Pteridophytes",
+            "Gymnosperms",
+            "Angiosperms"
+          ],
+          "a": 0,
+          "w": "Bryophytes are non-vascular plants with a dominant gametophyte generation."
+        },
+        {
+          "q": "Ferns belong to which major plant group?",
+          "o": [
+            "Algae",
+            "Bryophytes",
+            "Pteridophytes",
+            "Gymnosperms"
+          ],
+          "a": 2,
+          "w": "Ferns are vascular, spore-producing pteridophytes."
+        },
+        {
+          "q": "A defining feature of gymnosperms is:",
+          "o": [
+            "Seeds enclosed in fruits",
+            "Exposed ovules and seeds",
+            "Absence of vascular tissue",
+            "Reproduction only by spores"
+          ],
+          "a": 1,
+          "w": "Gymnosperms bear ovules that are not enclosed within an ovary."
+        },
+        {
+          "q": "Binomial nomenclature assigns an organism:",
+          "o": [
+            "A genus and species name",
+            "Only a family name",
+            "A habitat and climate code",
+            "A chromosome number"
+          ],
+          "a": 0,
+          "w": "A scientific binomial consists of genus and specific epithet."
+        },
+        {
+          "q": "Which innovation is characteristic of angiosperms?",
+          "o": [
+            "Flowers and seeds enclosed within fruits",
+            "Absence of embryos",
+            "No vascular tissue",
+            "Only spore-based reproduction"
+          ],
+          "a": 0,
+          "w": "Angiosperms are flowering plants whose seeds develop within an ovary."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "Plant physiology: water relations, photosynthesis and growth",
+      "topics": [
+        "Water potential, transpiration and mineral nutrition",
+        "Photosynthesis and respiration",
+        "Plant growth regulators, development and responses"
+      ],
+      "notes": [
+        "Water moves along water-potential gradients. Roots absorb water from soil, and the cohesion-tension mechanism helps explain the ascent of sap through xylem. Transpiration contributes to water movement and evaporative cooling but can also create water stress. Mineral elements are required for structure, metabolism and regulation.",
+        "Photosynthesis converts light energy into chemical energy. In oxygenic photosynthesis, light reactions generate ATP and reducing power, while carbon fixation incorporates carbon dioxide into organic molecules. Cellular respiration releases usable energy from organic compounds. Both processes are central to plant carbon and energy balance.",
+        "Plant hormones such as auxins, gibberellins, cytokinins, abscisic acid and ethylene influence growth and development. Their effects depend on concentration, tissue and interaction with other signals. Plants also respond to light, gravity, touch, temperature and water availability."
+      ],
+      "lesson": {
+        "objective": "Describe key physiological processes that regulate plant water balance, energy conversion, growth and responses to the environment.",
+        "sections": [
+          {
+            "heading": "Water relations and mineral nutrition",
+            "explanation": "Water moves along water-potential gradients. Roots absorb water from soil, and the cohesion-tension mechanism helps explain the ascent of sap through xylem. Transpiration contributes to water movement and evaporative cooling but can also create water stress. Mineral elements are required for structure, metabolism and regulation.",
+            "example": "Nitrogen is needed for amino acids and nucleic acids, while magnesium is a central component of chlorophyll."
+          },
+          {
+            "heading": "Photosynthesis and respiration",
+            "explanation": "Photosynthesis converts light energy into chemical energy. In oxygenic photosynthesis, light reactions generate ATP and reducing power, while carbon fixation incorporates carbon dioxide into organic molecules. Cellular respiration releases usable energy from organic compounds. Both processes are central to plant carbon and energy balance.",
+            "example": "C3 plants use the Calvin cycle directly, while C4 plants possess an additional carbon-concentrating pathway that can improve performance in hot, high-light conditions."
+          },
+          {
+            "heading": "Growth regulators and environmental responses",
+            "explanation": "Plant hormones such as auxins, gibberellins, cytokinins, abscisic acid and ethylene influence growth and development. Their effects depend on concentration, tissue and interaction with other signals. Plants also respond to light, gravity, touch, temperature and water availability.",
+            "example": "Phototropism is directional growth in response to light; auxin redistribution contributes to bending in shoots."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Water potential",
+            "meaning": "A measure of the potential energy of water that helps predict the direction of water movement."
+          },
+          {
+            "term": "Transpiration",
+            "meaning": "Loss of water vapour from aerial parts of a plant, especially through stomata."
+          },
+          {
+            "term": "Photophosphorylation",
+            "meaning": "Formation of ATP using light energy during photosynthesis."
+          },
+          {
+            "term": "Phototropism",
+            "meaning": "Directional plant growth in response to light."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Melvin Calvin",
+            "idea": "Research associated with the Calvin cycle clarified the pathway of carbon fixation in photosynthesis."
+          },
+          {
+            "scholar": "F. F. Blackman",
+            "idea": "Formulated the principle of limiting factors in photosynthesis and other physiological processes."
+          }
+        ],
+        "answerPractice": "In 200 words, explain how photosynthesis, transpiration and mineral nutrition interact to influence plant productivity under water-limited conditions.",
+        "revisionPrompt": "Differentiate C3 and C4 photosynthesis at an introductory level; include one ecological advantage of the C4 pathway."
+      },
+      "test": [
+        {
+          "q": "Water generally moves from:",
+          "o": [
+            "Lower water potential to higher water potential",
+            "Higher water potential to lower water potential",
+            "High temperature to low temperature only",
+            "Xylem to soil in all conditions"
+          ],
+          "a": 1,
+          "w": "Water moves down a water-potential gradient."
+        },
+        {
+          "q": "The principal site of photosynthetic light reactions is the:",
+          "o": [
+            "Thylakoid membrane",
+            "Mitochondrial matrix",
+            "Nucleus",
+            "Cell wall"
+          ],
+          "a": 0,
+          "w": "Light reactions occur in the thylakoid membranes of chloroplasts."
+        },
+        {
+          "q": "Which mineral element is part of the chlorophyll molecule?",
+          "o": [
+            "Magnesium",
+            "Sodium",
+            "Iodine",
+            "Cobalt"
+          ],
+          "a": 0,
+          "w": "Magnesium is central to the chlorophyll molecule."
+        },
+        {
+          "q": "The Calvin cycle is primarily associated with:",
+          "o": [
+            "Carbon fixation",
+            "DNA replication",
+            "Protein digestion",
+            "Water absorption by roots"
+          ],
+          "a": 0,
+          "w": "The Calvin cycle incorporates carbon dioxide into organic molecules."
+        },
+        {
+          "q": "Phototropism is a growth response to:",
+          "o": [
+            "Light",
+            "Sound",
+            "Soil salinity only",
+            "Magnetic fields"
+          ],
+          "a": 0,
+          "w": "Phototropism is directional growth in response to light."
+        }
+      ]
+    }
+  ],
+  "zoology": [
+    {
+      "paper": "I",
+      "unit": "Animal diversity, classification and evolutionary relationships",
+      "topics": [
+        "Principles of animal taxonomy and body organisation",
+        "Major invertebrate and vertebrate groups",
+        "Evolutionary relationships, adaptations and biodiversity"
+      ],
+      "notes": [
+        "Animal classification uses evidence from development, anatomy, morphology, fossils and molecular biology. Important comparative features include level of organisation, symmetry, germ layers, body cavity, segmentation and patterns of development. Classification systems are revised as new evidence becomes available.",
+        "Invertebrates include sponges, cnidarians, flatworms, roundworms, annelids, molluscs, arthropods and echinoderms. They display wide variation in tissues, body cavities, segmentation, locomotion and feeding. Arthropods are especially diverse and possess jointed appendages and an exoskeleton.",
+        "Vertebrates include fishes, amphibians, reptiles, birds and mammals. Their evolutionary history includes changes in respiratory structures, limbs, reproduction, thermoregulation and sensory systems. Adaptations reflect interactions between inherited traits and environments over generations."
+      ],
+      "lesson": {
+        "objective": "Compare major animal groups using body organisation, symmetry, segmentation, coelom and evolutionary adaptations.",
+        "sections": [
+          {
+            "heading": "Animal classification and body plans",
+            "explanation": "Animal classification uses evidence from development, anatomy, morphology, fossils and molecular biology. Important comparative features include level of organisation, symmetry, germ layers, body cavity, segmentation and patterns of development. Classification systems are revised as new evidence becomes available.",
+            "example": "Radial symmetry is common in cnidarians, whereas many bilaterian animals show bilateral symmetry."
+          },
+          {
+            "heading": "Invertebrate diversity",
+            "explanation": "Invertebrates include sponges, cnidarians, flatworms, roundworms, annelids, molluscs, arthropods and echinoderms. They display wide variation in tissues, body cavities, segmentation, locomotion and feeding. Arthropods are especially diverse and possess jointed appendages and an exoskeleton.",
+            "example": "Earthworms are segmented annelids, insects are arthropods, and starfish are echinoderms."
+          },
+          {
+            "heading": "Vertebrate diversity and adaptation",
+            "explanation": "Vertebrates include fishes, amphibians, reptiles, birds and mammals. Their evolutionary history includes changes in respiratory structures, limbs, reproduction, thermoregulation and sensory systems. Adaptations reflect interactions between inherited traits and environments over generations.",
+            "example": "Birds possess feathers and specialised respiratory adaptations, while mammals characteristically possess hair and mammary glands."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Bilateral symmetry",
+            "meaning": "A body organisation in which one plane can divide the organism into approximate mirror-image halves."
+          },
+          {
+            "term": "Coelom",
+            "meaning": "A body cavity completely or substantially lined by mesoderm in coelomate animals."
+          },
+          {
+            "term": "Segmentation",
+            "meaning": "Division of the body into repeated units or segments."
+          },
+          {
+            "term": "Exoskeleton",
+            "meaning": "A supportive external covering, as seen in arthropods."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Ernst Haeckel",
+            "idea": "Contributed to comparative zoology and evolutionary biology, including historical work on phylogeny."
+          },
+          {
+            "scholar": "Charles Darwin",
+            "idea": "Natural selection provides an explanatory framework for adaptation and diversification in animal lineages."
+          }
+        ],
+        "answerPractice": "In 150–200 words, explain how body organisation and evolutionary adaptations help classify animal diversity. Use examples from invertebrates and vertebrates.",
+        "revisionPrompt": "Make a comparison chart of Annelida, Arthropoda and Mollusca using segmentation, body covering and locomotory structures."
+      },
+      "test": [
+        {
+          "q": "Which animal group is characterised by jointed appendages and an exoskeleton?",
+          "o": [
+            "Annelida",
+            "Arthropoda",
+            "Cnidaria",
+            "Porifera"
+          ],
+          "a": 1,
+          "w": "Jointed appendages and an exoskeleton are characteristic features of arthropods."
+        },
+        {
+          "q": "Starfish belong to:",
+          "o": [
+            "Mollusca",
+            "Echinodermata",
+            "Annelida",
+            "Platyhelminthes"
+          ],
+          "a": 1,
+          "w": "Starfish are echinoderms."
+        },
+        {
+          "q": "Bilateral symmetry is associated with:",
+          "o": [
+            "A body plan with approximate right and left mirror halves",
+            "No body organisation",
+            "A skeleton made only of calcium",
+            "A body with no axis"
+          ],
+          "a": 0,
+          "w": "Bilateral symmetry allows division into approximate mirror-image halves along one plane."
+        },
+        {
+          "q": "Which feature is characteristic of mammals?",
+          "o": [
+            "Feathers",
+            "Mammary glands",
+            "Jointed antennae",
+            "Water vascular system"
+          ],
+          "a": 1,
+          "w": "Mammary glands are a defining mammalian characteristic."
+        },
+        {
+          "q": "An earthworm is classified under:",
+          "o": [
+            "Annelida",
+            "Arthropoda",
+            "Cnidaria",
+            "Porifera"
+          ],
+          "a": 0,
+          "w": "Earthworms are segmented annelids."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "Animal physiology: digestion, circulation, respiration and excretion",
+      "topics": [
+        "Comparative digestive systems and nutrition",
+        "Circulatory and respiratory systems",
+        "Excretion, osmoregulation and homeostasis"
+      ],
+      "notes": [
+        "Digestive systems process food mechanically and chemically, absorb useful nutrients and eliminate undigested material. Animal groups show different levels of digestive organisation, from intracellular digestion to specialised complete digestive tracts. Enzymes act on specific classes of food molecules.",
+        "Circulatory systems transport gases, nutrients, wastes and signalling molecules. Some animals have open circulatory systems, while others have closed systems. Respiratory exchange occurs across suitable surfaces such as gills, lungs or body surfaces, depending on the animal and habitat.",
+        "Excretory systems remove metabolic wastes and help regulate water and ion balance. Different animals use structures such as nephridia, Malpighian tubules or kidneys. Homeostasis describes regulation of internal conditions within ranges compatible with normal function."
+      ],
+      "lesson": {
+        "objective": "Explain how major animal physiological systems maintain internal conditions and support survival.",
+        "sections": [
+          {
+            "heading": "Digestion and nutrient absorption",
+            "explanation": "Digestive systems process food mechanically and chemically, absorb useful nutrients and eliminate undigested material. Animal groups show different levels of digestive organisation, from intracellular digestion to specialised complete digestive tracts. Enzymes act on specific classes of food molecules.",
+            "example": "In humans, most nutrient absorption occurs in the small intestine, whose surface specialisations increase absorptive area."
+          },
+          {
+            "heading": "Circulation and respiration",
+            "explanation": "Circulatory systems transport gases, nutrients, wastes and signalling molecules. Some animals have open circulatory systems, while others have closed systems. Respiratory exchange occurs across suitable surfaces such as gills, lungs or body surfaces, depending on the animal and habitat.",
+            "example": "Fish generally exchange gases across gills, while mammals use lungs with extensive alveolar surfaces."
+          },
+          {
+            "heading": "Excretion and homeostasis",
+            "explanation": "Excretory systems remove metabolic wastes and help regulate water and ion balance. Different animals use structures such as nephridia, Malpighian tubules or kidneys. Homeostasis describes regulation of internal conditions within ranges compatible with normal function.",
+            "example": "Mammalian kidneys regulate water and electrolyte balance while removing nitrogenous wastes in urine."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Homeostasis",
+            "meaning": "Regulation of internal conditions within ranges that support normal physiological function."
+          },
+          {
+            "term": "Osmoregulation",
+            "meaning": "Control of water and dissolved-solute balance in an organism."
+          },
+          {
+            "term": "Alveolus",
+            "meaning": "A small air sac in the lungs where gas exchange occurs."
+          },
+          {
+            "term": "Nephron",
+            "meaning": "The functional unit of the vertebrate kidney."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Claude Bernard",
+            "idea": "Introduced the concept of the internal environment as central to physiological stability."
+          },
+          {
+            "scholar": "Walter Cannon",
+            "idea": "Developed the term homeostasis for coordinated regulation of internal conditions."
+          }
+        ],
+        "answerPractice": "In 200 words, explain how respiratory, circulatory and excretory systems work together to maintain homeostasis in a mammal.",
+        "revisionPrompt": "Compare open and closed circulatory systems and give one example of an animal group for each."
+      },
+      "test": [
+        {
+          "q": "The primary function of the digestive system is to:",
+          "o": [
+            "Produce movement only",
+            "Break down food and absorb nutrients",
+            "Transmit nerve impulses",
+            "Form blood cells"
+          ],
+          "a": 1,
+          "w": "The digestive system processes food and enables nutrient absorption."
+        },
+        {
+          "q": "Gas exchange in mammalian lungs mainly occurs in the:",
+          "o": [
+            "Alveoli",
+            "Tracheal rings",
+            "Oesophagus",
+            "Diaphragm"
+          ],
+          "a": 0,
+          "w": "Alveoli provide a large surface for gas exchange."
+        },
+        {
+          "q": "An open circulatory system is characteristic of many:",
+          "o": [
+            "Arthropods",
+            "Mammals",
+            "Birds",
+            "Annelids"
+          ],
+          "a": 0,
+          "w": "Many arthropods have an open circulatory system."
+        },
+        {
+          "q": "The functional unit of the mammalian kidney is the:",
+          "o": [
+            "Neuron",
+            "Nephron",
+            "Alveolus",
+            "Villus"
+          ],
+          "a": 1,
+          "w": "The nephron performs filtration and other processes involved in urine formation."
+        },
+        {
+          "q": "Homeostasis refers to:",
+          "o": [
+            "Maintaining internal conditions within functional ranges",
+            "Stopping all metabolic activity",
+            "Keeping body temperature identical in every animal",
+            "Eliminating all environmental influences"
+          ],
+          "a": 0,
+          "w": "Homeostasis is the regulation of internal conditions within viable ranges."
+        }
+      ]
+    }
   ]
 }
