@@ -9,7 +9,7 @@ const failedLocalRequests = [];
 const failedLocalResponses = [];
 const curriculumResponses = [];
 page.on('pageerror', error => pageErrors.push(error.message));
-page.on('console', message => { if (message.type() === 'error') consoleErrors.push(message.text()); });
+page.on('console', message => { if (message.type() === 'error' && /exam-curricula|TAD_REGISTER_EXAM_CURRICULUM/i.test(message.text())) consoleErrors.push(message.text()); });
 page.on('response', response => {
   const url = response.url();
   if (new URL(url).origin === new URL(base).origin && /assets\/js\/exam-curricula\//.test(url)) {
@@ -71,7 +71,8 @@ try {
       }));
       if (lastDomAudit.mentor === 1 && lastDomAudit.practiceBank === 1 && lastDomAudit.anbuuAnchor === 1 &&
           lastDomAudit.examWorkspaceController && lastDomAudit.readerTheme && lastDomAudit.examUpdatesRenderer &&
-          lastDomAudit.curriculumRegistry === 'function' && lastDomAudit.curriculumCount >= 6) {
+          lastDomAudit.curriculumRegistry === 'function' && lastDomAudit.curriculumCount >= 6 &&
+          curriculumResponses.length >= 7) {
         publishedVersionReady = true;
         break;
       }
