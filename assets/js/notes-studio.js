@@ -64,6 +64,7 @@ function publishPack(data,exam){
  progress=progressState();filter="All";query="";expanded=null;
  $("#nsSearch").value="";
  $("#nsPackTitle").textContent=pack.title;
+ if($("#nsSubjectLibraryExam"))$("#nsSubjectLibraryExam").textContent=exam+" · Subject folders";
  $("#nsPackDesc").textContent=pack.description;
  $("#nsFilters").innerHTML='<button class="chip" data-filter="All" aria-pressed="true">All</button>'+[...new Set(pack.chapters.map(n=>n.subject))].map(subject=>'<button class="chip" data-filter="'+esc(subject)+'" aria-pressed="false">'+esc(subject)+'</button>').join("");
  render();progressSummary();renderSubjectLibrary();
