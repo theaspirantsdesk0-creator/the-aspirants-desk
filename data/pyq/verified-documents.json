@@ -568,6 +568,23 @@
         "verified_at": "2026-12-14",
         "method": "Official PDF opened; confirmed CSE Mains 2025, Public Administration Paper II, code SLPM-B-PBD, question/subpart text and marks."
       }
+    },
+    {
+      "id": "cse-mains-2025-psir-paper-ii",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Political Science and International Relations",
+      "paper": "Paper II",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Political Science and International Relations Paper II",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/political-science-and-international-relation-paper-ii-1.pdf",
+      "source": "UPSC official PDF",
+      "verification": {
+        "verified_at": "2026-12-14",
+        "method": "Opened official UPSC-hosted PDF; first page confirms CSE Mains 2025, Political Science and International Relations Paper II, code SLPM-B-POL, and the eight-page paper."
+      }
     }
   ]
 }
