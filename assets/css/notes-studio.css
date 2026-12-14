@@ -42,3 +42,17 @@
 #notesStudio .ns-optional-folder{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem;padding:.8rem;border:1px solid var(--line);border-radius:11px;background:var(--surface-alt);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
 #notesStudio .ns-optional-folder:hover{border-color:var(--accent)}
 #notesStudio .ns-optional-folder small{color:var(--muted)}
+
+/* Source-linked daily learning feed. */
+#notesStudio .ns-daily-learning{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:15px;background:var(--surface-alt)}
+#notesStudio .ns-daily-toolbar{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap;margin:.7rem 0}
+#notesStudio .ns-daily-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:.7rem}
+#notesStudio .ns-daily-card{min-width:0;padding:1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+#notesStudio .ns-daily-card h4{margin:.55rem 0;font-size:1rem;line-height:1.4}
+#notesStudio .ns-daily-card p{margin:.45rem 0;line-height:1.55}
+#notesStudio .ns-daily-meta{display:flex;gap:.4rem;flex-wrap:wrap;color:var(--muted);font-size:.76rem}
+#notesStudio .ns-daily-meta span{padding:.15rem .4rem;border:1px solid var(--line);border-radius:999px}
+#notesStudio .ns-daily-angle{padding:.55rem .65rem;border-left:3px solid var(--accent);background:var(--surface-alt);font-size:.9rem}
+#notesStudio .ns-daily-card a{display:inline-block;margin-top:.35rem;font-weight:650}
+#notesStudio .ns-daily-disclaimer{margin-top:.8rem;color:var(--muted);font-size:.8rem;line-height:1.5}
+@media(max-width:520px){#notesStudio .ns-daily-learning{padding:.75rem}#notesStudio .ns-daily-card{padding:.8rem}}
