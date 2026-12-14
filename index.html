@@ -4828,14 +4828,19 @@ Only publish after verifying every question, key and source.</p>
   }
 
   /* Self-test: fill-in-the-blank from the chapter */
-  let POOL = null;
+  let POOL = null, POOL_EXAM = "";
   const kind = (x) => (/^Article/.test(x) ? "a" : /^\d/.test(x) ? "y" : "w");
   const termRe = /Article \d+[A-Z]?|\b1[5-9]\d\d\b|\b20[0-2]\d\b|\b[A-Z][a-z][a-zA-Z-]{3,}(?: [A-Z][a-zA-Z-]+)*/g;
   function pool() {
-    if (POOL) return POOL;
+    if (POOL && POOL_EXAM === selectedExam) return POOL;
     const p = { a: new Set(), y: new Set(), w: new Set() };
-    Object.values(T.NOTES).forEach((ch) => ch.forEach((n) => (n[1].match(termRe) || []).forEach((x) => p[kind(x)].add(x))));
+    subjects().forEach((subject) => chapters(subject).forEach((n) => {
+      if (Array.isArray(n) && typeof n[1] === "string") {
+        (n[1].match(termRe) || []).forEach((x) => p[kind(x)].add(x));
+      }
+    }));
     POOL = { a: [...p.a], y: [...p.y], w: [...p.w] };
+    POOL_EXAM = selectedExam;
     return POOL;
   }
   let SQ = [];
