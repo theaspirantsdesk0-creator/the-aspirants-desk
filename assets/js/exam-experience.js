@@ -246,6 +246,9 @@
       const links=[...folder.querySelectorAll(".nav-link")];
       folder.hidden=links.length>0&&links.every(link=>link.hidden);
     });
+    const aiNav=$("#sidebar .nav-link[data-nav='anbuu']");
+    const aiFolder=aiNav&&aiNav.closest(".nav-folder");
+    if(aiFolder)aiFolder.open=true;
     const roadmap=$("upsc-2027");if(roadmap)roadmap.hidden=!isUpsc;
     const mains=$("mains");if(mains)mains.hidden=!isUpsc;
     const concept=$("concept-map");if(concept)concept.hidden=!isUpsc;
