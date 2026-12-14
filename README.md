@@ -66,6 +66,23 @@ The exam workspace controller is loaded by the published page. It creates groupe
 
 The interface uses a warm-paper, forest-green and muted-brass reading palette, with original educational illustrations. Owner notification publishing supports every listed exam, detailed multiline update notes and an optional official source URL. See `docs/PROJECT-STRUCTURE.md` for folder responsibilities and exam-scoping rules.
 
+## Exam-specific curriculum packs (14 December 2026)
+
+The technical-exam expansion adds dedicated, syllabus-organised beginner lesson folders for six tracks instead of reusing generic UPSC chapters:
+
+- GATE Civil: 5 folders / 20 lessons, aligned to the GATE 2027 Civil Engineering syllabus.
+- ESE Civil: 4 folders / 16 lessons, aligned to the UPSC Engineering Services Examination 2027 notice and Civil paper structure.
+- SSC JE Civil: 3 folders / 13 lessons, separated into Paper I foundations and Civil technical areas.
+- RRB NTPC: 3 folders / 12 lessons, based on the RRB NTPC Undergraduate CEN 07/2025 subject areas.
+- RRB JE Civil: 3 folders / 12 lessons, based on the RRB JE CEN 05/2025 Civil & Allied Engineering syllabus.
+- UGC NET Paper 1: 5 folders / 20 lessons covering all ten Paper I units.
+
+Each folder has its own subject key and official source link. The app adds these packs to the Notes and Notes Studio engines only after the exam-specific curriculum registry loads. The selector uses the exact folder names for the selected exam; unsupported exam tracks do not fall back to UPSC chapters or question banks.
+
+These are beginner learning notes, not official question papers or answer keys. No new MCQs were promoted to published status as part of this update. New practice questions must continue through the source, distractor, explanation and human-review workflow in `data/questions/README.md`. The RRB NTPC pack is explicitly based on the Undergraduate CEN 07/2025; do not assume its exam stages or post requirements apply to a Graduate-level CEN.
+
+See `assets/js/exam-curricula/README.md` for the pack format and maintenance rules.
+
 ## Current deployment notes (14 December 2026)
 
 The current production project has the following deployed Edge Functions:
@@ -95,7 +112,7 @@ The deployed reminder functions and scheduled job exist, but the live `public.pu
 - The AI Mains evaluator derives the final practice mark from its five rubric scores (each out of four), then scales that total to the requested question marks. Feedback remains formative and is not an official UPSC score.
 - The authentication listener in `index.html` schedules learner-data refresh outside the synchronous Supabase auth callback to avoid refresh-lock deadlocks.
 - Sign-in and sign-up preserve the exact password entered (including intentional leading/trailing spaces). Sign-out is scoped to the current browser/device so it does not unexpectedly log the learner out elsewhere. If local session removal fails, the signed-in state is retained; a remote revocation warning is logged when the local session has already been cleared.
-- The current service-worker cache version is `desk-v88-exam-workspace-scope-and-reader-theme`.
+- The current service-worker cache version is `desk-v89-exam-specific-curriculum-packs`.
 - The browser subscribes from the Dashboard's **Daily study reminder** card after a learner signs in and grants browser notification permission.
 - Each browser/device needs its own subscription. Reminders are sent at the selected local time and are skipped when the account has saved study activity that day.
 - The VAPID private key and cron secret must remain in Supabase Edge Function secrets. Never commit them.
@@ -131,4 +148,4 @@ The official PYQ view now merges the static verified archive with live Supabase 
 
 Current database audit (14 December 2026): **319 published, source-verified non-verbatim topic references** in `public.pyq_questions`, matching the 319 static archive records. The 2,575-row paper inventory tracks source coverage separately: 33 verified official PDFs, 76 source-found links and 2,466 unchecked records. Question-level references do not imply that complete official paper text or answer keys have been imported. No generated or coaching questions are promoted as official UPSC PYQs.
 
-The PYQ UI and publication rules are checked by the project quality workflow. Current service-worker version: `desk-v88-exam-workspace-scope-and-reader-theme`.
+The PYQ UI and publication rules are checked by the project quality workflow. Current service-worker version: `desk-v89-exam-specific-curriculum-packs`.

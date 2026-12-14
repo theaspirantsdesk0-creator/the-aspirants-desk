@@ -128,17 +128,16 @@ try {
     { exam: 'TNPSC Group 2 / 2A', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration', 'General Awareness', 'General Science & Physics'] },
     { exam: 'TNPSC Group 4', subjects: ['Tamil Nadu History & Culture', 'General Tamil', 'Tamil Nadu Economy & Administration', 'General Awareness', 'General Science & Physics'] },
     { exam: 'SSC CHSL', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness', 'General Science & Physics'] },
-    { exam: 'SSC JE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Intelligence & Reasoning', 'General Science & Physics'] },
-    { exam: 'RRB NTPC', subjects: ['Quantitative Aptitude', 'General Intelligence & Reasoning', 'English Language', 'General Awareness', 'General Science & Physics'] },
-    { exam: 'RRB JE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Intelligence & Reasoning', 'General Science & Physics'] },
+    { exam: 'SSC JE Civil', exact: true, sourceRequired: true, subjects: ['SSC JE Civil · General Engineering Civil & Structural', 'SSC JE Civil · General Intelligence & Reasoning', 'SSC JE Civil · General Awareness & Science'] },
+    { exam: 'RRB NTPC', exact: true, sourceRequired: true, subjects: ['RRB NTPC · Mathematics', 'RRB NTPC · General Intelligence & Reasoning', 'RRB NTPC · General Awareness & General Science'] },
+    { exam: 'RRB JE Civil', exact: true, sourceRequired: true, subjects: ['RRB JE Civil · CBT 1 Foundations', 'RRB JE Civil · Civil & Allied Engineering I', 'RRB JE Civil · Civil & Allied Engineering II'] },
     { exam: 'Banking Clerk', subjects: ['Quantitative Aptitude', 'Reasoning Ability', 'English Language', 'Banking Awareness', 'Financial & Economic Awareness', 'Computer Aptitude'] },
-    { exam: 'GATE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'Quantitative Aptitude'] },
-    { exam: 'ESE Civil', subjects: ['Engineering Mathematics', 'Civil Engineering Fundamentals', 'General Awareness'] },
+    { exam: 'GATE Civil', exact: true, sourceRequired: true, subjects: ['GATE Civil · Mathematics & General Aptitude', 'GATE Civil · Structural & Materials', 'GATE Civil · Geotechnical & Geomatics', 'GATE Civil · Water & Environmental', 'GATE Civil · Transportation & Construction Management'] },
+    { exam: 'ESE Civil', exact: true, sourceRequired: true, subjects: ['ESE Civil · General Studies & Engineering Aptitude', 'ESE Civil · Civil Prelims Paper II', 'ESE Civil · Civil Mains Paper I', 'ESE Civil · Civil Mains Paper II'] },
     { exam: 'NDA', subjects: ['Quantitative Aptitude', 'English Language', 'General Awareness', 'General Science & Physics'] },
     { exam: 'CDS', subjects: ['Quantitative Aptitude', 'English Language', 'General Awareness', 'General Science & Physics'] },
-    { exam: 'UGC NET Paper 1', subjects: ['Teaching & Research Aptitude', 'English Language', 'General Awareness'] },
-  ];
-  const examPackAudit = [];
+    { exam: 'UGC NET Paper 1', exact: true, sourceRequired: true, subjects: ['UGC NET Paper 1 · Teaching & Research Foundations', 'UGC NET Paper 1 · Communication & Comprehension', 'UGC NET Paper 1 · Mathematical & Logical Reasoning', 'UGC NET Paper 1 · Data, ICT & Digital Literacy', 'UGC NET Paper 1 · People, Environment & Higher Education'] },
+  ];  const examPackAudit = [];
   for (const expected of examPackExpectations) {
     await page.selectOption('#globalExamSelector', expected.exam);
     await page.waitForFunction((exam) =>
@@ -154,11 +153,13 @@ try {
         packLoaded: Boolean(window.TAD?.OTHER_EXAM_CONTENT_META),
         countdownText: document.getElementById('kpiDays')?.textContent?.trim() || '',
         missingFolders: subjects.filter(subject => !folders.includes(subject)),
+        selectedSubjects: window.TAD_GET_EXAM_SUBJECTS?.() || [],
+        curriculumSourceUrl: window.TAD?.EXAM_CURRICULA?.[document.getElementById('globalExamSelector')?.value || '']?.sourceUrl || '',
+        curriculumFolderCount: window.TAD?.EXAM_CURRICULA?.[document.getElementById('globalExamSelector')?.value || '']?.subjects?.length || 0,
         weakLessonData: subjects.filter(subject => !Array.isArray(notes[subject]) || notes[subject].length < 4 ||
           notes[subject].some(row => !Array.isArray(row) || row.length !== 2 || String(row[1] || '').length < 100)),
         declaredCounts: Object.fromEntries(subjects.map(subject => [subject, pack[subject] || 0])),
         selectedExam: document.getElementById('globalExamSelector')?.value || '',
-        selectedSubjects: window.TAD_GET_EXAM_SUBJECTS?.() || [],
         expectedChapterCount: (window.TAD_GET_EXAM_SUBJECTS?.() || []).reduce((sum, subject) =>
           sum + (Array.isArray(notes[subject]) ? notes[subject].length : 0), 0),
         chapterCounter: document.getElementById('kpiRead')?.textContent || '',
@@ -175,6 +176,10 @@ try {
     if (!audit.packLoaded) failures.push('packLoaded');
     if (!expectedUpsc && audit.countdownText !== 'Check notice') failures.push('countdownText');
     if (audit.missingFolders.length) failures.push('missingFolders');
+    if (expected.exact && (audit.selectedSubjects.length !== expected.subjects.length ||
+        expected.subjects.some(subject => !audit.selectedSubjects.includes(subject)))) failures.push('exactSubjectScope');
+    if (expected.sourceRequired && (!/^https:\/\//.test(audit.curriculumSourceUrl) ||
+        audit.curriculumFolderCount !== expected.subjects.length)) failures.push('curriculumSourceMetadata');
     if (audit.weakLessonData.length) failures.push('weakLessonData');
     if (Object.values(audit.declaredCounts).some(count => count < 4)) failures.push('declaredCounts');
     if (audit.selectedExam !== expected.exam) failures.push('selectedExam');
