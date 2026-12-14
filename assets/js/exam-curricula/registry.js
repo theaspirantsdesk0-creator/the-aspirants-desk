@@ -21,6 +21,10 @@
       desk.REFS[subject]=(pack.sourceLabel||"Official syllabus")+" — "+pack.sourceUrl;
     });
     desk.EXAM_CURRICULA[pack.exam]={sourceLabel:pack.sourceLabel||"Official syllabus",sourceUrl:pack.sourceUrl,updated:pack.updated||"2026-12-14",subjects:subjectNames};
-    if(desk.OTHER_EXAM_CONTENT_META&&desk.OTHER_EXAM_CONTENT_META.tracks)desk.OTHER_EXAM_CONTENT_META.tracks[pack.exam]=subjectNames;
+    if(desk.OTHER_EXAM_CONTENT_META){
+      desk.OTHER_EXAM_CONTENT_META.tracks=desk.OTHER_EXAM_CONTENT_META.tracks||{};
+      desk.OTHER_EXAM_CONTENT_META.subjects=Object.fromEntries(Object.entries(desk.NOTES).map(([name,lessons])=>[name,Array.isArray(lessons)?lessons.length:0]));
+      desk.OTHER_EXAM_CONTENT_META.tracks[pack.exam]=subjectNames;
+    }
   };
 })();
