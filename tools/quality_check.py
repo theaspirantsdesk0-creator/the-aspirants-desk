@@ -1117,6 +1117,7 @@ def main() -> int:
         check(".ns-subject-grid" in subject_css and ".ns-subject-progress" in subject_css,
               "Subject learning library must have responsive cards and progress styling")
 
+    smoke_path = ROOT / "tools" / "live_smoke.mjs"
     # Bilingual glossary and subject revision workflow must stay exam-scoped.
     if notes_js_path.is_file():
         check("const SUBJECT_GLOSSARY_TERMS=" in notes_js and "function subjectGlossary(subject)" in notes_js,
