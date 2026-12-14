@@ -1095,9 +1095,9 @@ try {
   }, optionalCatalogue);
   if (optionalCatalogueAudit.missingSelectorSubjects.length ||
       optionalCatalogueAudit.malformed.length ||
-      optionalCatalogueAudit.totalUnits < 109 ||
-      optionalCatalogueAudit.totalMcqs < 620 ||
-      !['History', 'Geography', 'Economics', 'Philosophy'].every(subject =>
+      optionalCatalogueAudit.totalUnits < 113 ||
+      optionalCatalogueAudit.totalMcqs < 640 ||
+      !['Agriculture', 'History', 'Geography', 'Economics', 'Philosophy', 'Psychology'].every(subject =>
         optionalCatalogueAudit.populated.some(item => item.subject === subject && item.units > 0))) {
     throw new Error('Optional-subject content regression: ' + JSON.stringify(optionalCatalogueAudit));
   }
