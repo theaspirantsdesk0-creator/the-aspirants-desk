@@ -14848,5 +14848,525 @@
         }
       ]
     }
+  ],
+  "history": [
+    {
+      "paper": "I",
+      "unit": "Sources and methods for reconstructing early Indian history",
+      "topics": [
+        "Archaeological, literary, epigraphic and numismatic sources",
+        "Dating, chronology, historical interpretation and limitations of evidence",
+        "Regional variation and interdisciplinary methods"
+      ],
+      "notes": [
+        "Archaeological evidence includes settlements, tools, pottery, monuments, burials and environmental remains. It is especially useful where written records are absent or limited.",
+        "Inscriptions can record grants, political claims, religious donations and administrative practices. Their language, script, material and findspot help establish context.",
+        "No source is neutral or complete. A royal inscription may emphasise a ruler's achievements; an archaeological object may have several possible interpretations."
+      ],
+      "lesson": {
+        "objective": "Understand how historians combine different kinds of evidence to reconstruct the past.",
+        "sections": [
+          {
+            "heading": "Kinds of historical evidence",
+            "explanation": [
+              "Archaeological evidence includes settlements, tools, pottery, monuments, burials and environmental remains. It is especially useful where written records are absent or limited.",
+              "Literary sources include religious, secular, courtly and regional texts. They must be read with attention to authorship, purpose, audience, genre and the period in which they were composed."
+            ],
+            "example": "A study of an ancient city can combine excavated structures, pottery sequences, inscriptions and references in texts."
+          },
+          {
+            "heading": "Inscriptions, coins and chronology",
+            "explanation": [
+              "Inscriptions can record grants, political claims, religious donations and administrative practices. Their language, script, material and findspot help establish context.",
+              "Coins provide evidence about authority, economy, trade, iconography and political relationships. They rarely explain a whole economy by themselves.",
+              "Chronology is built by comparing dated records, stratigraphy, palaeography, coin sequences and scientific dating where appropriate."
+            ]
+          },
+          {
+            "heading": "Interpretation and limitations",
+            "explanation": [
+              "No source is neutral or complete. A royal inscription may emphasise a ruler's achievements; an archaeological object may have several possible interpretations.",
+              "Historical arguments become stronger when independent kinds of evidence converge and when uncertainty is stated clearly. Regional differences should not be forced into one uniform narrative."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Epigraphy",
+            "meaning": "The study of inscriptions."
+          },
+          {
+            "term": "Numismatics",
+            "meaning": "The study of coins."
+          },
+          {
+            "term": "Stratigraphy",
+            "meaning": "The study of layered deposits and their sequence."
+          },
+          {
+            "term": "Palaeography",
+            "meaning": "The study of ancient writing and scripts."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "D. D. Kosambi",
+            "idea": "Promoted an interdisciplinary approach combining material evidence, texts and social-economic analysis."
+          },
+          {
+            "scholar": "R. S. Sharma",
+            "idea": "Used textual and material evidence to examine social and economic change in early India."
+          }
+        ],
+        "answerPractice": "Explain why archaeological, literary and epigraphic sources should be used together when reconstructing early Indian history.",
+        "revisionPrompt": "Make a three-column chart of archaeological, literary and epigraphic evidence; note one strength and one limitation of each."
+      },
+      "test": [
+        {
+          "q": "Epigraphy is primarily concerned with:",
+          "o": [
+            "Coins",
+            "Inscriptions",
+            "Oral traditions only",
+            "Climate records"
+          ],
+          "a": 1,
+          "w": "Epigraphy is the study and interpretation of inscriptions."
+        },
+        {
+          "q": "Which source is especially useful for studying monetary circulation?",
+          "o": [
+            "Coins",
+            "Temple plans alone",
+            "Modern novels",
+            "Oral proverbs alone"
+          ],
+          "a": 0,
+          "w": "Coins can provide evidence about denominations, issuing authorities, circulation and economic connections."
+        },
+        {
+          "q": "Stratigraphy helps archaeologists understand:",
+          "o": [
+            "The sequence of deposits and associated remains",
+            "The exact thoughts of ancient rulers",
+            "Modern electoral boundaries",
+            "Only literary authorship"
+          ],
+          "a": 0,
+          "w": "Stratigraphic relationships help establish relative sequences of layers and finds."
+        },
+        {
+          "q": "A royal inscription should be read critically because it may:",
+          "o": [
+            "Be shaped by political purpose and claims",
+            "Always provide a complete census",
+            "Contain no information about authority",
+            "Be identical to a private diary"
+          ],
+          "a": 0,
+          "w": "Inscriptions can be valuable evidence while also reflecting the purpose and perspective of their sponsors."
+        },
+        {
+          "q": "A strong historical reconstruction generally relies on:",
+          "o": [
+            "One isolated source only",
+            "Converging evidence assessed in context",
+            "Assumptions without evidence",
+            "Treating every text as literal"
+          ],
+          "a": 1,
+          "w": "Comparing independent evidence types helps test interpretations and expose uncertainty."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "State formation, society and economy in ancient India",
+      "topics": [
+        "Early states, mahajanapadas and the rise of Magadha",
+        "Mauryan polity, administration and Ashoka",
+        "Post-Mauryan political formations and regional networks",
+        "Social structures, agrarian expansion, trade and urbanisation"
+      ],
+      "notes": [
+        "The growth of territorial states involved changes in agriculture, settlement, taxation, warfare and political institutions. The mahajanapadas represent varied forms of political organisation.",
+        "The Mauryan Empire developed a large imperial structure, but the degree of direct control likely varied across regions. Textual prescriptions should not automatically be treated as descriptions of uniform practice.",
+        "Agrarian expansion, craft production, trade routes, coin use and urban centres changed at different rates across regions."
+      ],
+      "lesson": {
+        "objective": "Trace broad patterns of political change and social-economic life in ancient India without treating the period as uniform.",
+        "sections": [
+          {
+            "heading": "From early states to empires",
+            "explanation": [
+              "The growth of territorial states involved changes in agriculture, settlement, taxation, warfare and political institutions. The mahajanapadas represent varied forms of political organisation.",
+              "Magadha's rise is often discussed in relation to its location, access to resources, routes, agriculture and political leadership; no single factor explains its expansion."
+            ],
+            "example": "Compare the geographical and economic conditions of the middle Gangetic region with other early historic regions."
+          },
+          {
+            "heading": "Mauryan rule and Ashoka",
+            "explanation": [
+              "The Mauryan Empire developed a large imperial structure, but the degree of direct control likely varied across regions. Textual prescriptions should not automatically be treated as descriptions of uniform practice.",
+              "Ashoka's inscriptions communicate dhamma, ethical concerns and royal messages to different audiences. They are important evidence for kingship, communication and imperial ideology."
+            ]
+          },
+          {
+            "heading": "Society, production and exchange",
+            "explanation": [
+              "Agrarian expansion, craft production, trade routes, coin use and urban centres changed at different rates across regions.",
+              "Social categories and institutions evolved over time. Historians examine texts, inscriptions, settlement evidence and material culture to understand these changes and their uneven effects."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Mahajanapada",
+            "meaning": "One of the major territorial states of early historic northern India."
+          },
+          {
+            "term": "Dhamma",
+            "meaning": "The ethical and social principles communicated in Ashoka's edicts."
+          },
+          {
+            "term": "Urbanisation",
+            "meaning": "The growth and increasing complexity of towns and cities."
+          },
+          {
+            "term": "Agrarian expansion",
+            "meaning": "The extension or intensification of cultivation and settled agricultural production."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Romila Thapar",
+            "idea": "Analysed early Indian political formations, social change and the use of inscriptions and texts."
+          },
+          {
+            "scholar": "D. D. Kosambi",
+            "idea": "Connected political and cultural developments with material conditions and modes of production."
+          }
+        ],
+        "answerPractice": "Assess the factors behind the rise of Magadha and explain why regional context matters in studying early state formation.",
+        "revisionPrompt": "Draw a timeline from the mahajanapadas to the Mauryas and add two social-economic changes alongside political events."
+      },
+      "test": [
+        {
+          "q": "The mahajanapadas are associated with:",
+          "o": [
+            "Early historic territorial states",
+            "Only the Mughal period",
+            "European colonial provinces",
+            "The post-independence republic"
+          ],
+          "a": 0,
+          "w": "The mahajanapadas were major territorial polities in early historic northern India."
+        },
+        {
+          "q": "Ashoka's edicts are especially valuable because they:",
+          "o": [
+            "Provide direct evidence of royal communication and dhamma",
+            "Describe every village in the empire",
+            "Are all private letters",
+            "Contain modern census tables"
+          ],
+          "a": 0,
+          "w": "The edicts are primary epigraphic evidence for royal messages, ethical policy and imperial communication."
+        },
+        {
+          "q": "Which approach is strongest when studying the Mauryan Empire?",
+          "o": [
+            "Assume every region was governed identically",
+            "Compare inscriptions, texts and archaeological evidence",
+            "Use only later legends",
+            "Ignore regional variation"
+          ],
+          "a": 1,
+          "w": "Multiple sources and regional analysis help avoid assuming uniform imperial control."
+        },
+        {
+          "q": "Agrarian expansion can influence state formation by:",
+          "o": [
+            "Supporting surplus, taxation and settled institutions",
+            "Removing the need for administration",
+            "Ending all trade",
+            "Making geography irrelevant"
+          ],
+          "a": 0,
+          "w": "Agricultural production and surplus can support taxation, political institutions and larger settlements."
+        },
+        {
+          "q": "Coins can help historians investigate:",
+          "o": [
+            "Exchange, authority and political symbolism",
+            "Only rainfall patterns",
+            "The complete beliefs of every household",
+            "Exact population totals"
+          ],
+          "a": 0,
+          "w": "Coin evidence can illuminate exchange, issuing authority and political imagery, but requires contextual interpretation."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Colonial expansion and the transformation of Indian economy and society",
+      "topics": [
+        "Expansion of Company rule and changing political authority",
+        "Land revenue systems and agrarian relations",
+        "Commercialisation, industry, transport and colonial economic policy",
+        "Social and educational change under colonial rule"
+      ],
+      "notes": [
+        "Company rule expanded through warfare, diplomacy, alliances and administrative arrangements. The process differed across regions and involved Indian rulers, financiers, soldiers and intermediaries.",
+        "The Permanent Settlement, ryotwari and mahalwari systems organised revenue claims differently. Their implementation varied and interacted with local landholding, ecology, credit and customary rights.",
+        "Colonial economic policy connected Indian production more closely to imperial markets and altered patterns of trade, taxation and investment."
+      ],
+      "lesson": {
+        "objective": "Explain how colonial power reshaped political authority, agrarian relations and economic structures in India.",
+        "sections": [
+          {
+            "heading": "Expansion of colonial power",
+            "explanation": [
+              "Company rule expanded through warfare, diplomacy, alliances and administrative arrangements. The process differed across regions and involved Indian rulers, financiers, soldiers and intermediaries.",
+              "Colonial authority was not simply imposed on a passive society; local negotiations, resistance and collaboration shaped how it operated."
+            ]
+          },
+          {
+            "heading": "Revenue and rural society",
+            "explanation": [
+              "The Permanent Settlement, ryotwari and mahalwari systems organised revenue claims differently. Their implementation varied and interacted with local landholding, ecology, credit and customary rights.",
+              "Revenue pressure, indebtedness and market dependence could alter rural relationships, but effects differed by region and period."
+            ],
+            "example": "Compare how a zamindari arrangement and a ryotwari arrangement defined the relationship between cultivators and the state."
+          },
+          {
+            "heading": "Economic and social change",
+            "explanation": [
+              "Colonial economic policy connected Indian production more closely to imperial markets and altered patterns of trade, taxation and investment.",
+              "Railways, ports, telegraphs and modern industries changed mobility and markets, while their benefits and costs were unevenly distributed.",
+              "Education, print, reform movements and new public institutions contributed to social debate, political associations and changing forms of identity."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Commercialisation of agriculture",
+            "meaning": "Increasing production and sale of crops for markets rather than only local subsistence."
+          },
+          {
+            "term": "Permanent Settlement",
+            "meaning": "A revenue arrangement introduced in parts of eastern India that fixed the state demand from zamindars."
+          },
+          {
+            "term": "Deindustrialisation",
+            "meaning": "A debated process referring to decline or transformation of some traditional manufacturing sectors under colonial conditions."
+          },
+          {
+            "term": "Drain of wealth",
+            "meaning": "The transfer of resources from India without an equivalent economic return, as argued by early nationalists."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Dadabhai Naoroji",
+            "idea": "Developed the drain theory to critique the economic transfer of wealth under colonial rule."
+          },
+          {
+            "scholar": "R. C. Dutt",
+            "idea": "Critiqued colonial economic policies and their effects on Indian agriculture and industry."
+          }
+        ],
+        "answerPractice": "Discuss the effects of colonial land revenue arrangements on agrarian relations, noting regional differences.",
+        "revisionPrompt": "Prepare a comparison table of Permanent Settlement, ryotwari and mahalwari: settlement unit, intermediary role and broad implications."
+      },
+      "test": [
+        {
+          "q": "The Permanent Settlement was introduced in:",
+          "o": [
+            "Bengal and parts of eastern India",
+            "All princely states uniformly",
+            "Punjab after 1947",
+            "The Deccan under the Ryotwari system"
+          ],
+          "a": 0,
+          "w": "The Permanent Settlement was introduced in Bengal and adjoining areas in the late eighteenth century."
+        },
+        {
+          "q": "The drain theory is associated with:",
+          "o": [
+            "Dadabhai Naoroji",
+            "Lord Curzon",
+            "Warren Hastings",
+            "Robert Clive"
+          ],
+          "a": 0,
+          "w": "Dadabhai Naoroji systematically argued that wealth was transferred from India without adequate return."
+        },
+        {
+          "q": "Ryotwari revenue settlement was characterised by settlement primarily with:",
+          "o": [
+            "Cultivators or ryots",
+            "Only village councils",
+            "European factory owners",
+            "Urban municipalities"
+          ],
+          "a": 0,
+          "w": "Ryotwari arrangements generally made the revenue settlement directly with individual cultivators, though practice varied."
+        },
+        {
+          "q": "A careful account of colonial economic change should:",
+          "o": [
+            "Treat every region as identical",
+            "Examine regional variation and multiple forms of evidence",
+            "Ignore Indian intermediaries",
+            "Assume infrastructure benefited all groups equally"
+          ],
+          "a": 1,
+          "w": "Colonial economic effects varied by region, class, occupation and access to markets."
+        },
+        {
+          "q": "Railways under colonial rule:",
+          "o": [
+            "Had economic and strategic purposes and uneven social effects",
+            "Were built only for village recreation",
+            "Had no connection with trade",
+            "Immediately removed regional inequality"
+          ],
+          "a": 0,
+          "w": "Railways served commercial, administrative and strategic purposes; their effects were complex and uneven."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Indian nationalism, mass politics and the making of independence",
+      "topics": [
+        "Formation of political associations and the Indian National Congress",
+        "Moderate and assertive nationalist phases",
+        "Gandhian mass movements and other strands of resistance",
+        "Revolutionary, socialist, peasant, worker and regional participation",
+        "Constitutional negotiations, partition and independence"
+      ],
+      "notes": [
+        "Political associations and the Indian National Congress created forums for articulating grievances, debating constitutional reform and developing an all-India political language.",
+        "The Swadeshi movement, Gandhian campaigns and other mobilisations widened political participation, though groups joined for different reasons and with varying priorities.",
+        "Constitutional negotiations, political competition, wartime developments and mass mobilisation all shaped the final transfer of power."
+      ],
+      "lesson": {
+        "objective": "Analyse the development of Indian nationalism as a broad, diverse and changing political movement.",
+        "sections": [
+          {
+            "heading": "Early organised nationalism",
+            "explanation": [
+              "Political associations and the Indian National Congress created forums for articulating grievances, debating constitutional reform and developing an all-India political language.",
+              "Early nationalist methods included petitions, public meetings, journalism and economic critique. These methods helped build political networks even where their reach remained limited."
+            ]
+          },
+          {
+            "heading": "Mass politics and diverse participation",
+            "explanation": [
+              "The Swadeshi movement, Gandhian campaigns and other mobilisations widened political participation, though groups joined for different reasons and with varying priorities.",
+              "Peasants, workers, women, students, business groups, tribal communities and regional organisations contributed in distinct ways. Their participation should not be reduced to a single leadership narrative."
+            ],
+            "example": "A local study of a national movement can examine how national slogans interacted with local land, labour or community concerns."
+          },
+          {
+            "heading": "Negotiations and independence",
+            "explanation": [
+              "Constitutional negotiations, political competition, wartime developments and mass mobilisation all shaped the final transfer of power.",
+              "Partition and independence involved distinct regional experiences, displacement and competing political visions. A balanced answer should distinguish the long-term growth of nationalism from the immediate circumstances of 1947."
+            ]
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Swadeshi",
+            "meaning": "A movement encouraging indigenous goods and institutions and opposing colonial economic control."
+          },
+          {
+            "term": "Satyagraha",
+            "meaning": "A method of non-violent resistance grounded in truth and moral force."
+          },
+          {
+            "term": "Mass nationalism",
+            "meaning": "Political mobilisation that extends beyond a narrow group of elite political actors."
+          },
+          {
+            "term": "Constitutionalism",
+            "meaning": "The pursuit or organisation of political authority through constitutional rules and institutions."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Bipan Chandra",
+            "idea": "Analysed the growth of modern Indian nationalism and the social forces shaping the freedom struggle."
+          },
+          {
+            "scholar": "Sekhar Bandyopadhyay",
+            "idea": "Examined colonial and postcolonial Indian history with attention to social and regional complexity."
+          }
+        ],
+        "answerPractice": "Evaluate how mass mobilisation changed the character of Indian nationalism during the twentieth century.",
+        "revisionPrompt": "Create a timeline of major nationalist phases and add one example of participation by a group beyond national political leadership."
+      },
+      "test": [
+        {
+          "q": "The Indian National Congress was founded in:",
+          "o": [
+            "1885",
+            "1905",
+            "1919",
+            "1935"
+          ],
+          "a": 0,
+          "w": "The Indian National Congress was founded in 1885."
+        },
+        {
+          "q": "The Swadeshi movement is closely associated with opposition to:",
+          "o": [
+            "The 1905 partition of Bengal",
+            "The Simon Commission alone",
+            "The Cabinet Mission",
+            "The Rowlatt Act alone"
+          ],
+          "a": 0,
+          "w": "The Swadeshi movement gained momentum in opposition to the 1905 partition of Bengal."
+        },
+        {
+          "q": "Satyagraha is most closely associated with:",
+          "o": [
+            "Non-violent resistance",
+            "Armed conquest",
+            "Colonial revenue collection",
+            "Separate electorates"
+          ],
+          "a": 0,
+          "w": "Satyagraha emphasises truth and non-violent resistance."
+        },
+        {
+          "q": "A broad history of the freedom struggle should include:",
+          "o": [
+            "Only prominent national leaders",
+            "Regional movements and diverse social participants",
+            "Only constitutional laws",
+            "Only events in the capital"
+          ],
+          "a": 1,
+          "w": "Nationalism developed through regional experiences and participation by many social groups."
+        },
+        {
+          "q": "The transfer of power in 1947 was accompanied by:",
+          "o": [
+            "Partition and large-scale displacement",
+            "The end of all social conflict",
+            "A uniform experience across all regions",
+            "The immediate creation of a single linguistic state"
+          ],
+          "a": 0,
+          "w": "Independence and Partition were closely linked and had profound, uneven regional consequences."
+        }
+      ]
+    }
   ]
 }
