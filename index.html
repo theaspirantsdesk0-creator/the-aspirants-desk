@@ -1481,12 +1481,16 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
         <div class="pyq-tracker-pagination"><span id="pyqTrackerPageInfo" aria-live="polite">—</span><div><button type="button" id="pyqTrackerPrev" class="btn secondary" disabled>Previous</button><button type="button" id="pyqTrackerNext" class="btn secondary" disabled>Next</button></div></div>
         <p class="muted pyq-tracker-note">This is a paper-level work tracker, not a claim that every listed paper has been found or published. Use the verified document catalogue below for confirmed official PDFs.</p>
       </section>
+      <div class="card" style="margin:.8rem 0;border-left:4px solid var(--accent)">
+        <h3 style="margin-top:0">How to read this PYQ archive</h3>
+        <p class="muted">Entries currently shown here are source-verified <strong>topic references</strong>, not verbatim reproductions of the original UPSC questions. Open the linked official PDF to read the exact question. The paper tracker above records document status separately; a verified PDF does not mean every question from that paper has been added here. Original practice questions are kept in the separate practice bank and are not official PYQs.</p>
+      </div>
       <div class="form-grid" style="margin:.8rem 0">
         <div><label for="officialPyqYear">Year</label><select id="officialPyqYear"><option value="ALL">All published years</option></select></div>
         <div><label for="officialPyqStage">Stage</label><select id="officialPyqStage"><option value="ALL">All stages</option><option value="Prelims">Prelims</option><option value="Mains">Mains</option></select></div>
         <div><label for="officialPyqPaper">Paper</label><select id="officialPyqPaper"><option value="ALL">All papers</option></select></div>
         <div><label for="officialPyqSubject">Optional subject</label><select id="officialPyqSubject"><option value="ALL">All subjects</option></select></div>
-        <div class="form-full"><label for="officialPyqSearch">Search verified questions</label><input id="officialPyqSearch" type="search" placeholder="Search within published official PYQs"></div>
+        <div class="form-full"><label for="officialPyqSearch">Search verified questions</label><input id="officialPyqSearch" type="search" placeholder="Search published topic references"></div>
       </div>
       <div id="officialPyqContainer" aria-live="polite"><p class="muted">Loading verified official PYQs…</p></div>
       <hr style="border:0;border-top:1px solid var(--line);margin:1.2rem 0">
