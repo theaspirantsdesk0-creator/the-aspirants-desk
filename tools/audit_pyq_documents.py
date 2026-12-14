@@ -86,9 +86,77 @@ def audit_documents(documents: object, source_manifest: object) -> dict:
     }
 
 
+
+def build_inventory_coverage(inventory: object) -> dict:
+    """Summarise every planned paper row by year and status without inferring availability."""
+    rows = inventory.get("documents", []) if isinstance(inventory, dict) else []
+    statuses = ("verified", "source_found", "not_checked", "published")
+    years = range(2001, 2026)
+    yearly = []
+    overall = Counter()
+    stage_totals = {stage: Counter() for stage in ("Prelims", "Mains")}
+    errors = []
+    if not isinstance(rows, list):
+        rows = []
+        errors.append("documents.json must contain a documents array")
+
+    for row in rows:
+        if not isinstance(row, dict):
+            errors.append("inventory contains a non-object row")
+            continue
+        status = row.get("status")
+        if status not in statuses:
+            errors.append(f"unsupported inventory status: {status}")
+            continue
+        year = row.get("year")
+        if isinstance(year, bool) or not isinstance(year, int) or year not in years:
+            errors.append(f"inventory row has an invalid year: {year}")
+            continue
+        overall[status] += 1
+        stage = row.get("stage")
+        if stage in stage_totals:
+            stage_totals[stage][status] += 1
+
+    for year in years:
+        year_rows = [row for row in rows if isinstance(row, dict) and row.get("year") == year]
+        year_status = Counter(row.get("status") for row in year_rows)
+        by_stage = {}
+        for stage in ("Prelims", "Mains"):
+            stage_rows = [row for row in year_rows if row.get("stage") == stage]
+            stage_status = Counter(row.get("status") for row in stage_rows)
+            by_stage[stage] = {
+                "planned_entries": len(stage_rows),
+                **{status: stage_status.get(status, 0) for status in statuses},
+            }
+        yearly.append({
+            "year": year,
+            "planned_entries": len(year_rows),
+            **{status: year_status.get(status, 0) for status in statuses},
+            "by_stage": by_stage,
+        })
+
+    return {
+        "scope": {"from_year": 2001, "to_year": 2025},
+        "planned_entries": len(rows),
+        "status_totals": {status: overall.get(status, 0) for status in statuses},
+        "stage_totals": {
+            stage: {status: stage_totals[stage].get(status, 0) for status in statuses}
+            for stage in ("Prelims", "Mains")
+        },
+        "yearly_coverage": yearly,
+        "errors": errors,
+        "interpretation": (
+            "source_found means an official index link was discovered but the PDF has not "
+            "been checked. verified means PDF metadata was checked. Neither status proves "
+            "that every question has been transcribed or published. not_checked is not proof "
+            "that a paper is unavailable."
+        ),
+    }
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--json", action="store_true", help="emit machine-readable JSON")
+    parser.add_argument("--json", action="store_true", help="emit machine-readable verified-document JSON")
+    parser.add_argument("--inventory-report", type=Path, help="write year-by-year paper inventory status report")
     args = parser.parse_args()
     try:
         documents = json.loads(DOCUMENTS.read_text(encoding="utf-8"))
@@ -97,16 +165,27 @@ def main() -> int:
         print(f"ERROR: cannot read document manifest or source register: {exc}")
         return 1
     report = audit_documents(documents, sources)
+    inventory_errors = []
+    if args.inventory_report:
+        try:
+            inventory = json.loads((ROOT / "data" / "pyq" / "documents.json").read_text(encoding="utf-8"))
+            inventory_report = build_inventory_coverage(inventory)
+            inventory_errors = inventory_report["errors"]
+            args.inventory_report.parent.mkdir(parents=True, exist_ok=True)
+            args.inventory_report.write_text(json.dumps(inventory_report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            print(f"Year-by-year inventory report written: {args.inventory_report}")
+        except (OSError, json.JSONDecodeError) as exc:
+            inventory_errors = [f"cannot build inventory coverage report: {exc}"]
     print(json.dumps(report, indent=2, ensure_ascii=False) if args.json else
           f"Verified official paper documents: {report['documents_checked']}\n"
           f"Unique document IDs: {report['unique_ids']}\n"
           f"Categories: {report['by_category']}\n"
           f"Structural/provenance errors: {len(report['errors'])}")
-    for error in report["errors"]:
+    for error in report["errors"] + inventory_errors:
         print("ERROR:", error)
-    if not report["errors"]:
-        print("PASS: document metadata has unique IDs, official-host URLs and verification evidence")
-    return 1 if report["errors"] else 0
+    if not report["errors"] and not inventory_errors:
+        print("PASS: document metadata and year-by-year inventory report are valid")
+    return 1 if report["errors"] or inventory_errors else 0
 
 
 if __name__ == "__main__":
