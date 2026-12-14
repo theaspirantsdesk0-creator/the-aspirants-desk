@@ -149,7 +149,7 @@ try {
     { exam: 'RRB JE Civil', exact: true, sourceRequired: true, subjects: ['RRB JE Civil · CBT 1 Foundations', 'RRB JE Civil · Civil & Allied Engineering I', 'RRB JE Civil · Civil & Allied Engineering II'] },
     { exam: 'Banking Clerk', subjects: ['Quantitative Aptitude', 'Reasoning Ability', 'English Language', 'Banking Awareness', 'Financial & Economic Awareness', 'Computer Aptitude'] },
     { exam: 'GATE Civil', exact: true, sourceRequired: true, subjects: ['GATE Civil · Mathematics & General Aptitude', 'GATE Civil · Structural & Materials', 'GATE Civil · Geotechnical & Geomatics', 'GATE Civil · Water & Environmental', 'GATE Civil · Transportation & Construction Management'] },
-    { exam: 'ESE Civil', exact: true, sourceRequired: true, subjects: ['ESE Civil · General Studies & Engineering Aptitude', 'ESE Civil · Civil Prelims Paper II', 'ESE Civil · Civil Mains Paper I', 'ESE Civil · Civil Mains Paper II'] },
+    { exam: 'ESE Civil', exact: true, sourceRequired: true, countdown: true, subjects: ['ESE Civil · General Studies & Engineering Aptitude', 'ESE Civil · Civil Prelims Paper II', 'ESE Civil · Civil Mains Paper I', 'ESE Civil · Civil Mains Paper II'] },
     { exam: 'NDA', subjects: ['Quantitative Aptitude', 'English Language', 'General Awareness', 'General Science & Physics'] },
     { exam: 'CDS', subjects: ['Quantitative Aptitude', 'English Language', 'General Awareness', 'General Science & Physics'] },
     { exam: 'UGC NET Paper 1', exact: true, sourceRequired: true, subjects: ['UGC NET Paper 1 · Teaching & Research Foundations', 'UGC NET Paper 1 · Communication & Comprehension', 'UGC NET Paper 1 · Mathematical & Logical Reasoning', 'UGC NET Paper 1 · Data, ICT & Digital Literacy', 'UGC NET Paper 1 · People, Environment & Higher Education'] },
@@ -190,7 +190,7 @@ try {
     const expectedUpsc = expected.exam === 'UPSC CSE';
     const failures = [];
     if (!audit.packLoaded) failures.push('packLoaded');
-    if (!expectedUpsc && audit.countdownText !== 'Check notice') failures.push('countdownText');
+    if (!expectedUpsc && (expected.countdown ? !/^\d+ Days$/.test(audit.countdownText) : audit.countdownText !== 'Check notice')) failures.push('countdownText');
     if (audit.missingFolders.length) failures.push('missingFolders');
     if (expected.exact && (audit.selectedSubjects.length !== expected.subjects.length ||
         expected.subjects.some(subject => !audit.selectedSubjects.includes(subject)))) failures.push('exactSubjectScope');
