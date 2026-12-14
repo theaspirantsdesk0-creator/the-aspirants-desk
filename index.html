@@ -4867,6 +4867,9 @@ Only publish after verifying every question, key and source.</p>
     const c = chapters(nSub);
     if (nCh >= c.length) nCh = 0;
     const cur = c[nCh], k = rk(nSub, nCh), ref = T.REFS[nSub] || "NCERT textbooks and official sources";
+    const curriculum = T.EXAM_CURRICULA && T.EXAM_CURRICULA[selectedExam];
+    const sourceUrl = curriculum && /^https:\/\/[^"'<> ]+$/.test(String(curriculum.sourceUrl || "")) ? curriculum.sourceUrl : "";
+    const sourceLink = sourceUrl ? '<a href="' + esc(sourceUrl) + '" target="_blank" rel="noopener noreferrer">Open official syllabus / notification ↗</a>' : "";
     g.className = "";
     g.innerHTML = scopeSummary + `<div class="nbar"><button class="btn" data-back="1" type="button">← All subjects</button><b>${esc(nSub)}</b><span class="muted">Chapter ${nCh + 1} of ${c.length}</span></div>
     <div class="nwrap"><nav class="ntoc" aria-label="Chapters">${c.map((x, i) => `<button type="button" data-c="${i}" class="${i === nCh ? "on" : ""} ${isRead(nSub, i) ? "done" : ""}">${esc(x[0])}</button>`).join("")}</nav>
@@ -4875,7 +4878,7 @@ Only publish after verifying every question, key and source.</p>
     ${deepOf(nSub, nCh, cur[1])}
     <div class="btn-row" style="margin-top:1rem"><button class="btn navy" data-test="1" type="button">📝 Test yourself on this chapter</button><button class="btn ${isRead(nSub, nCh) ? "ok" : ""}" data-read="1" type="button">${isRead(nSub, nCh) ? "✓ Read" : "Mark as read"}</button></div>
     <div id="selfTest"></div>
-    <div class="rv"><span class="muted">Compare with: ${esc(ref)}. These notes are a study aid, so verify key facts against official sources.</span><br><a class="btn" style="margin-top:.5rem" href="mailto:theaspirantsdesk0@gmail.com?subject=${encodeURIComponent("Correction: " + nSub + ", " + cur[0])}">Report a mistake in this chapter</a></div>
+    <div class="rv"><span class="muted">Compare with: ${esc(ref)}. These notes are a study aid, so verify key facts against official sources.</span>${sourceLink ? '<div style="margin-top:.45rem">' + sourceLink + '</div>' : ""}<br><a class="btn" style="margin-top:.5rem" href="mailto:theaspirantsdesk0@gmail.com?subject=${encodeURIComponent("Correction: " + nSub + ", " + cur[0])}">Report a mistake in this chapter</a></div>
     <div class="btn-row" style="margin-top:1rem"><button class="btn" data-step="-1" type="button">← Previous</button><button class="btn primary" data-step="1" type="button">Next chapter →</button></div></article></div>`;
   }
 
