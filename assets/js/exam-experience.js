@@ -262,6 +262,9 @@
       if(intro)intro.textContent=isUpsc?"Practice questions and official PYQs are kept separate. Official previous-year questions appear only after source verification.":"This practice folder is filtered to "+selected+". UPSC-only paper archives and answer keys are hidden in this workspace.";
     }
     const mainsBank=$("mainsBankHost");if(mainsBank)mainsBank.hidden=!isUpsc;
+    document.querySelectorAll('[data-nav="mains"],[data-target="mains"]').forEach(link=>{if(!link.closest("#sidebar"))link.hidden=!isUpsc;});
+    document.querySelectorAll('[data-target="mains"]').forEach(button=>{const card=button.closest(".card");if(card)card.hidden=!isUpsc;});
+    document.querySelectorAll('[data-nav="pyq"]').forEach(link=>{if(!link.closest("#sidebar")&&link.closest(".learner-command-links"))link.hidden=false;});
     const press=$("press");
     if(press){
       const title=press.querySelector("h2");
@@ -269,6 +272,8 @@
       if(title)title.textContent=isUpsc?"Daily Press & PIB Analysis":"Daily Current Affairs & Official Releases · "+selected;
       if(intro)intro.textContent=isUpsc?"Three-tier UPSC breakdown: What Happened → Context → Prelims/Mains Angle.":"General current affairs and official releases for "+selected+". Use the selected exam's syllabus folders to connect news with your preparation.";
     }
+    const activeView=document.querySelector(".view-sec.active");
+    if(activeView&&activeView.hidden){const homeNav=document.querySelector('#sidebar .nav-link[data-nav="home"]');if(homeNav)homeNav.click();}
     const mission=$("tadMissionTitle");if(mission)mission.textContent="Today's "+selected+" Mission";
     const tracker=$("tadSyllabusTrackerTitle");if(tracker)tracker.textContent=selected+" Syllabus Tracker";
     const optionalCatalogue=document.querySelector(".tad-optional-catalogue");if(optionalCatalogue)optionalCatalogue.hidden=!isUpsc;
@@ -280,7 +285,7 @@
     const selected=exam();
     const all=Array.isArray(window.TAD_EXAM_UPDATES)?window.TAD_EXAM_UPDATES:[];
     const records=all.filter(item=>String(item.category||"").trim().toLowerCase()===selected.trim().toLowerCase());
-    const label=$("examUpdatesLabel"),subtitle=$("examUpdatesSubtitle"),home=$("homeExamUpdates"),table=$("publicExamTable");
+    const label=$("examUpdatesLabel"),subtitle=$("examUpdatesSubtitle"),home=$("homeExamUpdates"),full=$("examUpdatesFullList"),table=$("publicExamTable");
     if(label)label.textContent=selected+" updates";
     if(subtitle)subtitle.textContent="Only notifications and detailed updates filed under "+selected+" are shown here.";
     const empty='<div class="exam-update-empty">No updates have been published for '+esc(selected)+' yet. Updates added for another examination will not appear in this folder.</div>';
@@ -293,6 +298,7 @@
     }
     const body=list.length?'<div class="exam-update-list">'+list.map(item=>card(item,true)).join("")+'</div>':empty;
     if(home)home.innerHTML=body;
+    if(full)full.innerHTML=body;
     if(table)table.innerHTML=list.map(item=>{
       const date=item.key_date?new Date(String(item.key_date).slice(0,10)+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):"TBA";
       const link=String(item.link||"");
