@@ -60,14 +60,14 @@ Keep the Site URL set to the canonical published site. If a custom domain is int
 - **Leaked-password protection:** Supabase Security Advisor currently reports this as the one remaining security warning. It can be enabled in the project's Authentication password-security settings if the subscription plan supports it. Supabase documents this protection as available on the Pro plan and above. See [Supabase password security](https://supabase.com/docs/guides/auth/password-security).
 - **Future object default grants:** the current database tool was not authorised to change the default ACLs owned by the database roles. This does not change the current tables: all 14 public tables have RLS enabled and the existing grants/policies have been tightened. Optional SQL for the project owner to review and run is in `supabase/manual/secure-public-default-privileges.sql`. Do not try to bypass a permission error.
 
-## Current deployment notes (28 November 2026)
+## Current deployment notes (14 December 2026)
 
 The current production project has the following deployed Edge Functions:
-- `ai-assistant`: version 56 (JWT verification enabled; Gemini 3.8 Flash only, free-tier configuration, no paid fallback or automatic model switching; 20 messages per user per day).
+- `ai-assistant`: version 57 (JWT verification enabled; `gemini-3.8-flash` only; no Groq, paid fallback, automatic retries or model switching; 20 messages per user per UTC day).
 - `send-study-reminders`: version 9 (called by the active scheduled job).
 - `send-test-study-notification`: version 5 (JWT verification enabled).
 
-The mock examination database currently contains 10 published papers and 320 active questions. The live `pyq_questions` table currently contains one draft and zero published records. The verified official-PDF catalogue is a small, curated subset; the paper-level inventory is a discovery tracker, not proof that every historical paper has been located. Never fill the public PYQ bank with generated or third-party questions.
+The mock examination database currently contains 10 published papers and 320 active questions. The live `public.pyq_questions` table contains 319 published, source-verified, non-verbatim topic-reference records; the static `data/pyq/questions.json` archive also contains 319. These are not complete transcriptions of every official paper. The paper-level inventory contains 2,575 planned records: 33 verified official PDFs, 76 source-found index links that remain unverified, and 2,466 not checked. The inventory is a coverage tracker, not proof that every historical paper has been located. Never fill the public PYQ bank with generated or third-party questions.
 
 Supabase security review:
 - The two public `SECURITY DEFINER` RPCs used for mock practice and submission require authentication, verify the current user's identity/attempt ownership, and are executable by `authenticated` but not `anon`. Their definer privileges are intentional for the protected database operations; review their function bodies before changing grants.
@@ -76,14 +76,20 @@ Supabase security review:
 
 Provider generation, cross-device user flows, and push delivery must be verified with real signed-in sessions and a registered browser device. Do not describe deployment or an HTTP 2xx response as proof of end-user delivery.
 
+
+
+## Live reminder and mentor-course validation status (14 December 2026)
+
+The deployed reminder functions and scheduled job exist, but the live `public.push_subscriptions` table currently has 0 registered device subscriptions; end-user notification delivery has not been demonstrated. The live `public.courses` table has 0 course records, and the current profile inventory has no mentor-role account, so mentor publication remains unverified with real roles.
+
 ## Daily push reminders
 - The `send-study-reminders` Edge Function is deployed as version 9 and is called by an active `pg_cron` job.
 - The `send-test-study-notification` Edge Function is deployed as version 5. A successful function invocation alone does not prove a device received a notification; verify with a registered browser subscription.
-- The `ai-assistant` Edge Function is deployed as version 56 with JWT verification enabled. Gemini 3.8 Flash (`gemini-3.8-flash`) is the only configured provider. The free-only policy stops on quota/rate limits and does not use Groq, paid fallback, automatic retries, or model switching. The per-user daily cap is 20 messages. The `GEMINI_API_KEY` must remain in Supabase Edge Function secrets; deployment does not prove that Gemini generation works.
+- The `ai-assistant` Edge Function is deployed as version 57 with JWT verification enabled. Gemini 3.8 Flash (`gemini-3.8-flash`) is the only interactive Anbuu provider. The free-only policy stops on quota/rate limits and does not use Groq, paid fallback, automatic retries, or model switching. The per-user daily cap is 20 messages. The `GEMINI_API_KEY` must remain in Supabase Edge Function secrets; deployment does not prove that Gemini generation works.
 - The AI Mains evaluator derives the final practice mark from its five rubric scores (each out of four), then scales that total to the requested question marks. Feedback remains formative and is not an official UPSC score.
 - The authentication listener in `index.html` schedules learner-data refresh outside the synchronous Supabase auth callback to avoid refresh-lock deadlocks.
 - Sign-in and sign-up preserve the exact password entered (including intentional leading/trailing spaces). Sign-out is scoped to the current browser/device so it does not unexpectedly log the learner out elsewhere. If local session removal fails, the signed-in state is retained; a remote revocation warning is logged when the local session has already been cleared.
-- The current service-worker cache version is `desk-v84-untouched-import-rollback-and-csv-safe-report`.
+- The current service-worker cache version is `desk-v86-multi-exam-packs-and-practice-bank`.
 - The browser subscribes from the Dashboard's **Daily study reminder** card after a learner signs in and grants browser notification permission.
 - Each browser/device needs its own subscription. Reminders are sent at the selected local time and are skipped when the account has saved study activity that day.
 - The VAPID private key and cron secret must remain in Supabase Edge Function secrets. Never commit them.
@@ -107,10 +113,16 @@ Provider generation, cross-device user flows, and push delivery must be verified
 The site package is prepared, but cloud functionality cannot be fully live-tested until you create your own Supabase project and enter its URL and public key in `config.js`. The browser-only trackers can be tested immediately by opening `index.html` in a browser. For Supabase sign-in and realtime, use the published HTTPS site rather than opening the file directly.
 
 
+
+
+## Practice question-bank review status (14 December 2026)
+
+The local static practice bank contains 497 records across 28 JSON files: 185 are labelled `published` and 312 are drafts. The automated editorial audit found 0 publication-ready records and placed all 497 in the review queue because required traceable source URLs, completed review checks and reviewer metadata are not yet present. These are separate from the 319 verified topic references in the official PYQ archive. The live `public.practice_question_bank` management table currently contains 0 rows; do not treat static-file audit counts as database imports.
+
 ## Official PYQ publication status
 
 The official PYQ view now merges the static verified archive with live Supabase rows from `public.pyq_questions`. Only records explicitly marked published and source-verified, with a direct HTTPS UPSC-hosted PDF URL and complete question-level verification evidence, are eligible for display. The database publication constraint requires a question number, verification timestamp, verification method, and official UPSC source URL. The admin-only answer-key table is not exposed to ordinary learners.
 
-Current database audit: **0 published PYQ records**. The existing draft test record remains unpublished and unverified. No generated or coaching questions have been promoted as official UPSC PYQs. Coverage targets remain a planning inventory, not a claim of completed transcription.
+Current database audit (14 December 2026): **319 published, source-verified non-verbatim topic references** in `public.pyq_questions`, matching the 319 static archive records. The 2,575-row paper inventory tracks source coverage separately: 33 verified official PDFs, 76 source-found links and 2,466 unchecked records. Question-level references do not imply that complete official paper text or answer keys have been imported. No generated or coaching questions are promoted as official UPSC PYQs.
 
-The PYQ UI and publication rules are checked by the project quality workflow. Latest service-worker shell version: `desk-v51-auth-session-safety`.
+The PYQ UI and publication rules are checked by the project quality workflow. Current service-worker version: `desk-v86-multi-exam-packs-and-practice-bank`.
