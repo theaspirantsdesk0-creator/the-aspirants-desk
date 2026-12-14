@@ -7,7 +7,7 @@ function progressState(){const v=state().notesStudioProgress;return v&&typeof v=
 let progress=progressState();
 function saveProgress(){window.dispatchEvent(new CustomEvent("tad:notesStudioProgressChange",{detail:progress}))}
 function progressSummary(){if(!pack)return;const ids=pack.chapters.map(c=>c.id),done=ids.filter(id=>progress[id]?.status==="complete").length,revise=ids.filter(id=>progress[id]?.status==="revision").length,started=ids.filter(id=>progress[id]?.status==="started").length,pct=ids.length?Math.round(done/ids.length*100):0,now=Date.now(),due=ids.filter(id=>progress[id]?.nextReviewAt&&new Date(progress[id].nextReviewAt).getTime()<=now),attempts=ids.reduce((n,id)=>n+Object.values(progress[id]?.recall||{}).reduce((m,v)=>m+Number(v.attempts||0),0),0),confident=ids.reduce((n,id)=>n+Object.values(progress[id]?.recall||{}).reduce((m,v)=>m+Number(v.confident||0),0),0);$("#nsProgressPercent").textContent=pct+"%";$("#nsProgressBar").style.width=pct+"%";$("#nsProgressCounts").textContent=done+" complete · "+started+" in progress · "+revise+" flagged for revision · "+(ids.length-done-started-revise)+" not started · Active recall: "+confident+"/"+attempts+" confident · "+due.length+" topic revisions due"}
-function setProgress(id,status){const old=progress[id]||{};progress={...progress,[id]:{...old,status,updatedAt:new Date().toISOString(),completedAt:status==="complete"?(old.completedAt||new Date().toISOString()):null}};saveProgress();render();progressSummary()}
+function setProgress(id,status){const old=progress[id]||{};progress={...progress,[id]:{...old,status,updatedAt:new Date().toISOString(),completedAt:status==="complete"?(old.completedAt||new Date().toISOString()):null}};saveProgress();render();progressSummary();renderSubjectLibrary()}
 function recordRecall(id,index,confident){const old=progress[id]||{},recall={...(old.recall||{})},key=String(index),item=recall[key]||{attempts:0,confident:0,review:0};item.attempts++;if(confident)item.confident++;else item.review++;item.lastAttemptAt=new Date().toISOString();recall[key]=item;const intervals=[1,3,7,14,30],days=confident?intervals[Math.min(Number(old.recallIntervalIndex||0),4)]:1;const nextReviewAt=new Date(Date.now()+days*86400000).toISOString();progress={...progress,[id]:{...old,recall,recallIntervalIndex:confident?Math.min(Number(old.recallIntervalIndex||0)+1,4):0,nextReviewAt,status:confident?(old.status==="complete"?"complete":"started"):"revision",updatedAt:new Date().toISOString()}};saveProgress();render();progressSummary();renderSubjectLibrary();$("#nsStatus").textContent=confident?"Recall marked confident. Topic review due in "+days+" day"+(days===1?"":"s")+".":"Marked for another look. A revision is due tomorrow."}
 function state(){try{return JSON.parse(localStorage.getItem("tad_state_v5")||"{}")}catch(_){return {}}}
 let notes=Array.isArray(state().notesStudio)?state().notesStudio.slice():[];
@@ -66,7 +66,7 @@ function publishPack(data,exam){
  $("#nsPackTitle").textContent=pack.title;
  $("#nsPackDesc").textContent=pack.description;
  $("#nsFilters").innerHTML='<button class="chip" data-filter="All" aria-pressed="true">All</button>'+[...new Set(pack.chapters.map(n=>n.subject))].map(subject=>'<button class="chip" data-filter="'+esc(subject)+'" aria-pressed="false">'+esc(subject)+'</button>').join("");
- render();progressSummary();
+ render();progressSummary();renderSubjectLibrary();
  window.dispatchEvent(new CustomEvent("tad:notesStudioPackChange",{detail:{exam,chapters:pack.chapters.length}}));
 }
 let loadingExam=null;
