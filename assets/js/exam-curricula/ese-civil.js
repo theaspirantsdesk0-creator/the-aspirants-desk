@@ -3,8 +3,8 @@
   if(typeof window.TAD_REGISTER_EXAM_CURRICULUM!=="function")return;
   window.TAD_REGISTER_EXAM_CURRICULUM({
   "exam": "ESE Civil",
-  "sourceLabel": "UPSC Engineering Services Examination notice — syllabus reference; verify the latest ESE cycle notice",
-  "sourceUrl": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
+  "sourceLabel": "UPSC Engineering Services Examination 2027 official notice and syllabus",
+  "sourceUrl": "https://www.upsc.gov.in/uploads/2026/09/Notif-ESEP-2027-Engl-160926.pdf",
   "updated": "2026-12-14",
   "subjects": {
     "ESE Civil · General Studies & Engineering Aptitude": [
