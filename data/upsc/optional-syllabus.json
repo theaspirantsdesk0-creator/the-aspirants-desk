@@ -18392,5 +18392,2129 @@
         }
       ]
     }
+  ],
+  "animal husbandry and veterinary science": [
+    {
+      "paper": "I",
+      "unit": "Animal nutrition, breeding and genetics",
+      "topics": [
+        "Nutrients and feed evaluation",
+        "Digestive physiology and ration formulation",
+        "Animal breeding, selection and genetic improvement"
+      ],
+      "notes": [
+        "Animal nutrition studies energy, protein, minerals, vitamins and water requirements across species and life stages. Feed evaluation considers digestibility, nutrient density, palatability and cost. Balanced rations aim to meet requirements without avoidable waste.",
+        "Digestive systems differ across species. Ruminants possess a multi-compartment stomach, while poultry have structures such as the crop and gizzard. Feeding plans must account for species, production stage, health and environmental conditions.",
+        "Animal improvement uses heritability, selection differential, breeding values and planned mating. Selection changes the frequency of desirable traits over generations, while genetic diversity and inbreeding management remain important."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Nutrition and feed evaluation",
+            "explanation": "Animal nutrition studies energy, protein, minerals, vitamins and water requirements across species and life stages. Feed evaluation considers digestibility, nutrient density, palatability and cost. Balanced rations aim to meet requirements without avoidable waste.",
+            "example": "Ruminants use microbial fermentation in the rumen to digest fibrous feed more effectively than simple-stomached animals."
+          },
+          {
+            "heading": "Digestive physiology",
+            "explanation": "Digestive systems differ across species. Ruminants possess a multi-compartment stomach, while poultry have structures such as the crop and gizzard. Feeding plans must account for species, production stage, health and environmental conditions.",
+            "example": "A dairy ration is designed around maintenance and milk-production requirements, not a single ingredient."
+          },
+          {
+            "heading": "Breeding and genetics",
+            "explanation": "Animal improvement uses heritability, selection differential, breeding values and planned mating. Selection changes the frequency of desirable traits over generations, while genetic diversity and inbreeding management remain important.",
+            "example": "Pedigree records and performance data can support selection for milk yield, fertility or disease resistance."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Digestibility",
+            "meaning": "Proportion of feed nutrients absorbed after digestion."
+          },
+          {
+            "term": "Heritability",
+            "meaning": "Proportion of observed trait variation associated with genetic differences in a defined population and environment."
+          },
+          {
+            "term": "Heterosis",
+            "meaning": "Improved performance of crossbred offspring relative to the parental average."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Jay L. Lush",
+            "idea": "Helped establish quantitative animal breeding and livestock improvement methods."
+          },
+          {
+            "scholar": "Gregor Mendel",
+            "idea": "Foundational work on inheritance informs animal genetics."
+          }
+        ],
+        "answerPractice": "Explain how nutrition and genetic selection jointly influence sustainable livestock productivity.",
+        "revisionPrompt": "Revise ruminant digestion, ration balance, heritability and selection methods."
+      },
+      "test": [
+        {
+          "q": "Which stomach compartment is the main site of microbial fermentation in cattle?",
+          "o": [
+            "Abomasum",
+            "Rumen",
+            "Omasum",
+            "Reticulum"
+          ],
+          "a": 1,
+          "w": "The rumen is the major fermentation chamber containing a diverse microbial community."
+        },
+        {
+          "q": "A balanced ration is designed primarily to:",
+          "o": [
+            "Maximise one nutrient only",
+            "Meet the animal's nutrient requirements",
+            "Eliminate all roughage",
+            "Remain identical for every species"
+          ],
+          "a": 1,
+          "w": "Nutrient requirements differ with species, age, production and physiological condition."
+        },
+        {
+          "q": "Heritability is a population-specific measure of:",
+          "o": [
+            "Environmental temperature",
+            "Genetic contribution to observed variation in a trait",
+            "Daily feed intake only",
+            "Number of offspring"
+          ],
+          "a": 1,
+          "w": "Heritability describes the genetic share of phenotypic variance in a particular population and environment."
+        },
+        {
+          "q": "Heterosis is also known as:",
+          "o": [
+            "Inbreeding depression",
+            "Hybrid vigour",
+            "Artificial insemination",
+            "Genetic drift"
+          ],
+          "a": 1,
+          "w": "Heterosis refers to improved average performance in crossbred offspring."
+        },
+        {
+          "q": "Which practice helps control inbreeding?",
+          "o": [
+            "Mating close relatives repeatedly",
+            "Keeping pedigrees and managing mating plans",
+            "Selecting only one sire indefinitely",
+            "Ignoring genetic records"
+          ],
+          "a": 1,
+          "w": "Pedigree information and planned mating help manage relatedness."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Livestock health, reproduction and production systems",
+      "topics": [
+        "Reproductive physiology and assisted breeding",
+        "Animal diseases, prevention and biosecurity",
+        "Dairy, poultry and small-ruminant production"
+      ],
+      "notes": [
+        "Reproductive management includes oestrous-cycle knowledge, conception, gestation, parturition and neonatal care. Artificial insemination and embryo technologies can accelerate genetic improvement when supported by sound recording and animal welfare practices.",
+        "Herd health combines prevention, surveillance, vaccination programmes designed by veterinarians, sanitation, nutrition and prompt diagnosis. Biosecurity reduces the introduction and spread of infectious agents through controlled movement, hygiene and isolation protocols.",
+        "Dairy, poultry and small-ruminant systems vary with breed, housing, feed resources, climate and market access. Sustainable production balances output with welfare, environmental management, disease prevention and livelihood needs."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Reproduction",
+            "explanation": "Reproductive management includes oestrous-cycle knowledge, conception, gestation, parturition and neonatal care. Artificial insemination and embryo technologies can accelerate genetic improvement when supported by sound recording and animal welfare practices.",
+            "example": "Heat detection and timely insemination are important management components in dairy herds."
+          },
+          {
+            "heading": "Health and biosecurity",
+            "explanation": "Herd health combines prevention, surveillance, vaccination programmes designed by veterinarians, sanitation, nutrition and prompt diagnosis. Biosecurity reduces the introduction and spread of infectious agents through controlled movement, hygiene and isolation protocols.",
+            "example": "A farm can maintain visitor records, clean shared equipment and isolate newly introduced animals."
+          },
+          {
+            "heading": "Production systems",
+            "explanation": "Dairy, poultry and small-ruminant systems vary with breed, housing, feed resources, climate and market access. Sustainable production balances output with welfare, environmental management, disease prevention and livelihood needs.",
+            "example": "Integrated crop-livestock systems recycle crop residues and manure while diversifying farm income."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Oestrous cycle",
+            "meaning": "Recurring reproductive cycle in female mammals, involving hormonal and behavioural changes."
+          },
+          {
+            "term": "Biosecurity",
+            "meaning": "Measures that reduce introduction and spread of disease agents."
+          },
+          {
+            "term": "Colostrum",
+            "meaning": "First milk after birth, rich in antibodies and important for newborn immunity."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Walter Heape",
+            "idea": "Early researcher in mammalian reproductive biology and embryo transfer."
+          },
+          {
+            "scholar": "Gregor Mendel",
+            "idea": "The principles of inheritance underpin modern livestock breeding."
+          }
+        ],
+        "answerPractice": "Discuss preventive health management and reproductive technologies in livestock productivity.",
+        "revisionPrompt": "Review reproductive stages, herd health, biosecurity and integrated production."
+      },
+      "test": [
+        {
+          "q": "Colostrum is especially important to newborn livestock because it supplies:",
+          "o": [
+            "Only carbohydrates",
+            "Maternal antibodies",
+            "No nutrients",
+            "Antibiotics"
+          ],
+          "a": 1,
+          "w": "Colostrum provides immunoglobulins that support passive immunity."
+        },
+        {
+          "q": "Artificial insemination is primarily used to:",
+          "o": [
+            "Replace feeding",
+            "Introduce semen by a controlled reproductive procedure",
+            "Diagnose every disease",
+            "Determine animal age"
+          ],
+          "a": 1,
+          "w": "Artificial insemination enables planned breeding without natural mating."
+        },
+        {
+          "q": "Biosecurity aims to:",
+          "o": [
+            "Increase contact between herds",
+            "Prevent introduction and spread of pathogens",
+            "Replace veterinary diagnosis",
+            "Eliminate record keeping"
+          ],
+          "a": 1,
+          "w": "Biosecurity reduces disease risk through hygiene, movement controls and surveillance."
+        },
+        {
+          "q": "A common advantage of integrated crop-livestock systems is:",
+          "o": [
+            "No nutrient cycling",
+            "Use of crop residues and recycling of manure",
+            "Dependence on a single output",
+            "Removal of soil organic matter"
+          ],
+          "a": 1,
+          "w": "Integration can recycle nutrients and diversify production."
+        },
+        {
+          "q": "A vaccination programme for a herd should be based on:",
+          "o": [
+            "A random universal schedule",
+            "Veterinary advice, local disease risk and official guidance",
+            "Colour of the animal",
+            "Feed price alone"
+          ],
+          "a": 1,
+          "w": "Vaccination strategy must reflect species, disease prevalence, local rules and professional guidance."
+        }
+      ]
+    }
+  ],
+  "civil engineering": [
+    {
+      "paper": "I",
+      "unit": "Engineering mechanics, strength of materials and structural analysis",
+      "topics": [
+        "Force systems and equilibrium",
+        "Stress, strain and material properties",
+        "Analysis of beams, trusses and determinate structures"
+      ],
+      "notes": [
+        "Engineering mechanics applies statics and dynamics to structural and mechanical systems. Equilibrium requires the resultant force and resultant moment to be zero. Free-body diagrams isolate a body and display external forces and reactions.",
+        "Stress is internal force per unit area and strain is deformation relative to original dimension. Elastic properties, yield strength, ductility and failure behaviour guide material selection and structural design.",
+        "Beams, trusses and frames are analysed to determine reactions, internal forces, shear-force and bending-moment distributions, and deflections. Stability and serviceability are as important as strength."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Mechanics and equilibrium",
+            "explanation": "Engineering mechanics applies statics and dynamics to structural and mechanical systems. Equilibrium requires the resultant force and resultant moment to be zero. Free-body diagrams isolate a body and display external forces and reactions.",
+            "example": "A simply supported beam is analysed by balancing vertical forces and moments to determine support reactions."
+          },
+          {
+            "heading": "Strength of materials",
+            "explanation": "Stress is internal force per unit area and strain is deformation relative to original dimension. Elastic properties, yield strength, ductility and failure behaviour guide material selection and structural design.",
+            "example": "Within the linear elastic range, Hooke's law relates normal stress to normal strain through Young's modulus."
+          },
+          {
+            "heading": "Structural analysis",
+            "explanation": "Beams, trusses and frames are analysed to determine reactions, internal forces, shear-force and bending-moment distributions, and deflections. Stability and serviceability are as important as strength.",
+            "example": "A pin-jointed plane truss can be analysed by the method of joints or sections when its assumptions are satisfied."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Stress",
+            "meaning": "Internal force intensity, commonly force divided by area."
+          },
+          {
+            "term": "Strain",
+            "meaning": "Relative deformation, expressed as change in dimension divided by original dimension."
+          },
+          {
+            "term": "Bending moment",
+            "meaning": "Internal moment resultant that produces bending in a member."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Stephen Timoshenko",
+            "idea": "Major contributor to strength of materials and applied mechanics."
+          },
+          {
+            "scholar": "Augustin-Louis Cauchy",
+            "idea": "Developed mathematical foundations of stress analysis."
+          }
+        ],
+        "answerPractice": "Explain how equilibrium and material properties guide structural analysis and safe design.",
+        "revisionPrompt": "Revise equilibrium equations, stress-strain behaviour and beam diagrams."
+      },
+      "test": [
+        {
+          "q": "For a body in planar static equilibrium, the independent equilibrium equations are:",
+          "o": [
+            "One",
+            "Two",
+            "Three",
+            "Six"
+          ],
+          "a": 2,
+          "w": "A planar rigid body has two force-balance equations and one moment-balance equation."
+        },
+        {
+          "q": "Normal stress is commonly defined as:",
+          "o": [
+            "Force divided by area",
+            "Area divided by force",
+            "Mass divided by volume",
+            "Length divided by time"
+          ],
+          "a": 0,
+          "w": "Normal stress is axial force intensity over the cross-sectional area."
+        },
+        {
+          "q": "Young's modulus is the ratio of:",
+          "o": [
+            "Stress to strain in the linear elastic range",
+            "Strain to temperature",
+            "Force to velocity",
+            "Work to power"
+          ],
+          "a": 0,
+          "w": "Young's modulus is the slope of the linear elastic stress-strain relationship."
+        },
+        {
+          "q": "A bending moment diagram represents variation of:",
+          "o": [
+            "Shear force only",
+            "Internal bending moment along a member",
+            "Temperature",
+            "Density"
+          ],
+          "a": 1,
+          "w": "The diagram plots the internal bending moment along the beam."
+        },
+        {
+          "q": "An ideal pin-jointed truss member primarily carries:",
+          "o": [
+            "Bending moment only",
+            "Axial force",
+            "Torsion only",
+            "Hydrostatic pressure"
+          ],
+          "a": 1,
+          "w": "Ideal truss members are two-force members carrying axial tension or compression."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Geotechnical, water resources and transportation engineering",
+      "topics": [
+        "Soil classification and foundation behaviour",
+        "Fluid mechanics, hydraulics and irrigation",
+        "Highway geometry, pavement and traffic engineering"
+      ],
+      "notes": [
+        "Soil mechanics studies soil as a multiphase material. Grain-size distribution, Atterberg limits, compaction, permeability, shear strength and consolidation inform foundation and earthwork design.",
+        "Fluid mechanics applies continuity, momentum and energy principles to flow. Open-channel flow, pipe flow, irrigation, drainage and water-resource planning require attention to losses, sediment, demand and environmental impacts.",
+        "Transportation design considers alignment, sight distance, gradients, pavement materials, traffic flow, safety and lifecycle maintenance. Planning links network performance with land use and public needs."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Geotechnical engineering",
+            "explanation": "Soil mechanics studies soil as a multiphase material. Grain-size distribution, Atterberg limits, compaction, permeability, shear strength and consolidation inform foundation and earthwork design.",
+            "example": "The liquid limit and plasticity index help classify fine-grained soils and assess their consistency characteristics."
+          },
+          {
+            "heading": "Hydraulics and water resources",
+            "explanation": "Fluid mechanics applies continuity, momentum and energy principles to flow. Open-channel flow, pipe flow, irrigation, drainage and water-resource planning require attention to losses, sediment, demand and environmental impacts.",
+            "example": "The continuity equation expresses conservation of mass; for steady incompressible flow, discharge is the product of area and mean velocity."
+          },
+          {
+            "heading": "Transportation engineering",
+            "explanation": "Transportation design considers alignment, sight distance, gradients, pavement materials, traffic flow, safety and lifecycle maintenance. Planning links network performance with land use and public needs.",
+            "example": "Road pavement design accounts for subgrade strength, traffic loading, drainage and climatic conditions."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Atterberg limits",
+            "meaning": "Water-content limits that describe consistency changes in fine-grained soils."
+          },
+          {
+            "term": "Discharge",
+            "meaning": "Volume of fluid passing a cross-section per unit time."
+          },
+          {
+            "term": "Sight distance",
+            "meaning": "Length of roadway visible to a driver under specified conditions."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Karl Terzaghi",
+            "idea": "Widely recognised as a founder of modern soil mechanics."
+          },
+          {
+            "scholar": "Henry Darcy",
+            "idea": "Formulated the law describing flow through porous media."
+          }
+        ],
+        "answerPractice": "Discuss how soil properties, hydraulic principles and transport demands shape infrastructure decisions.",
+        "revisionPrompt": "Practise soil-index interpretation, continuity calculations and pavement concepts."
+      },
+      "test": [
+        {
+          "q": "The plasticity index of a soil is:",
+          "o": [
+            "Liquid limit minus plastic limit",
+            "Plastic limit minus shrinkage limit",
+            "Natural water content plus liquid limit",
+            "Specific gravity divided by void ratio"
+          ],
+          "a": 0,
+          "w": "Plasticity index is PI = LL − PL."
+        },
+        {
+          "q": "Darcy's law describes:",
+          "o": [
+            "Electrical resistance",
+            "Flow through porous media under suitable conditions",
+            "Beam bending",
+            "Traffic density"
+          ],
+          "a": 1,
+          "w": "Darcy's law relates seepage to hydraulic gradient and permeability."
+        },
+        {
+          "q": "For steady incompressible flow, continuity implies:",
+          "o": [
+            "A₁V₁ = A₂V₂",
+            "A₁/A₂ = V₁V₂",
+            "Pressure is always constant",
+            "Velocity is always zero"
+          ],
+          "a": 0,
+          "w": "Conservation of mass gives constant discharge along the flow path."
+        },
+        {
+          "q": "Pavement design should consider:",
+          "o": [
+            "Traffic loading and subgrade strength",
+            "Only road colour",
+            "Only vehicle length",
+            "Only roadside vegetation"
+          ],
+          "a": 0,
+          "w": "Pavement thickness and materials depend on axle loading, subgrade, climate and drainage."
+        },
+        {
+          "q": "Highway sight-distance assessment is important for:",
+          "o": [
+            "Roadside decoration",
+            "Safe stopping and overtaking decisions",
+            "Measuring soil pH",
+            "Selecting cement brand"
+          ],
+          "a": 1,
+          "w": "Adequate visibility allows drivers to respond safely to hazards and manoeuvres."
+        }
+      ]
+    }
+  ],
+  "commerce and accountancy": [
+    {
+      "paper": "I",
+      "unit": "Financial accounting, corporate reporting and auditing",
+      "topics": [
+        "Accounting principles and the accounting cycle",
+        "Preparation and interpretation of financial statements",
+        "Audit objectives, evidence and internal control"
+      ],
+      "notes": [
+        "Financial accounting identifies, records, classifies and summarises transactions. Double-entry bookkeeping records equal debit and credit effects, while accrual accounting recognises transactions when economic events occur rather than only when cash moves.",
+        "The statement of profit and loss reports performance over a period; the balance sheet presents assets, liabilities and equity at a date; the cash-flow statement classifies operating, investing and financing cash flows.",
+        "An audit obtains sufficient appropriate evidence to express an opinion on whether financial statements are prepared, in all material respects, under the applicable framework. Internal controls support reliable reporting and compliance but do not remove all risk."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Accounting foundations",
+            "explanation": "Financial accounting identifies, records, classifies and summarises transactions. Double-entry bookkeeping records equal debit and credit effects, while accrual accounting recognises transactions when economic events occur rather than only when cash moves.",
+            "example": "A credit sale creates revenue and a receivable when recognition criteria are met, even before cash is collected."
+          },
+          {
+            "heading": "Financial statements",
+            "explanation": "The statement of profit and loss reports performance over a period; the balance sheet presents assets, liabilities and equity at a date; the cash-flow statement classifies operating, investing and financing cash flows.",
+            "example": "Profit and operating cash flow may differ because of non-cash charges and working-capital movements."
+          },
+          {
+            "heading": "Auditing",
+            "explanation": "An audit obtains sufficient appropriate evidence to express an opinion on whether financial statements are prepared, in all material respects, under the applicable framework. Internal controls support reliable reporting and compliance but do not remove all risk.",
+            "example": "Vouching tests recorded transactions against supporting evidence; verification examines the existence and rights associated with assets and liabilities."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Accrual basis",
+            "meaning": "Recognising income and expenses when earned or incurred, rather than only on cash settlement."
+          },
+          {
+            "term": "Materiality",
+            "meaning": "The significance of an omission or misstatement to users' decisions."
+          },
+          {
+            "term": "Audit evidence",
+            "meaning": "Information used by an auditor to support conclusions and an audit opinion."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Luca Pacioli",
+            "idea": "Published an influential early systematic account of double-entry bookkeeping."
+          },
+          {
+            "scholar": "William Welch Deloitte",
+            "idea": "Pioneer associated with the development of professional auditing."
+          }
+        ],
+        "answerPractice": "Explain how financial reporting and independent auditing support accountability and informed decisions.",
+        "revisionPrompt": "Revise double entry, statement relationships, audit evidence and internal control."
+      },
+      "test": [
+        {
+          "q": "The fundamental accounting equation is:",
+          "o": [
+            "Assets = Liabilities + Equity",
+            "Assets = Revenue − Expenses",
+            "Cash = Profit",
+            "Equity = Assets + Liabilities"
+          ],
+          "a": 0,
+          "w": "The balance sheet equation states assets are financed by liabilities and owners' equity."
+        },
+        {
+          "q": "Under accrual accounting, revenue is generally recognised when:",
+          "o": [
+            "Cash is always received",
+            "It is earned under the applicable recognition criteria",
+            "A bank statement is printed",
+            "The financial year ends only"
+          ],
+          "a": 1,
+          "w": "Accrual accounting records revenue when earned and recognition criteria are met."
+        },
+        {
+          "q": "The cash-flow statement classifies cash flows into:",
+          "o": [
+            "Assets, liabilities and equity",
+            "Operating, investing and financing activities",
+            "Debits and credits only",
+            "Current and non-current assets"
+          ],
+          "a": 1,
+          "w": "These three categories explain key sources and uses of cash."
+        },
+        {
+          "q": "Audit evidence should be:",
+          "o": [
+            "Sufficient and appropriate",
+            "Only verbal",
+            "Always identical for every audit",
+            "Collected only after the audit opinion"
+          ],
+          "a": 0,
+          "w": "Sufficiency concerns quantity and appropriateness concerns relevance and reliability."
+        },
+        {
+          "q": "Internal control is designed to provide:",
+          "o": [
+            "Absolute elimination of every risk",
+            "Reasonable assurance over objectives such as reporting and compliance",
+            "A guarantee of profit",
+            "A substitute for external audit"
+          ],
+          "a": 1,
+          "w": "Controls provide reasonable, not absolute, assurance."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Cost accounting, financial management and business taxation",
+      "topics": [
+        "Cost concepts, budgets and variance analysis",
+        "Capital budgeting and working-capital management",
+        "Tax principles and corporate financial decisions"
+      ],
+      "notes": [
+        "Cost accounting measures and analyses costs for planning, control and decision-making. Costs may be classified as direct or indirect, fixed or variable, and product or period costs. Marginal analysis helps evaluate short-run choices.",
+        "Financial management balances investment, financing and dividend decisions while considering risk, return, liquidity and value. Capital budgeting compares project cash flows using measures such as net present value and internal rate of return.",
+        "Business taxation requires classification of transactions, understanding of taxable income, eligible deductions, indirect-tax treatment and timely compliance. Tax rules are jurisdiction- and date-specific and should be checked against current legislation and official guidance."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Cost accounting",
+            "explanation": "Cost accounting measures and analyses costs for planning, control and decision-making. Costs may be classified as direct or indirect, fixed or variable, and product or period costs. Marginal analysis helps evaluate short-run choices.",
+            "example": "Contribution equals sales revenue minus variable cost and helps explain break-even relationships."
+          },
+          {
+            "heading": "Financial management",
+            "explanation": "Financial management balances investment, financing and dividend decisions while considering risk, return, liquidity and value. Capital budgeting compares project cash flows using measures such as net present value and internal rate of return.",
+            "example": "A positive net present value indicates a project is expected to add value at the chosen discount rate, subject to assumptions."
+          },
+          {
+            "heading": "Tax and compliance",
+            "explanation": "Business taxation requires classification of transactions, understanding of taxable income, eligible deductions, indirect-tax treatment and timely compliance. Tax rules are jurisdiction- and date-specific and should be checked against current legislation and official guidance.",
+            "example": "A business should maintain invoices and reconciliations to support accurate tax reporting."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Contribution",
+            "meaning": "Sales revenue minus variable costs."
+          },
+          {
+            "term": "Net present value",
+            "meaning": "Present value of expected project cash inflows less investment outflows."
+          },
+          {
+            "term": "Working capital",
+            "meaning": "Current assets less current liabilities."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Irving Fisher",
+            "idea": "Contributed to theories of capital, interest and intertemporal choice."
+          },
+          {
+            "scholar": "Joel Dean",
+            "idea": "Helped develop modern managerial approaches to capital budgeting."
+          }
+        ],
+        "answerPractice": "Discuss how cost information and capital budgeting improve business decisions while supporting compliance.",
+        "revisionPrompt": "Revise contribution, break-even, NPV and working-capital management."
+      },
+      "test": [
+        {
+          "q": "Contribution is calculated as:",
+          "o": [
+            "Sales minus variable costs",
+            "Sales minus fixed assets",
+            "Profit minus revenue",
+            "Fixed cost minus variable cost"
+          ],
+          "a": 0,
+          "w": "Contribution is the amount available to cover fixed costs and then profit."
+        },
+        {
+          "q": "At break-even point, total revenue is:",
+          "o": [
+            "Less than total cost",
+            "Equal to total cost",
+            "Always zero",
+            "Equal to variable cost only"
+          ],
+          "a": 1,
+          "w": "At break-even, total revenue equals total costs and profit is zero."
+        },
+        {
+          "q": "A positive NPV at the chosen discount rate generally indicates:",
+          "o": [
+            "The project destroys value",
+            "The project adds value under the model assumptions",
+            "The project's cash flows are all negative",
+            "Discounting is unnecessary"
+          ],
+          "a": 1,
+          "w": "Positive NPV means discounted expected inflows exceed discounted outflows."
+        },
+        {
+          "q": "Net working capital is:",
+          "o": [
+            "Current assets minus current liabilities",
+            "Total assets minus fixed assets",
+            "Sales minus expenses",
+            "Cash plus long-term debt"
+          ],
+          "a": 0,
+          "w": "Net working capital is current assets less current liabilities."
+        },
+        {
+          "q": "Tax compliance should be based on:",
+          "o": [
+            "Old unofficial summaries only",
+            "Current law and official guidance for the relevant period",
+            "Social media claims",
+            "Another country's tax rules"
+          ],
+          "a": 1,
+          "w": "Tax obligations change and are jurisdiction-specific."
+        }
+      ]
+    }
+  ],
+  "electrical engineering": [
+    {
+      "paper": "I",
+      "unit": "Circuit theory, electrical machines and power systems",
+      "topics": [
+        "Network laws and AC circuit analysis",
+        "Transformers and rotating electrical machines",
+        "Power generation, transmission and distribution"
+      ],
+      "notes": [
+        "Circuit analysis applies Ohm's law, Kirchhoff's current law and Kirchhoff's voltage law to resistive, inductive and capacitive networks. Phasors simplify sinusoidal steady-state AC analysis by representing magnitude and phase.",
+        "Transformers transfer AC power between circuits through electromagnetic induction and change voltage/current levels according to turns ratio, subject to losses. Motors convert electrical energy into mechanical energy; generators perform the reverse conversion.",
+        "Power systems coordinate generation, transmission, distribution, protection and control. Voltage levels, load flow, fault levels, stability, reliability and power quality influence system design."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Circuit fundamentals",
+            "explanation": "Circuit analysis applies Ohm's law, Kirchhoff's current law and Kirchhoff's voltage law to resistive, inductive and capacitive networks. Phasors simplify sinusoidal steady-state AC analysis by representing magnitude and phase.",
+            "example": "In a series circuit the same current flows through each element; in a parallel circuit each branch has the same voltage."
+          },
+          {
+            "heading": "Electrical machines",
+            "explanation": "Transformers transfer AC power between circuits through electromagnetic induction and change voltage/current levels according to turns ratio, subject to losses. Motors convert electrical energy into mechanical energy; generators perform the reverse conversion.",
+            "example": "A transformer with twice as many secondary turns as primary turns ideally doubles the secondary voltage."
+          },
+          {
+            "heading": "Power systems",
+            "explanation": "Power systems coordinate generation, transmission, distribution, protection and control. Voltage levels, load flow, fault levels, stability, reliability and power quality influence system design.",
+            "example": "High-voltage transmission reduces current for a given power transfer and therefore reduces resistive losses, under comparable conditions."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Impedance",
+            "meaning": "Combined opposition to AC represented by resistance and reactance."
+          },
+          {
+            "term": "Power factor",
+            "meaning": "Ratio of real power to apparent power in an AC system."
+          },
+          {
+            "term": "Turns ratio",
+            "meaning": "Ratio of transformer winding turns, related to ideal voltage ratio."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Michael Faraday",
+            "idea": "Discovered electromagnetic induction, foundational to transformers and generators."
+          },
+          {
+            "scholar": "Nikola Tesla",
+            "idea": "Contributed to alternating-current systems and induction motor technology."
+          }
+        ],
+        "answerPractice": "Explain how circuit laws and electromagnetic induction underpin electrical machines and power networks.",
+        "revisionPrompt": "Practise circuit laws, transformer ratios, AC power and transmission losses."
+      },
+      "test": [
+        {
+          "q": "Kirchhoff's current law follows from conservation of:",
+          "o": [
+            "Charge",
+            "Energy only",
+            "Mass",
+            "Angular momentum"
+          ],
+          "a": 0,
+          "w": "Current entering and leaving a node balances because electric charge is conserved."
+        },
+        {
+          "q": "A transformer operates on the principle of:",
+          "o": [
+            "Electrostatic shielding",
+            "Mutual electromagnetic induction",
+            "Photoelectric emission",
+            "Chemical reaction"
+          ],
+          "a": 1,
+          "w": "Changing current in one winding produces changing flux that induces voltage in the other."
+        },
+        {
+          "q": "In an ideal transformer, voltage ratio equals:",
+          "o": [
+            "Inverse turns ratio",
+            "Turns ratio",
+            "Power factor",
+            "Resistance ratio"
+          ],
+          "a": 1,
+          "w": "The ideal secondary-to-primary voltage ratio equals the corresponding turns ratio."
+        },
+        {
+          "q": "Power factor is the ratio of:",
+          "o": [
+            "Reactive power to current",
+            "Real power to apparent power",
+            "Voltage to frequency",
+            "Resistance to impedance only"
+          ],
+          "a": 1,
+          "w": "Power factor is P/S for sinusoidal AC quantities."
+        },
+        {
+          "q": "For fixed power transfer, raising transmission voltage generally reduces:",
+          "o": [
+            "Frequency",
+            "Current and I²R losses",
+            "Line length",
+            "System load"
+          ],
+          "a": 1,
+          "w": "Higher voltage means lower current for the same power and hence lower resistive losses."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Electrical measurements, control systems and electronics",
+      "topics": [
+        "Measurement instruments and electrical safety",
+        "Semiconductor devices and power electronics",
+        "Feedback control and signal response"
+      ],
+      "notes": [
+        "Electrical measurements use calibrated instruments to measure voltage, current, power, energy and frequency. Instrument loading, accuracy, precision, range and uncertainty affect results. Protection detects abnormal conditions and isolates faults.",
+        "Semiconductor devices control current through junction behaviour and field effects. Diodes rectify, transistors amplify or switch, and power-electronic converters control electrical energy in forms such as AC, DC and variable-frequency output.",
+        "Control engineering models dynamic systems using transfer functions, time response and frequency response. Feedback compares measured output with a reference and can improve disturbance rejection, accuracy and robustness when properly designed."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Measurement and protection",
+            "explanation": "Electrical measurements use calibrated instruments to measure voltage, current, power, energy and frequency. Instrument loading, accuracy, precision, range and uncertainty affect results. Protection detects abnormal conditions and isolates faults.",
+            "example": "A current transformer scales large line current to a safer measurable value for metering and protection."
+          },
+          {
+            "heading": "Electronics",
+            "explanation": "Semiconductor devices control current through junction behaviour and field effects. Diodes rectify, transistors amplify or switch, and power-electronic converters control electrical energy in forms such as AC, DC and variable-frequency output.",
+            "example": "A rectifier converts alternating voltage into a unidirectional output, often followed by filtering."
+          },
+          {
+            "heading": "Control systems",
+            "explanation": "Control engineering models dynamic systems using transfer functions, time response and frequency response. Feedback compares measured output with a reference and can improve disturbance rejection, accuracy and robustness when properly designed.",
+            "example": "A thermostat is a feedback controller: it compares measured temperature with a set point and adjusts heating."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Calibration",
+            "meaning": "Comparison of an instrument against a known reference."
+          },
+          {
+            "term": "Rectifier",
+            "meaning": "Circuit that converts AC to unidirectional electrical output."
+          },
+          {
+            "term": "Feedback",
+            "meaning": "Use of measured output to influence a system's control action."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Harold S. Black",
+            "idea": "Introduced the negative-feedback amplifier concept."
+          },
+          {
+            "scholar": "Walter Brattain",
+            "idea": "Co-inventor of the transistor, a foundation of modern electronics."
+          }
+        ],
+        "answerPractice": "Discuss the role of measurement, electronic conversion and feedback control in reliable electrical systems.",
+        "revisionPrompt": "Review instrument characteristics, semiconductor functions and closed-loop control."
+      },
+      "test": [
+        {
+          "q": "A rectifier is used to convert:",
+          "o": [
+            "DC to AC only",
+            "AC to a unidirectional output",
+            "Heat to current",
+            "Frequency to resistance"
+          ],
+          "a": 1,
+          "w": "Rectification produces a unidirectional output from alternating input."
+        },
+        {
+          "q": "A transistor can be used as:",
+          "o": [
+            "Only a resistor",
+            "An amplifier or switch",
+            "Only a transformer",
+            "A mechanical gear"
+          ],
+          "a": 1,
+          "w": "Transistors are widely used for signal amplification and electronic switching."
+        },
+        {
+          "q": "Negative feedback in a control system uses:",
+          "o": [
+            "Only the input signal",
+            "Output information to oppose the reference error",
+            "No measurement",
+            "An unrelated random signal"
+          ],
+          "a": 1,
+          "w": "Negative feedback compares output with reference and acts to reduce error."
+        },
+        {
+          "q": "Instrument accuracy refers to:",
+          "o": [
+            "Repeatability only",
+            "Closeness of a measurement to an accepted value",
+            "Display size",
+            "Battery capacity"
+          ],
+          "a": 1,
+          "w": "Accuracy describes closeness to the accepted reference value."
+        },
+        {
+          "q": "A current transformer is primarily used to:",
+          "o": [
+            "Increase power generation",
+            "Provide a scaled current for measurement and protection",
+            "Store electrical energy",
+            "Convert AC into sound"
+          ],
+          "a": 1,
+          "w": "Current transformers make large currents measurable by providing a reduced proportional secondary current."
+        }
+      ]
+    }
+  ],
+  "geology": [
+    {
+      "paper": "I",
+      "unit": "Physical geology, mineralogy and petrology",
+      "topics": [
+        "Earth structure and plate tectonics",
+        "Mineral properties and identification",
+        "Igneous, sedimentary and metamorphic rocks"
+      ],
+      "notes": [
+        "Earth's internal structure includes crust, mantle and core. Plate tectonics explains the global pattern of earthquakes, volcanoes, mountain belts and ocean basins through movement of lithospheric plates.",
+        "Minerals are naturally occurring crystalline substances with characteristic chemical composition and internal structure. Hardness, cleavage, fracture, lustre, streak and specific gravity assist identification.",
+        "Petrology examines the origin, composition and evolution of rocks. Igneous rocks crystallise from magma or lava, sedimentary rocks form through deposition and lithification, and metamorphic rocks change under heat, pressure and fluids without complete melting."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Earth processes",
+            "explanation": "Earth's internal structure includes crust, mantle and core. Plate tectonics explains the global pattern of earthquakes, volcanoes, mountain belts and ocean basins through movement of lithospheric plates.",
+            "example": "Convergent plate boundaries can generate subduction zones, volcanic arcs and mountain-building processes."
+          },
+          {
+            "heading": "Mineralogy",
+            "explanation": "Minerals are naturally occurring crystalline substances with characteristic chemical composition and internal structure. Hardness, cleavage, fracture, lustre, streak and specific gravity assist identification.",
+            "example": "Quartz has hardness 7 on the Mohs scale and lacks cleavage."
+          },
+          {
+            "heading": "Petrology",
+            "explanation": "Petrology examines the origin, composition and evolution of rocks. Igneous rocks crystallise from magma or lava, sedimentary rocks form through deposition and lithification, and metamorphic rocks change under heat, pressure and fluids without complete melting.",
+            "example": "Granite is typically coarse-grained intrusive igneous rock, while slate forms by low-grade metamorphism of fine-grained protoliths."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Lithosphere",
+            "meaning": "Rigid outer layer comprising crust and uppermost mantle."
+          },
+          {
+            "term": "Cleavage",
+            "meaning": "Tendency of a mineral to split along planes of weakness."
+          },
+          {
+            "term": "Metamorphism",
+            "meaning": "Mineralogical and textural change in rock due to heat, pressure or fluids."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Alfred Wegener",
+            "idea": "Proposed continental drift, a precursor to plate tectonic theory."
+          },
+          {
+            "scholar": "James Hutton",
+            "idea": "Helped establish modern geology and uniformitarian reasoning."
+          }
+        ],
+        "answerPractice": "Explain how plate tectonics and the rock cycle connect internal Earth processes with surface geology.",
+        "revisionPrompt": "Revise plate boundaries, mineral identification and the three major rock classes."
+      },
+      "test": [
+        {
+          "q": "The lithosphere consists of:",
+          "o": [
+            "Crust and rigid uppermost mantle",
+            "Entire mantle",
+            "Outer core only",
+            "Atmosphere and crust"
+          ],
+          "a": 0,
+          "w": "The lithosphere is the rigid outer shell of Earth."
+        },
+        {
+          "q": "The Mohs scale measures mineral:",
+          "o": [
+            "Density",
+            "Hardness",
+            "Cleavage angle",
+            "Radioactivity"
+          ],
+          "a": 1,
+          "w": "Mohs hardness compares resistance to scratching."
+        },
+        {
+          "q": "Granite is generally classified as:",
+          "o": [
+            "Sedimentary",
+            "Intrusive igneous",
+            "Metamorphic",
+            "Unconsolidated sediment"
+          ],
+          "a": 1,
+          "w": "Granite crystallises slowly at depth, producing coarse grains."
+        },
+        {
+          "q": "Subduction is most closely associated with:",
+          "o": [
+            "Divergent plate boundaries only",
+            "Convergent plate boundaries",
+            "Transform boundaries only",
+            "Stable continental interiors"
+          ],
+          "a": 1,
+          "w": "At convergent boundaries, one plate may descend beneath another."
+        },
+        {
+          "q": "Metamorphic rocks form mainly through:",
+          "o": [
+            "Complete combustion",
+            "Changes due to heat, pressure and fluids",
+            "Direct freezing of seawater",
+            "Wind transport alone"
+          ],
+          "a": 1,
+          "w": "Metamorphism alters minerals and textures without necessarily melting the whole rock."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Stratigraphy, palaeontology and economic geology",
+      "topics": [
+        "Geological time and stratigraphic principles",
+        "Fossils and evolution of life",
+        "Ore deposits, petroleum and groundwater geology"
+      ],
+      "notes": [
+        "Stratigraphy interprets the sequence, age and correlation of rock layers. Relative dating uses principles such as superposition and cross-cutting relationships; radiometric methods provide numerical ages based on radioactive decay.",
+        "Fossils document ancient organisms, environments and evolutionary change. Index fossils are useful for correlating strata because they are geographically widespread and existed for a relatively limited geological interval.",
+        "Economic geology studies the origin and distribution of useful Earth materials, including metallic ores, industrial minerals, fossil fuels and groundwater. Exploration integrates geological mapping, geochemistry, geophysics and environmental assessment."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Stratigraphy and time",
+            "explanation": "Stratigraphy interprets the sequence, age and correlation of rock layers. Relative dating uses principles such as superposition and cross-cutting relationships; radiometric methods provide numerical ages based on radioactive decay.",
+            "example": "In an undisturbed sedimentary sequence, lower beds are generally older than beds above them."
+          },
+          {
+            "heading": "Palaeontology",
+            "explanation": "Fossils document ancient organisms, environments and evolutionary change. Index fossils are useful for correlating strata because they are geographically widespread and existed for a relatively limited geological interval.",
+            "example": "Marine microfossils can help correlate sedimentary layers and reconstruct past environments."
+          },
+          {
+            "heading": "Economic geology",
+            "explanation": "Economic geology studies the origin and distribution of useful Earth materials, including metallic ores, industrial minerals, fossil fuels and groundwater. Exploration integrates geological mapping, geochemistry, geophysics and environmental assessment.",
+            "example": "Ore-forming processes include magmatic concentration, hydrothermal activity, sedimentary deposition and weathering."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Superposition",
+            "meaning": "Principle that, in an undisturbed sequence, older strata lie beneath younger strata."
+          },
+          {
+            "term": "Index fossil",
+            "meaning": "Fossil useful for stratigraphic correlation due to broad distribution and limited time range."
+          },
+          {
+            "term": "Hydrogeology",
+            "meaning": "Study of groundwater occurrence, movement and quality."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "William Smith",
+            "idea": "Pioneered geological mapping and fossil-based stratigraphic correlation."
+          },
+          {
+            "scholar": "Charles Lyell",
+            "idea": "Advanced uniformitarian geology and interpretation of Earth history."
+          }
+        ],
+        "answerPractice": "Assess how stratigraphy and fossils reconstruct Earth's history and guide resource exploration.",
+        "revisionPrompt": "Review relative dating, index fossils and major ore-forming processes."
+      },
+      "test": [
+        {
+          "q": "The principle of superposition applies most directly to:",
+          "o": [
+            "Undisturbed layered rocks",
+            "Molten magma",
+            "Cloud formations",
+            "Faults alone"
+          ],
+          "a": 0,
+          "w": "In an undisturbed sedimentary sequence, older beds are below younger beds."
+        },
+        {
+          "q": "An index fossil is most useful when it has:",
+          "o": [
+            "A very long time range",
+            "Wide distribution and short geological range",
+            "No distinctive features",
+            "Only local occurrence"
+          ],
+          "a": 1,
+          "w": "Wide geographic distribution and limited time range make correlation more precise."
+        },
+        {
+          "q": "Radiometric dating uses:",
+          "o": [
+            "Mineral colour alone",
+            "Radioactive decay and measured isotope relationships",
+            "Current rainfall",
+            "Rock hardness only"
+          ],
+          "a": 1,
+          "w": "Radioactive decay systems provide numerical age estimates when assumptions are met."
+        },
+        {
+          "q": "Hydrogeology is concerned with:",
+          "o": [
+            "Atmospheric winds",
+            "Groundwater occurrence and movement",
+            "Volcanic ash only",
+            "Animal breeding"
+          ],
+          "a": 1,
+          "w": "Hydrogeology studies groundwater in geological materials."
+        },
+        {
+          "q": "Hydrothermal ore deposits form through:",
+          "o": [
+            "Circulation and deposition from hot fluids",
+            "Only plant decay",
+            "Wind erosion of sand",
+            "Freezing of surface water"
+          ],
+          "a": 0,
+          "w": "Hot aqueous fluids can transport and deposit metals in fractures and host rocks."
+        }
+      ]
+    }
+  ],
+  "law": [
+    {
+      "paper": "I",
+      "unit": "Constitutional law, administrative law and legal methods",
+      "topics": [
+        "Constitutional structure and fundamental rights",
+        "Separation of powers and judicial review",
+        "Administrative action, delegated legislation and natural justice"
+      ],
+      "notes": [
+        "Constitutional law studies the structure of the state, distribution of public power, rights and limits on government. In India, constitutional interpretation connects the Preamble, Fundamental Rights, Directive Principles, federal arrangements and institutional checks.",
+        "Legislatures make laws, the executive implements them and courts adjudicate disputes, while the constitutional design includes checks and balances. Judicial review assesses the legality and constitutionality of public action.",
+        "Administrative law regulates public authorities through legality, fair procedure, reasoned decisions and review. Natural justice commonly includes the rule against bias and the opportunity to be heard, subject to context and lawful exceptions."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Constitutional framework",
+            "explanation": "Constitutional law studies the structure of the state, distribution of public power, rights and limits on government. In India, constitutional interpretation connects the Preamble, Fundamental Rights, Directive Principles, federal arrangements and institutional checks.",
+            "example": "A law affecting a protected right may be tested against constitutional limitations and applicable judicial standards."
+          },
+          {
+            "heading": "Institutions and review",
+            "explanation": "Legislatures make laws, the executive implements them and courts adjudicate disputes, while the constitutional design includes checks and balances. Judicial review assesses the legality and constitutionality of public action.",
+            "example": "Judicial review can examine whether a public authority acted within its constitutional and statutory powers."
+          },
+          {
+            "heading": "Administrative law",
+            "explanation": "Administrative law regulates public authorities through legality, fair procedure, reasoned decisions and review. Natural justice commonly includes the rule against bias and the opportunity to be heard, subject to context and lawful exceptions.",
+            "example": "Affected persons may be entitled to notice and a meaningful opportunity to respond before an adverse administrative decision."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Judicial review",
+            "meaning": "Court scrutiny of the legality or constitutionality of laws and public action."
+          },
+          {
+            "term": "Natural justice",
+            "meaning": "Procedural fairness principles including hearing and absence of bias."
+          },
+          {
+            "term": "Delegated legislation",
+            "meaning": "Rules made by an authorised body under power delegated by a legislature."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "A.V. Dicey",
+            "idea": "Influential account of the rule of law and constitutional government."
+          },
+          {
+            "scholar": "H.M. Seervai",
+            "idea": "Major Indian constitutional law scholar."
+          }
+        ],
+        "answerPractice": "Discuss how constitutional limits and administrative fairness constrain public power.",
+        "revisionPrompt": "Revise constitutional review, separation of powers and natural justice."
+      },
+      "test": [
+        {
+          "q": "The principle of rule of law is associated with:",
+          "o": [
+            "Arbitrary public power",
+            "Government under law and legal accountability",
+            "Unreviewable executive discretion",
+            "Suspension of all courts"
+          ],
+          "a": 1,
+          "w": "Rule of law requires public power to be exercised within a legal framework."
+        },
+        {
+          "q": "Judicial review concerns:",
+          "o": [
+            "Only election campaigning",
+            "Legality and constitutionality of public action",
+            "Preparation of budgets",
+            "Private contracts only"
+          ],
+          "a": 1,
+          "w": "Courts may review public action for compliance with constitutional and legal limits."
+        },
+        {
+          "q": "Natural justice commonly includes:",
+          "o": [
+            "Right to be heard",
+            "Automatic conviction",
+            "Secret evidence in every case",
+            "No reasons for decisions"
+          ],
+          "a": 0,
+          "w": "A fair opportunity to be heard is a core procedural fairness principle."
+        },
+        {
+          "q": "Delegated legislation is made:",
+          "o": [
+            "Without any parent law",
+            "Under authority conferred by legislation",
+            "Only by courts",
+            "Only by private companies"
+          ],
+          "a": 1,
+          "w": "A legislature may authorise rules within the scope and limits of a parent statute."
+        },
+        {
+          "q": "Separation of powers aims to:",
+          "o": [
+            "Concentrate every function in one office",
+            "Distribute public functions and create institutional checks",
+            "Remove accountability",
+            "Prevent judicial interpretation"
+          ],
+          "a": 1,
+          "w": "Division of functions helps restrain concentration and support accountability."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Criminal law, contract, tort and legal rights",
+      "topics": [
+        "Elements of offences and principles of criminal responsibility",
+        "Formation and performance of contracts",
+        "Tortious liability, remedies and consumer protection"
+      ],
+      "notes": [
+        "Criminal law defines prohibited conduct and establishes procedures and punishments. Liability generally requires proof of prohibited conduct and the required mental element, subject to offence-specific statutory rules and recognised exceptions.",
+        "Contract law governs legally enforceable agreements. Offer, acceptance, consideration, capacity, free consent and lawful object are central concepts. Remedies may include damages and, where appropriate, specific relief.",
+        "Tort law provides civil remedies for wrongful harm independent of contract, including negligence and other recognised causes of action. Consumer law addresses unfair practices, defective goods and deficient services through statutory mechanisms."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Criminal law",
+            "explanation": "Criminal law defines prohibited conduct and establishes procedures and punishments. Liability generally requires proof of prohibited conduct and the required mental element, subject to offence-specific statutory rules and recognised exceptions.",
+            "example": "The distinction between intention, knowledge, negligence and strict liability depends on the legal definition of the offence."
+          },
+          {
+            "heading": "Contract law",
+            "explanation": "Contract law governs legally enforceable agreements. Offer, acceptance, consideration, capacity, free consent and lawful object are central concepts. Remedies may include damages and, where appropriate, specific relief.",
+            "example": "An agreement made without genuine consent may be voidable or otherwise affected under applicable law."
+          },
+          {
+            "heading": "Torts and consumer protection",
+            "explanation": "Tort law provides civil remedies for wrongful harm independent of contract, including negligence and other recognised causes of action. Consumer law addresses unfair practices, defective goods and deficient services through statutory mechanisms.",
+            "example": "Negligence analysis commonly considers duty, breach, causation and legally recognised damage."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Consideration",
+            "meaning": "Something of value recognised by law and exchanged as part of a contract."
+          },
+          {
+            "term": "Mens rea",
+            "meaning": "The mental element required for a particular criminal offence."
+          },
+          {
+            "term": "Negligence",
+            "meaning": "Failure to take legally required care, causing actionable harm."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Oliver Wendell Holmes Jr.",
+            "idea": "Influential legal thinker on common law and legal reasoning."
+          },
+          {
+            "scholar": "H.L.A. Hart",
+            "idea": "Major scholar of legal systems, rules and legal positivism."
+          }
+        ],
+        "answerPractice": "Compare criminal responsibility, contractual obligation and tortious liability as distinct legal frameworks.",
+        "revisionPrompt": "Revise offence elements, contract formation and negligence analysis."
+      },
+      "test": [
+        {
+          "q": "Mens rea refers to:",
+          "o": [
+            "The physical act alone",
+            "The required mental element of an offence",
+            "The court building",
+            "The sentence imposed"
+          ],
+          "a": 1,
+          "w": "Mens rea describes the mental element required by the offence definition."
+        },
+        {
+          "q": "A valid contract generally requires:",
+          "o": [
+            "Offer and acceptance with other legal requirements",
+            "Only a handshake in every case",
+            "An unlawful object",
+            "No capacity of parties"
+          ],
+          "a": 0,
+          "w": "Contract formation depends on agreement and other requirements such as capacity and lawful object."
+        },
+        {
+          "q": "Negligence generally involves:",
+          "o": [
+            "A duty and breach causing legally recognised damage",
+            "Only a disagreement",
+            "A criminal conviction in every case",
+            "A written contract in all cases"
+          ],
+          "a": 0,
+          "w": "Negligence analysis usually examines duty, breach, causation and damage."
+        },
+        {
+          "q": "A contract made under coercion may be:",
+          "o": [
+            "Always automatically performed",
+            "Affected by lack of free consent",
+            "A criminal statute",
+            "A property tax"
+          ],
+          "a": 1,
+          "w": "Coercion can undermine free consent and affect enforceability under applicable law."
+        },
+        {
+          "q": "Consumer protection law primarily addresses:",
+          "o": [
+            "Only international borders",
+            "Consumer rights and remedies for unfair practices or deficient goods/services",
+            "Only criminal sentencing",
+            "Only land registration"
+          ],
+          "a": 1,
+          "w": "Consumer protection regimes provide rights and remedies for specified market harms."
+        }
+      ]
+    }
+  ],
+  "management": [
+    {
+      "paper": "I",
+      "unit": "Management thought, organisational behaviour and human resources",
+      "topics": [
+        "Evolution of management theory",
+        "Motivation, leadership and group behaviour",
+        "Human resource planning and performance management"
+      ],
+      "notes": [
+        "Management coordinates people and resources through planning, organising, staffing, directing and controlling. Classical approaches emphasise structure and efficiency; behavioural approaches examine motivation, groups and leadership; systems and contingency views stress context and interdependence.",
+        "Organisational behaviour studies individuals, groups and structures at work. Motivation, communication, power, culture, conflict and leadership influence employee experience and organisational outcomes.",
+        "Human resource management covers workforce planning, recruitment, selection, development, evaluation, compensation and employee relations. Fair processes and capability building align individual skills with organisational needs."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Management foundations",
+            "explanation": "Management coordinates people and resources through planning, organising, staffing, directing and controlling. Classical approaches emphasise structure and efficiency; behavioural approaches examine motivation, groups and leadership; systems and contingency views stress context and interdependence.",
+            "example": "A project team uses planning to set objectives, organising to allocate work and control to compare delivery with targets."
+          },
+          {
+            "heading": "Organisational behaviour",
+            "explanation": "Organisational behaviour studies individuals, groups and structures at work. Motivation, communication, power, culture, conflict and leadership influence employee experience and organisational outcomes.",
+            "example": "A team leader can improve role clarity through regular feedback and transparent goals."
+          },
+          {
+            "heading": "Human resources",
+            "explanation": "Human resource management covers workforce planning, recruitment, selection, development, evaluation, compensation and employee relations. Fair processes and capability building align individual skills with organisational needs.",
+            "example": "Structured interviews and job-related assessment criteria can improve consistency in recruitment."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Span of control",
+            "meaning": "Number of direct reports supervised by a manager."
+          },
+          {
+            "term": "Organisational culture",
+            "meaning": "Shared assumptions, values and norms influencing behaviour in an organisation."
+          },
+          {
+            "term": "Human resource planning",
+            "meaning": "Forecasting workforce requirements and aligning people capabilities with organisational goals."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Henri Fayol",
+            "idea": "Outlined influential principles and functions of management."
+          },
+          {
+            "scholar": "Mary Parker Follett",
+            "idea": "Emphasised coordination, participation and constructive conflict resolution."
+          }
+        ],
+        "answerPractice": "Evaluate how management theories and organisational behaviour concepts influence workplace effectiveness.",
+        "revisionPrompt": "Review management functions, motivation, leadership and HR lifecycle."
+      },
+      "test": [
+        {
+          "q": "Which is a traditional management function?",
+          "o": [
+            "Planning",
+            "Photosynthesis",
+            "Sedimentation",
+            "Radiation"
+          ],
+          "a": 0,
+          "w": "Planning is a core management function."
+        },
+        {
+          "q": "Organisational behaviour primarily studies:",
+          "o": [
+            "Only accounting entries",
+            "People, groups and structures in organisations",
+            "Only product chemistry",
+            "Only national income"
+          ],
+          "a": 1,
+          "w": "It examines individual and group behaviour within organisational contexts."
+        },
+        {
+          "q": "Recruitment is the process of:",
+          "o": [
+            "Attracting potential applicants",
+            "Paying dividends",
+            "Auditing inventory",
+            "Setting monetary policy"
+          ],
+          "a": 0,
+          "w": "Recruitment aims to attract a pool of suitable applicants."
+        },
+        {
+          "q": "A contingency approach suggests that:",
+          "o": [
+            "One management method fits all situations",
+            "Management practices should fit the context",
+            "Organisations have no environment",
+            "Leadership is irrelevant"
+          ],
+          "a": 1,
+          "w": "Contingency thinking links appropriate methods to situational conditions."
+        },
+        {
+          "q": "Performance appraisal is primarily used to:",
+          "o": [
+            "Assess work performance against relevant expectations",
+            "Replace all training",
+            "Avoid feedback",
+            "Guarantee promotion"
+          ],
+          "a": 0,
+          "w": "Appraisal supports feedback, development and performance decisions."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Strategic management, marketing and operations",
+      "topics": [
+        "Environmental analysis and strategy formulation",
+        "Marketing research, segmentation and positioning",
+        "Operations, quality and supply-chain management"
+      ],
+      "notes": [
+        "Strategic management analyses internal capabilities and external conditions, defines long-term direction, selects competitive or public-value strategies and evaluates implementation. Tools such as SWOT structure diagnosis but do not replace evidence.",
+        "Marketing begins with understanding customer needs and value. Segmentation divides a market into meaningful groups; targeting selects priority groups; positioning develops a distinctive value proposition. The marketing mix links product, price, place and promotion.",
+        "Operations management transforms inputs into goods and services. Capacity, inventory, process design, quality, scheduling and supply-chain coordination affect cost and reliability. Continuous improvement uses measurement and feedback."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Strategy",
+            "explanation": "Strategic management analyses internal capabilities and external conditions, defines long-term direction, selects competitive or public-value strategies and evaluates implementation. Tools such as SWOT structure diagnosis but do not replace evidence.",
+            "example": "A service organisation may use a SWOT analysis to identify internal capabilities and external constraints."
+          },
+          {
+            "heading": "Marketing",
+            "explanation": "Marketing begins with understanding customer needs and value. Segmentation divides a market into meaningful groups; targeting selects priority groups; positioning develops a distinctive value proposition. The marketing mix links product, price, place and promotion.",
+            "example": "A firm can tailor product features and communication to different customer segments."
+          },
+          {
+            "heading": "Operations and quality",
+            "explanation": "Operations management transforms inputs into goods and services. Capacity, inventory, process design, quality, scheduling and supply-chain coordination affect cost and reliability. Continuous improvement uses measurement and feedback.",
+            "example": "A process map can reveal bottlenecks and unnecessary waiting in a service workflow."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "SWOT",
+            "meaning": "Framework examining strengths, weaknesses, opportunities and threats."
+          },
+          {
+            "term": "Segmentation",
+            "meaning": "Dividing a market into groups with distinct needs or characteristics."
+          },
+          {
+            "term": "Supply chain",
+            "meaning": "Network of organisations and activities involved in sourcing, transformation and delivery."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Michael Porter",
+            "idea": "Developed influential frameworks for competitive strategy and industry analysis."
+          },
+          {
+            "scholar": "W. Edwards Deming",
+            "idea": "Promoted quality management and continuous improvement."
+          }
+        ],
+        "answerPractice": "Explain how strategy, customer value and operations combine to create sustainable performance.",
+        "revisionPrompt": "Revise SWOT, STP, marketing mix and continuous quality improvement."
+      },
+      "test": [
+        {
+          "q": "SWOT analysis examines:",
+          "o": [
+            "Strengths, weaknesses, opportunities and threats",
+            "Sales, wages, output and taxes",
+            "Supply, water, oil and transport",
+            "Science, weather, output and time"
+          ],
+          "a": 0,
+          "w": "SWOT structures internal strengths and weaknesses alongside external opportunities and threats."
+        },
+        {
+          "q": "Market segmentation means:",
+          "o": [
+            "Combining all customers into one group",
+            "Dividing a market into meaningful customer groups",
+            "Setting only one price",
+            "Eliminating market research"
+          ],
+          "a": 1,
+          "w": "Segmentation groups customers with related needs or characteristics."
+        },
+        {
+          "q": "The traditional marketing mix is commonly represented by:",
+          "o": [
+            "4Ps",
+            "3Rs",
+            "5Cs only",
+            "GDP"
+          ],
+          "a": 0,
+          "w": "The traditional mix comprises product, price, place and promotion."
+        },
+        {
+          "q": "A bottleneck is:",
+          "o": [
+            "A stage that limits overall process throughput",
+            "A marketing slogan",
+            "A financial audit",
+            "A type of market segment"
+          ],
+          "a": 0,
+          "w": "The capacity constraint restricts the output of the entire process."
+        },
+        {
+          "q": "Continuous improvement is associated with:",
+          "o": [
+            "Repeated learning and process refinement",
+            "Avoiding measurement",
+            "No customer feedback",
+            "Permanent process freezing"
+          ],
+          "a": 0,
+          "w": "Continuous improvement uses evidence and feedback to improve processes over time."
+        }
+      ]
+    }
+  ],
+  "mechanical engineering": [
+    {
+      "paper": "I",
+      "unit": "Engineering mechanics, thermodynamics and fluid mechanics",
+      "topics": [
+        "Statics and dynamics of mechanical systems",
+        "First and second laws of thermodynamics",
+        "Fluid statics, flow and turbomachinery basics"
+      ],
+      "notes": [
+        "Mechanical engineering applies force, motion, energy and material principles to machines and structures. Equilibrium, kinematics, kinetics, work-energy methods and momentum principles provide tools to analyse systems.",
+        "Thermodynamics studies energy, heat, work and properties of systems. The first law balances energy; the second law introduces entropy and limits the efficiency of energy conversion.",
+        "Fluid mechanics studies fluids at rest and in motion. Pressure, buoyancy, continuity, momentum and energy equations underpin pipes, pumps, turbines and aerodynamic applications."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Mechanical systems",
+            "explanation": "Mechanical engineering applies force, motion, energy and material principles to machines and structures. Equilibrium, kinematics, kinetics, work-energy methods and momentum principles provide tools to analyse systems.",
+            "example": "A rotating shaft transmits torque and power between machine components."
+          },
+          {
+            "heading": "Thermodynamics",
+            "explanation": "Thermodynamics studies energy, heat, work and properties of systems. The first law balances energy; the second law introduces entropy and limits the efficiency of energy conversion.",
+            "example": "A heat engine cannot convert all supplied heat into useful work in a cyclic process."
+          },
+          {
+            "heading": "Fluid mechanics",
+            "explanation": "Fluid mechanics studies fluids at rest and in motion. Pressure, buoyancy, continuity, momentum and energy equations underpin pipes, pumps, turbines and aerodynamic applications.",
+            "example": "Bernoulli's equation relates pressure, velocity and elevation for idealised steady incompressible flow along a streamline."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Torque",
+            "meaning": "Moment of a force that tends to rotate a body."
+          },
+          {
+            "term": "Entropy",
+            "meaning": "Thermodynamic state property associated with energy dispersal and irreversibility."
+          },
+          {
+            "term": "Reynolds number",
+            "meaning": "Dimensionless ratio characterising inertial relative to viscous effects in flow."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Sadi Carnot",
+            "idea": "Foundational work on heat engines and thermodynamic efficiency."
+          },
+          {
+            "scholar": "Ludwig Prandtl",
+            "idea": "Major contributor to fluid mechanics and boundary-layer theory."
+          }
+        ],
+        "answerPractice": "Explain how mechanics, thermodynamics and fluid principles support mechanical system design.",
+        "revisionPrompt": "Review torque-power relations, energy balances and fluid-flow assumptions."
+      },
+      "test": [
+        {
+          "q": "Mechanical power transmitted by a rotating shaft is related to:",
+          "o": [
+            "Torque and angular speed",
+            "Mass and temperature only",
+            "Pressure and colour",
+            "Length and density only"
+          ],
+          "a": 0,
+          "w": "Rotational power is the product of torque and angular speed."
+        },
+        {
+          "q": "The first law of thermodynamics expresses:",
+          "o": [
+            "Energy conservation",
+            "Entropy always decreases",
+            "Zero friction in all systems",
+            "Constant temperature in every process"
+          ],
+          "a": 0,
+          "w": "The first law is an energy balance."
+        },
+        {
+          "q": "A heat engine operating in a cycle cannot:",
+          "o": [
+            "Receive heat",
+            "Produce work",
+            "Convert all input heat into work",
+            "Reject heat"
+          ],
+          "a": 2,
+          "w": "The second law rules out complete conversion of heat from a single reservoir into work in a cyclic engine."
+        },
+        {
+          "q": "Reynolds number compares:",
+          "o": [
+            "Inertial and viscous effects",
+            "Pressure and temperature only",
+            "Heat and mass",
+            "Voltage and current"
+          ],
+          "a": 0,
+          "w": "Reynolds number is the ratio of inertial to viscous forces."
+        },
+        {
+          "q": "The continuity equation expresses conservation of:",
+          "o": [
+            "Mass",
+            "Colour",
+            "Electric potential",
+            "Entropy only"
+          ],
+          "a": 0,
+          "w": "Continuity is the statement of mass conservation in fluid flow."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Manufacturing, machine design and materials",
+      "topics": [
+        "Casting, forming, machining and joining processes",
+        "Machine elements, failure and design factors",
+        "Engineering materials and heat treatment"
+      ],
+      "notes": [
+        "Manufacturing converts raw material into components through casting, forming, machining, joining and additive methods. Process selection depends on geometry, tolerance, material, production volume, cost and environmental impact.",
+        "Machine design selects dimensions, materials and configurations to meet functional requirements while considering stresses, fatigue, wear, lubrication, manufacturability and safety factors.",
+        "Metals, polymers, ceramics and composites have different strength, stiffness, toughness, ductility, conductivity and corrosion behaviour. Heat treatment changes microstructure and properties in suitable alloys."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Manufacturing processes",
+            "explanation": "Manufacturing converts raw material into components through casting, forming, machining, joining and additive methods. Process selection depends on geometry, tolerance, material, production volume, cost and environmental impact.",
+            "example": "Machining removes material to achieve a required geometry and surface finish."
+          },
+          {
+            "heading": "Machine design",
+            "explanation": "Machine design selects dimensions, materials and configurations to meet functional requirements while considering stresses, fatigue, wear, lubrication, manufacturability and safety factors.",
+            "example": "A shaft design considers transmitted torque, bending loads, fatigue and stress concentration."
+          },
+          {
+            "heading": "Materials",
+            "explanation": "Metals, polymers, ceramics and composites have different strength, stiffness, toughness, ductility, conductivity and corrosion behaviour. Heat treatment changes microstructure and properties in suitable alloys.",
+            "example": "Quenching and tempering are used to modify the hardness and toughness of certain steels."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Fatigue",
+            "meaning": "Progressive damage under repeated or fluctuating loading."
+          },
+          {
+            "term": "Tolerance",
+            "meaning": "Permissible variation in a specified dimension or property."
+          },
+          {
+            "term": "Heat treatment",
+            "meaning": "Controlled heating and cooling used to change material microstructure and properties."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Henry Maudslay",
+            "idea": "Pioneer of precision machine tools and manufacturing methods."
+          },
+          {
+            "scholar": "W. Edwards Deming",
+            "idea": "Promoted process quality and continuous improvement."
+          }
+        ],
+        "answerPractice": "Evaluate the relationship between manufacturing choice, material behaviour and machine-component reliability.",
+        "revisionPrompt": "Revise process selection, fatigue, stress concentration and heat-treatment purposes."
+      },
+      "test": [
+        {
+          "q": "Machining is a process that generally:",
+          "o": [
+            "Adds material by chemical reaction only",
+            "Removes material to obtain shape and finish",
+            "Changes only colour",
+            "Eliminates dimensional control"
+          ],
+          "a": 1,
+          "w": "Machining removes material using cutting or abrasive processes."
+        },
+        {
+          "q": "Fatigue failure is associated with:",
+          "o": [
+            "Repeated or fluctuating loads",
+            "Only static compression at zero stress",
+            "No material defects ever",
+            "Only high temperature"
+          ],
+          "a": 0,
+          "w": "Fatigue develops under cyclic or fluctuating stress, sometimes below static strength."
+        },
+        {
+          "q": "A tolerance specifies:",
+          "o": [
+            "Permissible dimensional variation",
+            "The exact colour of a component",
+            "Only its market price",
+            "The name of the manufacturer"
+          ],
+          "a": 0,
+          "w": "Tolerance defines allowable dimensional variation."
+        },
+        {
+          "q": "Quenching is a heat-treatment step involving:",
+          "o": [
+            "Controlled rapid cooling",
+            "Only slow heating",
+            "No temperature change",
+            "Adding a lubricant"
+          ],
+          "a": 0,
+          "w": "Quenching cools heated material rapidly using a selected medium."
+        },
+        {
+          "q": "A composite material generally combines:",
+          "o": [
+            "Two or more distinct constituents to achieve useful properties",
+            "Only pure water",
+            "A single gas",
+            "Only identical metal grains"
+          ],
+          "a": 0,
+          "w": "Composites combine constituents, often a matrix and reinforcement, to obtain tailored properties."
+        }
+      ]
+    }
+  ],
+  "medical science": [
+    {
+      "paper": "I",
+      "unit": "Human anatomy, physiology and biochemistry",
+      "topics": [
+        "Organisation of the human body and major organ systems",
+        "Homeostasis and integrated physiology",
+        "Cellular metabolism and basic biochemistry"
+      ],
+      "notes": [
+        "Human anatomy studies structures from cells and tissues to organs and body systems. Standard anatomical terminology and planes support clear description of location and relationships.",
+        "Physiology examines how body systems function and maintain internal stability. Feedback mechanisms regulate variables such as temperature, blood glucose, blood pressure and fluid balance.",
+        "Biochemistry studies molecules and reactions of living systems. Proteins, carbohydrates, lipids and nucleic acids have distinct structures and functions; enzymes catalyse reactions and metabolism links energy release with biosynthesis."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Anatomical organisation",
+            "explanation": "Human anatomy studies structures from cells and tissues to organs and body systems. Standard anatomical terminology and planes support clear description of location and relationships.",
+            "example": "The cardiovascular system comprises the heart, blood and vessels working together to transport substances."
+          },
+          {
+            "heading": "Physiology and homeostasis",
+            "explanation": "Physiology examines how body systems function and maintain internal stability. Feedback mechanisms regulate variables such as temperature, blood glucose, blood pressure and fluid balance.",
+            "example": "Blood glucose is regulated through coordinated hormonal actions including insulin and glucagon."
+          },
+          {
+            "heading": "Biochemistry",
+            "explanation": "Biochemistry studies molecules and reactions of living systems. Proteins, carbohydrates, lipids and nucleic acids have distinct structures and functions; enzymes catalyse reactions and metabolism links energy release with biosynthesis.",
+            "example": "ATP acts as a transferable energy currency in many cellular processes."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Homeostasis",
+            "meaning": "Regulation that maintains internal conditions within functional ranges."
+          },
+          {
+            "term": "Enzyme",
+            "meaning": "Biological catalyst that speeds a reaction without being consumed."
+          },
+          {
+            "term": "ATP",
+            "meaning": "Adenosine triphosphate, a molecule central to cellular energy transfer."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Claude Bernard",
+            "idea": "Introduced foundational ideas about the internal environment of organisms."
+          },
+          {
+            "scholar": "Walter Cannon",
+            "idea": "Developed the concept and terminology of homeostasis."
+          }
+        ],
+        "answerPractice": "Explain how homeostatic feedback integrates organ-system function and cellular metabolism.",
+        "revisionPrompt": "Revise major organ systems, negative feedback and biomolecule functions."
+      },
+      "test": [
+        {
+          "q": "Homeostasis refers to:",
+          "o": [
+            "Maintaining internal conditions within functional ranges",
+            "Stopping all metabolism",
+            "Keeping every variable perfectly constant",
+            "Only body movement"
+          ],
+          "a": 0,
+          "w": "Homeostasis regulates internal conditions around appropriate ranges."
+        },
+        {
+          "q": "Which molecule is a central cellular energy carrier?",
+          "o": [
+            "DNA only",
+            "ATP",
+            "Cellulose only",
+            "Haemoglobin"
+          ],
+          "a": 1,
+          "w": "ATP transfers usable chemical energy in many cellular processes."
+        },
+        {
+          "q": "Enzymes primarily:",
+          "o": [
+            "Increase activation energy",
+            "Catalyse biochemical reactions",
+            "Become the final product of every reaction",
+            "Stop all metabolism"
+          ],
+          "a": 1,
+          "w": "Enzymes lower activation energy and are not consumed in the reaction."
+        },
+        {
+          "q": "Insulin is primarily associated with regulation of:",
+          "o": [
+            "Blood glucose",
+            "Bone length",
+            "Hearing",
+            "Skin pigmentation only"
+          ],
+          "a": 0,
+          "w": "Insulin promotes processes that lower circulating blood glucose."
+        },
+        {
+          "q": "The cardiovascular system includes:",
+          "o": [
+            "Heart, blood and blood vessels",
+            "Lungs only",
+            "Kidneys only",
+            "Brain and spinal cord only"
+          ],
+          "a": 0,
+          "w": "These structures form the body's blood-transport system."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Microbiology, pathology, pharmacology and public health foundations",
+      "topics": [
+        "Microorganisms and host response",
+        "Disease mechanisms and diagnostic principles",
+        "Medicines, prevention and population health"
+      ],
+      "notes": [
+        "Microbiology studies bacteria, viruses, fungi and parasites. Host defence includes physical barriers, innate immunity and adaptive immune responses involving cells and antibodies. Infection control combines hygiene, vaccination and appropriate public-health measures.",
+        "Pathology examines causes and mechanisms of disease and the structural and functional changes they produce. Diagnostic interpretation integrates clinical context with laboratory, imaging and tissue evidence.",
+        "Pharmacology studies how substances interact with biological systems, including mechanisms, therapeutic effects and adverse reactions. Public health focuses on prevention, population patterns, health promotion, environmental determinants and equitable service delivery."
+      ],
+      "lesson": {
+        "objective": "Understand core principles, connect them with applications and practise structured analytical explanation.",
+        "sections": [
+          {
+            "heading": "Microbiology and immunity",
+            "explanation": "Microbiology studies bacteria, viruses, fungi and parasites. Host defence includes physical barriers, innate immunity and adaptive immune responses involving cells and antibodies. Infection control combines hygiene, vaccination and appropriate public-health measures.",
+            "example": "Vaccination trains immune memory without requiring the person to experience the disease itself."
+          },
+          {
+            "heading": "Pathology",
+            "explanation": "Pathology examines causes and mechanisms of disease and the structural and functional changes they produce. Diagnostic interpretation integrates clinical context with laboratory, imaging and tissue evidence.",
+            "example": "Inflammation is a protective response that can be acute or chronic and may contribute to tissue damage if dysregulated."
+          },
+          {
+            "heading": "Pharmacology and public health",
+            "explanation": "Pharmacology studies how substances interact with biological systems, including mechanisms, therapeutic effects and adverse reactions. Public health focuses on prevention, population patterns, health promotion, environmental determinants and equitable service delivery.",
+            "example": "Epidemiology uses incidence and prevalence to describe disease occurrence in populations."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Innate immunity",
+            "meaning": "Rapid, broadly acting defence mechanisms present from birth."
+          },
+          {
+            "term": "Incidence",
+            "meaning": "Number of new cases in a population at risk over a specified period."
+          },
+          {
+            "term": "Prevalence",
+            "meaning": "Proportion or number of people with a condition at a particular time or over a period."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Edward Jenner",
+            "idea": "Pioneered vaccination against smallpox."
+          },
+          {
+            "scholar": "John Snow",
+            "idea": "Used epidemiological mapping to investigate a cholera outbreak."
+          }
+        ],
+        "answerPractice": "Discuss how microbiology, pathology and epidemiology contribute to disease prevention and health systems.",
+        "revisionPrompt": "Revise innate/adaptive immunity, incidence versus prevalence and rational pharmacology."
+      },
+      "test": [
+        {
+          "q": "Innate immunity is generally:",
+          "o": [
+            "Rapid and broadly acting",
+            "Only antibody-specific",
+            "Acquired only after vaccination",
+            "Absent in newborns"
+          ],
+          "a": 0,
+          "w": "Innate immune mechanisms provide rapid, non-specific first-line defence."
+        },
+        {
+          "q": "Incidence measures:",
+          "o": [
+            "All existing cases at a point in time",
+            "New cases over a specified period",
+            "Only deaths",
+            "Only hospital beds"
+          ],
+          "a": 1,
+          "w": "Incidence focuses on new cases occurring in a population at risk."
+        },
+        {
+          "q": "Prevalence measures:",
+          "o": [
+            "Only new cases",
+            "Existing cases in a population at a specified time or period",
+            "Only exposure to a pathogen",
+            "Only test accuracy"
+          ],
+          "a": 1,
+          "w": "Prevalence describes how widespread a condition is."
+        },
+        {
+          "q": "Vaccination primarily aims to:",
+          "o": [
+            "Create immune memory",
+            "Replace all hygiene practices",
+            "Treat every bacterial infection",
+            "Prevent the need for diagnosis"
+          ],
+          "a": 0,
+          "w": "Vaccines stimulate immune responses and memory that can protect against future exposure."
+        },
+        {
+          "q": "Epidemiology is primarily concerned with:",
+          "o": [
+            "Distribution and determinants of health events in populations",
+            "Only individual surgical techniques",
+            "Only drug manufacturing",
+            "Only hospital architecture"
+          ],
+          "a": 0,
+          "w": "Epidemiology studies patterns and determinants of health and disease in populations."
+        }
+      ]
+    }
   ]
 }
