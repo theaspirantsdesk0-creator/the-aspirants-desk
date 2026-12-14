@@ -833,6 +833,10 @@ try {
   // Allow the desktop sidebar's responsive transform to settle after the mobile-layout check.
   await page.waitForTimeout(350);
   const anbuuNav = page.locator('#sidebar a.nav-link[data-nav="anbuu"]');
+  const anbuuFolder = page.locator('#sidebar .nav-folder').filter({ has: anbuuNav });
+  if (await anbuuFolder.count() === 1 && !(await anbuuFolder.evaluate(el => el.open))) {
+    await anbuuFolder.locator(':scope > summary').click();
+  }
   if (await anbuuNav.count() !== 1) {
     throw new Error('Anbuu main-navigation tab is missing from the sidebar');
   }
