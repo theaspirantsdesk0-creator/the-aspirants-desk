@@ -27,12 +27,15 @@ jobs:
           mkdir -p build/reports
           python tools/pyq.py validate
           python tools/pyq.py report --output build/reports/pyq-coverage.json
+          python tools/audit_pyq_documents.py --inventory-report build/reports/pyq-document-coverage.json
       - name: Upload official PYQ coverage report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: official-pyq-coverage-report
-          path: build/reports/pyq-coverage.json
+          path: |
+            build/reports/pyq-coverage.json
+            build/reports/pyq-document-coverage.json
           if-no-files-found: error
           retention-days: 30
       - name: Generate practice-bank audit report
