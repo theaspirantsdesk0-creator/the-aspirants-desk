@@ -90,7 +90,7 @@ try {
     selectedExam: document.getElementById('globalExamSelector')?.value || '',
     feedExam: document.getElementById('nsDailyExam')?.textContent || '',
     cards: document.querySelectorAll('#nsDailyCards .ns-daily-card').length,
-    sourceLinks: [...document.querySelectorAll('#nsDailyCards .ns-daily-card a')].every(a => /^https:\\/\\//.test(a.href)),
+    sourceLinks: [...document.querySelectorAll('#nsDailyCards .ns-daily-card a')].every(a => a.href.startsWith('https://')),
     brainstorms: document.querySelectorAll('#nsDailyCards .ns-daily-brainstorm').length
   }));
   if (!dailyBriefAudit.section || !dailyBriefAudit.script || dailyBriefAudit.cards < 1 ||
