@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" role="img" aria-labelledby="title desc">
+<title id="title">A quiet study desk</title>
+<desc id="desc">An illustrated open book, stacked textbooks, pencil, reading lamp and small globe in calm green and sand colours.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#e6eee8"/></linearGradient>
+ <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9c98d"/><stop offset="1" stop-color="#bd8e48"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7eaa96"/><stop offset="1" stop-color="#315f52"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<ellipse cx="470" cy="545" rx="365" ry="35" fill="#132d27" opacity=".14" filter="url(#shadow)"/>
+<path d="M90 520H850" stroke="#c9d8cd" stroke-width="12" stroke-linecap="round"/>
+<!-- stack of books -->
+<g transform="translate(82 370)">
+ <path d="M15 72L222 45l42 35L54 116z" fill="#315f52"/>
+ <path d="M54 116l210-36v24L54 143z" fill="#244b42"/>
+ <path d="M15 72l39 44v27L15 98z" fill="#9fc1aa"/>
+ <path d="M38 25l204-23 31 32L68 66z" fill="#e4bf79"/>
+ <path d="M68 66L273 34v22L68 88z" fill="#b88747"/>
+ <path d="M38 25l30 41v22L38 47z" fill="#f0d9a7"/>
+ <path d="M58 3l180-20 30 26L87 36z" fill="#8ba99a"/>
+ <path d="M87 36l181-27v22L87 59z" fill="#456e5f"/>
+ <path d="M58 3l29 33v23L58 26z" fill="#c6d7ca"/>
+</g>
+<!-- open book -->
+<g transform="translate(285 235)">
+ <path d="M0 80c72-48 146-51 216-15v190C144 217 72 220 0 267z" fill="url(#paper)" stroke="#7e9f8c" stroke-width="7"/>
+ <path d="M216 65c72-36 145-33 218 15v187c-73-47-146-50-218-12z" fill="#f9faf2" stroke="#7e9f8c" stroke-width="7"/>
+ <path d="M216 65v190" stroke="#b6c9bb" stroke-width="6"/>
+ <g stroke="#b3c8b9" stroke-width="5" stroke-linecap="round">
+  <path d="M34 112c52-24 106-26 151-12M34 146c52-23 106-25 151-11M34 180c52-23 106-25 151-11M34 214c52-23 106-25 151-11"/>
+  <path d="M249 112c52-24 106-26 151-12M249 146c52-23 106-25 151-11M249 180c52-23 106-25 151-11M249 214c52-23 106-25 151-11"/>
+ </g>
+ <path d="M193 83q23-12 46-18M238 248q-22-14-44-13" stroke="#e0bc75" stroke-width="5" fill="none"/>
+</g>
+<!-- lamp -->
+<g transform="translate(665 62)">
+ <path d="M98 72L37 188" stroke="#d5b36f" stroke-width="18" stroke-linecap="round"/>
+ <path d="M37 188l-18 137" stroke="#d5b36f" stroke-width="18" stroke-linecap="round"/>
+ <path d="M-4 327h94" stroke="#315f52" stroke-width="18" stroke-linecap="round"/>
+ <path d="M37 2c65-5 108 31 113 79L54 118C20 87 8 39 37 2z" fill="url(#green)"/>
+ <path d="M55 115l96-34" stroke="#264b40" stroke-width="8" stroke-linecap="round"/>
+ <path d="M39 123l45 10" stroke="#efdcac" stroke-width="8" stroke-linecap="round"/>
+</g>
+<!-- globe -->
+<g transform="translate(737 375)">
+ <circle cx="48" cy="45" r="42" fill="#8fb3a0" stroke="#315f52" stroke-width="6"/>
+ <path d="M20 20q22-13 31 5l-10 11 6 9-14 3-7 23M61 8q-9 15 2 24l17 3M86 47L68 54 73 75" fill="#e1c38b" stroke="#315f52" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M48 87v35M20 124h57" stroke="#315f52" stroke-width="7" stroke-linecap="round"/>
+</g>
+<!-- pencil -->
+<g transform="translate(520 445) rotate(-17)">
+ <rect x="0" y="0" width="168" height="15" rx="7" fill="#d9a74e"/>
+ <path d="M168 0l29 7-29 8z" fill="#c9b093"/>
+ <path d="M193 7l9 0-9 3z" fill="#455a50"/>
+ <path d="M9 0v15" stroke="#f5e1b7" stroke-width="3"/>
+</g>
+<path d="M115 177c18-41 43-58 69-52-1 31-23 58-69 52zM145 157c9-35 36-50 62-46-7 32-27 48-62 46z" fill="#8fb29c" opacity=".75"/>
+<path d="M129 181q28-40 69-67" stroke="#426e5b" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>
