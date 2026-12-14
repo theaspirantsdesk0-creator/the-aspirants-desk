@@ -123,3 +123,10 @@
  #notesStudio .ns-revision-test-head{align-items:stretch}
  #notesStudio .ns-revision-test-head>.btn{align-self:flex-start}
 }
+
+/* Fast search across English and Tamil subject glossary entries. */
+#notesStudio .ns-glossary-search{display:grid;gap:.3rem;max-width:44rem;margin:.8rem 0}
+#notesStudio .ns-glossary-search>span{font-size:.85rem;font-weight:650;color:var(--ink)}
+#notesStudio .ns-glossary-search input{width:100%;max-width:100%;box-sizing:border-box}
+#notesStudio .ns-glossary-search small{color:var(--muted);font-size:.78rem;line-height:1.45}
+#notesStudio .ns-glossary-term[hidden],#notesStudio .ns-subject-glossary[hidden]{display:none!important}
