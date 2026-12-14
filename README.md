@@ -112,7 +112,7 @@ The deployed reminder functions and scheduled job exist, but the live `public.pu
 - The AI Mains evaluator derives the final practice mark from its five rubric scores (each out of four), then scales that total to the requested question marks. Feedback remains formative and is not an official UPSC score.
 - The authentication listener in `index.html` schedules learner-data refresh outside the synchronous Supabase auth callback to avoid refresh-lock deadlocks.
 - Sign-in and sign-up preserve the exact password entered (including intentional leading/trailing spaces). Sign-out is scoped to the current browser/device so it does not unexpectedly log the learner out elsewhere. If local session removal fails, the signed-in state is retained; a remote revocation warning is logged when the local session has already been cleared.
-- The current service-worker cache version is `desk-v89-exam-specific-curriculum-packs`.
+- The current service-worker cache version is `desk-v90-curriculum-loader-cache-bust`.
 - The browser subscribes from the Dashboard's **Daily study reminder** card after a learner signs in and grants browser notification permission.
 - Each browser/device needs its own subscription. Reminders are sent at the selected local time and are skipped when the account has saved study activity that day.
 - The VAPID private key and cron secret must remain in Supabase Edge Function secrets. Never commit them.
@@ -148,4 +148,4 @@ The official PYQ view now merges the static verified archive with live Supabase 
 
 Current database audit (14 December 2026): **319 published, source-verified non-verbatim topic references** in `public.pyq_questions`, matching the 319 static archive records. The 2,575-row paper inventory tracks source coverage separately: 33 verified official PDFs, 76 source-found links and 2,466 unchecked records. Question-level references do not imply that complete official paper text or answer keys have been imported. No generated or coaching questions are promoted as official UPSC PYQs.
 
-The PYQ UI and publication rules are checked by the project quality workflow. Current service-worker version: `desk-v89-exam-specific-curriculum-packs`.
+The PYQ UI and publication rules are checked by the project quality workflow. Current service-worker version: `desk-v90-curriculum-loader-cache-bust`.

@@ -4,8 +4,19 @@ const base = process.env.DESK_BASE_URL || 'https://theaspirantsdesk0-creator.git
 const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
 const pageErrors = [];
+const consoleErrors = [];
 const failedLocalRequests = [];
+const failedLocalResponses = [];
+const curriculumResponses = [];
 page.on('pageerror', error => pageErrors.push(error.message));
+page.on('console', message => { if (message.type() === 'error' && /exam-curricula|TAD_REGISTER_EXAM_CURRICULUM/i.test(message.text())) consoleErrors.push(message.text()); });
+page.on('response', response => {
+  const url = response.url();
+  if (new URL(url).origin === new URL(base).origin && /assets\/js\/exam-curricula\//.test(url)) {
+    curriculumResponses.push({ url, status: response.status() });
+    if (!response.ok()) failedLocalResponses.push(url + ' :: HTTP ' + response.status());
+  }
+});
 page.on('requestfailed', request => {
   if (new URL(request.url()).origin === new URL(base).origin) failedLocalRequests.push(request.url() + ' :: ' + (request.failure()?.errorText || 'failed'));
 });
@@ -53,10 +64,15 @@ try {
         examWorkspaceController: Boolean(document.querySelector('script[src="assets/js/exam-experience.js"]')),
         readerTheme: Boolean(document.querySelector('link[href="assets/css/reader-first-theme.css"]')),
         examUpdatesRenderer: typeof window.TAD_RENDER_EXAM_UPDATES === 'function',
+        curriculumRegistry: typeof window.TAD_REGISTER_EXAM_CURRICULUM,
+        curriculumCount: Object.keys(window.TAD?.EXAM_CURRICULA || {}).length,
+        loadedCurricula: Object.keys(window.TAD?.EXAM_CURRICULA || {}),
         bodyStart: document.body?.innerText?.slice(0, 220) || ''
       }));
       if (lastDomAudit.mentor === 1 && lastDomAudit.practiceBank === 1 && lastDomAudit.anbuuAnchor === 1 &&
-          lastDomAudit.examWorkspaceController && lastDomAudit.readerTheme && lastDomAudit.examUpdatesRenderer) {
+          lastDomAudit.examWorkspaceController && lastDomAudit.readerTheme && lastDomAudit.examUpdatesRenderer &&
+          lastDomAudit.curriculumRegistry === 'function' && lastDomAudit.curriculumCount >= 6 &&
+          curriculumResponses.length >= 7) {
         publishedVersionReady = true;
         break;
       }
@@ -1153,8 +1169,11 @@ try {
   if (narrowLayout.document > narrowLayout.viewport + 1) throw new Error('Narrow mobile page has horizontal overflow: ' + JSON.stringify(narrowLayout));
   await mobilePage.close();
   if (pageErrors.length) throw new Error('Browser runtime errors: ' + pageErrors.join(' | '));
+  if (consoleErrors.length) throw new Error('Browser console errors: ' + consoleErrors.join(' | '));
   if (failedLocalRequests.length) throw new Error('Failed same-origin requests: ' + failedLocalRequests.join(' | '));
-  console.log(JSON.stringify({ result: 'PASS', url: base, title, anbuuNavigation: true, anbuuPage: true, aiForm, revisionTab: true, cssLoaded: css, pageErrors, failedLocalRequests }, null, 2));
+  if (failedLocalResponses.length) throw new Error('Curriculum script responses failed: ' + failedLocalResponses.join(' | '));
+  if (curriculumResponses.length < 7) throw new Error('Expected seven curriculum script responses; received ' + JSON.stringify(curriculumResponses));
+  console.log(JSON.stringify({ result: 'PASS', url: base, title, anbuuNavigation: true, anbuuPage: true, aiForm, revisionTab: true, cssLoaded: css, curriculumResponses, pageErrors, consoleErrors, failedLocalRequests }, null, 2));
 } catch (error) {
   console.error(JSON.stringify({ result: 'FAIL', message: error.message, pageErrors, failedLocalRequests }, null, 2));
   process.exitCode = 1;
