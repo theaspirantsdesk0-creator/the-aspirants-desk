@@ -227,6 +227,63 @@ try {
   }
 
   await page.selectOption('#globalExamSelector', 'UPSC CSE');
+  // Exam-first UI regression: UPSC-only tools must disappear outside UPSC,
+  // exact-category updates must not leak between exams, and daily quotes must rotate.
+  await page.waitForFunction(() => typeof window.TAD_RENDER_EXAM_UPDATES === 'function');
+  const workspaceScript = await page.evaluate(() => ({
+    script: Boolean(document.querySelector('script[src="assets/js/exam-experience.js"]')),
+    theme: [...document.styleSheets].some(s => s.href && s.href.includes('reader-first-theme.css')),
+    image: document.querySelector('.exam-folder-section') &&
+      getComputedStyle(document.querySelector('.exam-folder-section'), '::after').backgroundImage.includes('learning-path.svg'),
+    quote: document.getElementById('dailyMotivationQuote')?.textContent?.trim() || ''
+  }));
+  if (!workspaceScript.script || !workspaceScript.theme || !workspaceScript.image || !workspaceScript.quote) {
+    throw new Error('Exam workspace controller, reading theme, educational image or daily quote is missing: ' + JSON.stringify(workspaceScript));
+  }
+  await page.selectOption('#globalExamSelector', 'TNPSC Group 1');
+  await page.waitForFunction(() => document.getElementById('globalExamSelector')?.value === 'TNPSC Group 1' &&
+    document.getElementById('press')?.hidden && document.getElementById('mains')?.hidden &&
+    document.getElementById('upsc-2027')?.hidden);
+  const tnpscWorkspace = await page.evaluate(() => ({
+    folders: document.getElementById('examFocusFolders')?.innerText || '',
+    subjects: window.TAD_GET_EXAM_SUBJECTS?.() || [],
+    upscViewsHidden: ['press','mains','upsc-2027','concept-map'].every(id => document.getElementById(id)?.hidden)
+  }));
+  if (!tnpscWorkspace.folders.includes('Tamil Nadu history') || !tnpscWorkspace.subjects.includes('General Tamil') || !tnpscWorkspace.upscViewsHidden) {
+    throw new Error('TNPSC workspace is not isolated from UPSC tools: ' + JSON.stringify(tnpscWorkspace));
+  }
+  await page.evaluate(() => {
+    window.TAD_EXAM_UPDATES = [
+      { category: 'UPSC CSE', title: 'UPSC-only smoke update', note: 'Must not appear in TNPSC.' , key_date: '2026-12-14'},
+      { category: 'TNPSC Group 1', title: 'TNPSC-only smoke update', note: 'Detailed TNPSC-only smoke note.', key_date: '2026-12-14'}
+    ];
+    window.dispatchEvent(new CustomEvent('tad:examUpdatesLoaded'));
+  });
+  const tnpscUpdateText = await page.locator('#homeExamUpdates').innerText();
+  if (!tnpscUpdateText.includes('TNPSC-only smoke update') || tnpscUpdateText.includes('UPSC-only smoke update')) {
+    throw new Error('Exam notification list leaked an update across exam categories: ' + tnpscUpdateText);
+  }
+  await page.selectOption('#globalExamSelector', 'UPSC CSE');
+  await page.waitForFunction(() => document.getElementById('globalExamSelector')?.value === 'UPSC CSE');
+  const upscUpdateText = await page.locator('#homeExamUpdates').innerText();
+  if (!upscUpdateText.includes('UPSC-only smoke update') || upscUpdateText.includes('TNPSC-only smoke update')) {
+    throw new Error('UPSC notification list leaked an update from another exam: ' + upscUpdateText);
+  }
+  const quoteRotation = await page.evaluate(() => {
+    const key = 'tad_daily_quote_v1';
+    const previous = JSON.parse(localStorage.getItem(key) || '{}');
+    const oldIndex = previous.index;
+    const yesterday = new Date(Date.now() - 86400000);
+    const date = yesterday.getFullYear() + '-' + String(yesterday.getMonth()+1).padStart(2,'0') + '-' + String(yesterday.getDate()).padStart(2,'0');
+    localStorage.setItem(key, JSON.stringify({ date, index: oldIndex, history: Number.isInteger(oldIndex) ? [oldIndex] : [] }));
+    window.dispatchEvent(new CustomEvent('tad:examChanged', { detail: { exam: 'UPSC CSE' } }));
+    const next = JSON.parse(localStorage.getItem(key) || '{}');
+    return { oldIndex, nextIndex: next.index, history: next.history || [], text: document.getElementById('dailyMotivationQuote')?.textContent || '' };
+  });
+  if (Number.isInteger(quoteRotation.oldIndex) && quoteRotation.nextIndex === quoteRotation.oldIndex) {
+    throw new Error('Daily motivation quote repeated on consecutive dates: ' + JSON.stringify(quoteRotation));
+  }
+
 
   // Public practice-bank API must expose published questions only; owner tools
   // remain hidden in the guest session used by this smoke test.
@@ -673,6 +730,10 @@ try {
   if (await page.locator('#checkPushBtn').count() !== 1 || await page.locator('#pushDiagnostics').count() !== 1) {
     throw new Error('Push reminder device diagnostics controls are missing');
   }
+  // The device controls are inside the collapsed dashboard details panel.
+  // Expand it explicitly before testing the learner-facing diagnostics.
+  const extraTools = page.locator('#home details.exam-more-details');
+  if (await extraTools.count() === 1 && !(await extraTools.evaluate(el => el.open))) await extraTools.locator('summary').click();
   await page.locator('#checkPushBtn').click();
   await page.locator('#pushDiagnostics').waitFor({ state: 'visible' });
   await page.waitForFunction(() => document.querySelector('#pushDiagnostics')?.innerText.includes('Account:'), { timeout: 10000 });
