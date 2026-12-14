@@ -66,3 +66,15 @@
 #notesStudio .ns-micro-lesson p{margin:.25rem 0;line-height:1.58}
 #notesStudio .ns-micro-revision,#notesStudio .ns-micro-question{margin-top:.55rem;padding:.6rem .7rem;border-radius:8px;background:var(--surface);font-size:.88rem;line-height:1.5}
 #notesStudio .ns-micro-question{border-left:3px solid var(--accent)}
+
+/* Subject-wise learning library cards. */
+#notesStudio .ns-subject-library{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:15px;background:var(--surface-alt)}
+#notesStudio .ns-subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.7rem;margin:.8rem 0}
+#notesStudio .ns-subject-card{min-width:0;padding:.85rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+#notesStudio .ns-subject-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem}
+#notesStudio .ns-subject-card h4{margin:.15rem 0 .45rem;line-height:1.35}
+#notesStudio .ns-subject-progress{height:8px;overflow:hidden;border-radius:99px;background:var(--line)}
+#notesStudio .ns-subject-progress span{display:block;height:100%;border-radius:99px;background:var(--accent)}
+#notesStudio .ns-subject-card p{font-size:.8rem;margin:.5rem 0;line-height:1.45}
+#notesStudio .ns-subject-card .btn{width:100%;margin-top:.25rem}
+#notesStudio .ns-subject-note{margin:.5rem 0 0;color:var(--muted);font-size:.8rem;line-height:1.5}
