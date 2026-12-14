@@ -233,7 +233,7 @@
 
   function updateNavScope(){
     const selected=exam(),isUpsc=selected==="UPSC CSE";
-    const onlyUpsc=new Set(["upsc-2027","concept-map","mains"]);
+    const onlyUpsc=new Set(["upsc-2027","concept-map","mains","press"]);
     document.querySelectorAll("#sidebar .nav-link[data-nav]").forEach(link=>{
       const route=link.dataset.nav;
       link.hidden=onlyUpsc.has(route)&&!isUpsc;
@@ -245,6 +245,8 @@
     const roadmap=$("upsc-2027");if(roadmap)roadmap.hidden=!isUpsc;
     const mains=$("mains");if(mains)mains.hidden=!isUpsc;
     const concept=$("concept-map");if(concept)concept.hidden=!isUpsc;
+    const pressView=$("press");if(pressView)pressView.hidden=!isUpsc;
+    const syllabusTracker=$("tadSyllabusTracker");if(syllabusTracker)syllabusTracker.hidden=!isUpsc;
     const notes=$("notes");
     if(notes){
       const optional=$("optionalSyllabusWorkspace"),change=$("openOptionalSetup");
@@ -289,7 +291,7 @@
     if(label)label.textContent=selected+" updates";
     if(subtitle)subtitle.textContent="Only notifications and detailed updates filed under "+selected+" are shown here.";
     const empty='<div class="exam-update-empty">No updates have been published for '+esc(selected)+' yet. Updates added for another examination will not appear in this folder.</div>';
-    const list=records.slice().sort((a,b)=>String(a.key_date||"9999-99-99").localeCompare(String(b.key_date||"9999-99-99")));
+    const list=records.slice().sort((a,b)=>String(b.key_date||"0000-00-00").localeCompare(String(a.key_date||"0000-00-00")));
     function card(item,large){
       const date=item.key_date?new Date(String(item.key_date).slice(0,10)+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}):"Date TBA";
       const note=String(item.note||"Details will be added by the site owner.");
