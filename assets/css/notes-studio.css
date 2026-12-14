@@ -58,3 +58,11 @@
 @media(max-width:520px){#notesStudio .ns-daily-learning{padding:.75rem}#notesStudio .ns-daily-card{padding:.8rem}}
 
 #notesStudio .ns-daily-brainstorm{padding:.55rem .65rem;border:1px dashed var(--line);border-radius:9px;font-size:.88rem}
+
+/* Daily bilingual micro-lessons. */
+#notesStudio .ns-micro-lesson{margin:.75rem 0;padding:.85rem;border:1px solid var(--line);border-radius:11px;background:var(--surface-alt)}
+#notesStudio .ns-micro-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin-bottom:.55rem;color:var(--muted);font-size:.74rem;letter-spacing:.04em}
+#notesStudio .ns-micro-lesson h5{margin:.65rem 0 .25rem;font-size:.88rem}
+#notesStudio .ns-micro-lesson p{margin:.25rem 0;line-height:1.58}
+#notesStudio .ns-micro-revision,#notesStudio .ns-micro-question{margin-top:.55rem;padding:.6rem .7rem;border-radius:8px;background:var(--surface);font-size:.88rem;line-height:1.5}
+#notesStudio .ns-micro-question{border-left:3px solid var(--accent)}
