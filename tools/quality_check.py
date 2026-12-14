@@ -1120,6 +1120,8 @@ def main() -> int:
     smoke_path = ROOT / "tools" / "live_smoke.mjs"
     # Bilingual glossary and subject revision workflow must stay exam-scoped.
     if notes_js_path.is_file():
+        check('id="nsGlossarySearch"' in index_html and "function filterSubjectGlossary()" in notes_js,
+              "Subject glossary must be searchable in English and Tamil without hiding lesson navigation")
         check("const SUBJECT_GLOSSARY_TERMS=" in notes_js and "function subjectGlossary(subject)" in notes_js,
               "Subject glossary must use an explicit reviewed bilingual term catalogue")
         check("function subjectRevisionQuestions(subject,rows)" in notes_js and "function startSubjectTest(subject)" in notes_js,
