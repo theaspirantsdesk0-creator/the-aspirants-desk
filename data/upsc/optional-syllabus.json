@@ -20516,5 +20516,945 @@
         }
       ]
     }
+  ],
+  "literature: tamil": [
+    {
+      "paper": "I",
+      "unit": "History of the Tamil language and literary development",
+      "topics": [
+        "Tamil within the Dravidian language family",
+        "Sangam, medieval and modern stages of Tamil",
+        "Historical grammar, dialects and language contact"
+      ],
+      "notes": [
+        "Tamil belongs to the Dravidian language family. Comparative linguistics studies relationships among Dravidian languages through shared vocabulary, sound correspondences and grammatical features. Tamil's long literary history is documented through inscriptions, grammar, poetry and later prose.",
+        "The official syllabus connects Tolkappiyam, Sangam literature, the Akam-Puram division, ethical literature, the epics Silappadikaram and Manimekalai, devotional writing and modern literary forms. Periodisation is a study tool; traditions and transitions may overlap.",
+        "Historical language study examines nouns, verbs, adjectives, adverbs, tense markers and case markers. Tamil also shows regional and social dialect variation and differences between literary and spoken registers. Language contact has introduced words from several other languages."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Language family and historical position",
+            "explanation": "Tamil belongs to the Dravidian language family. Comparative linguistics studies relationships among Dravidian languages through shared vocabulary, sound correspondences and grammatical features. Tamil's long literary history is documented through inscriptions, grammar, poetry and later prose.",
+            "example": "Compare inherited Dravidian vocabulary with later borrowings, paying attention to sound change and context."
+          },
+          {
+            "heading": "Literary periods and forms",
+            "explanation": "The official syllabus connects Tolkappiyam, Sangam literature, the Akam-Puram division, ethical literature, the epics Silappadikaram and Manimekalai, devotional writing and modern literary forms. Periodisation is a study tool; traditions and transitions may overlap.",
+            "example": "Link a literary period to its genres, language features, social context and representative texts."
+          },
+          {
+            "heading": "Grammar, dialects and language change",
+            "explanation": "Historical language study examines nouns, verbs, adjectives, adverbs, tense markers and case markers. Tamil also shows regional and social dialect variation and differences between literary and spoken registers. Language contact has introduced words from several other languages.",
+            "example": "Compare a literary construction with a spoken regional form and explain register rather than treating one variety as inferior."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Akam",
+            "meaning": "Interior or love-related thematic domain in classical Tamil poetics."
+          },
+          {
+            "term": "Puram",
+            "meaning": "Exterior or public domain, including war, generosity and public life."
+          },
+          {
+            "term": "Diglossia",
+            "meaning": "Coexistence of distinct language varieties used in different social contexts."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Tolkappiyar",
+            "idea": "Traditionally associated with Tolkappiyam, a foundational Tamil grammar and poetics work."
+          },
+          {
+            "scholar": "U. V. Swaminatha Iyer",
+            "idea": "Important editor and publisher of classical Tamil literary manuscripts."
+          }
+        ],
+        "answerPractice": "Explain the historical development of Tamil literature with reference to language change, literary forms and social contexts. Answer in Tamil.",
+        "revisionPrompt": "Prepare a timeline linking language stages, literary genres, grammar and representative texts."
+      },
+      "test": [
+        {
+          "q": "Tamil is classified within which language family?",
+          "o": [
+            "Indo-Aryan",
+            "Dravidian",
+            "Sino-Tibetan",
+            "Austroasiatic"
+          ],
+          "a": 1,
+          "w": "Tamil is a Dravidian language."
+        },
+        {
+          "q": "In classical Tamil poetics, Akam is mainly associated with:",
+          "o": [
+            "Public warfare",
+            "Interior themes of love and personal experience",
+            "Royal taxation",
+            "Temple architecture"
+          ],
+          "a": 1,
+          "w": "Akam poems conventionally focus on interior or love-related experience."
+        },
+        {
+          "q": "Puram themes are broadly concerned with:",
+          "o": [
+            "Only private love",
+            "Public life, war, generosity and social action",
+            "Only grammar",
+            "Only devotional rituals"
+          ],
+          "a": 1,
+          "w": "Puram treats public and external themes such as valour, kingship and generosity."
+        },
+        {
+          "q": "Which work is a foundational text of Tamil grammar and poetics?",
+          "o": [
+            "Tolkappiyam",
+            "Silappadikaram",
+            "Kudumba Vilakku",
+            "Chittiraippavai"
+          ],
+          "a": 0,
+          "w": "Tolkappiyam is a foundational Tamil grammatical and poetics work."
+        },
+        {
+          "q": "The study of literary and spoken registers is relevant to:",
+          "o": [
+            "Language variation and diglossia",
+            "Plate tectonics",
+            "Accounting standards",
+            "Cell division"
+          ],
+          "a": 0,
+          "w": "Literary and spoken Tamil can differ in register, conventions and social use."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "Tamil literary criticism, folklore and cultural heritage",
+      "topics": [
+        "Critical approaches and literary techniques",
+        "Tamil folk literature and translation",
+        "Ethics, landscape, religion and cultural change"
+      ],
+      "notes": [
+        "The syllabus includes social, psychological, historical and moral approaches to criticism. Critical analysis should connect form, language, imagery, structure and context to interpretation rather than merely retelling a plot.",
+        "Terms such as ullurai, iraicchi, myth, allegory, satire, meyappadu, image, symbol and ambiguity help analyse how a text produces meaning. Comparative literature studies relationships across works, languages and traditions without erasing their specific contexts.",
+        "Tamil folklore includes ballads, songs, proverbs and riddles, which can be studied for social values, memory, work, belief and performance. The syllabus also connects love, war, aram, the five thinais, religious interaction, architecture and modern media."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Literary criticism",
+            "explanation": "The syllabus includes social, psychological, historical and moral approaches to criticism. Critical analysis should connect form, language, imagery, structure and context to interpretation rather than merely retelling a plot.",
+            "example": "A historical reading may relate a poem's imagery to its period, while a psychological reading examines character, desire and conflict."
+          },
+          {
+            "heading": "Literary devices and comparison",
+            "explanation": "Terms such as ullurai, iraicchi, myth, allegory, satire, meyappadu, image, symbol and ambiguity help analyse how a text produces meaning. Comparative literature studies relationships across works, languages and traditions without erasing their specific contexts.",
+            "example": "A symbol can carry more than one meaning; an answer should identify textual clues supporting its interpretation."
+          },
+          {
+            "heading": "Folklore and cultural heritage",
+            "explanation": "Tamil folklore includes ballads, songs, proverbs and riddles, which can be studied for social values, memory, work, belief and performance. The syllabus also connects love, war, aram, the five thinais, religious interaction, architecture and modern media.",
+            "example": "A folk song can be examined for performance context, community function, imagery and social relationships."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Ullurai",
+            "meaning": "Implied or interior meaning conveyed through a structured poetic comparison."
+          },
+          {
+            "term": "Iraicchi",
+            "meaning": "Suggestive meaning operating beyond the literal statement in Tamil poetics."
+          },
+          {
+            "term": "Thinai",
+            "meaning": "A landscape-based framework linking ecology, livelihood and poetic themes."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "K. Kailasapathy",
+            "idea": "Influential scholar of Tamil heroic poetry and literary tradition."
+          },
+          {
+            "scholar": "Na. Vanamamalai",
+            "idea": "Scholar associated with research and editing of Tamil folklore."
+          }
+        ],
+        "answerPractice": "Discuss how Tamil literary criticism and folklore illuminate the relationship between text, society and cultural memory. Answer in Tamil.",
+        "revisionPrompt": "Revise critical approaches, poetic techniques, folklore genres and the five thinais."
+      },
+      "test": [
+        {
+          "q": "Which is a critical approach listed in the Tamil Literature syllabus?",
+          "o": [
+            "Psychological criticism",
+            "Hydraulic analysis",
+            "Cost accounting",
+            "Orbital mechanics"
+          ],
+          "a": 0,
+          "w": "Psychological criticism is one of the approaches named in the syllabus."
+        },
+        {
+          "q": "A proverb is generally classified as:",
+          "o": [
+            "A form of folk literature",
+            "A geological fossil",
+            "A legal statute",
+            "A financial instrument"
+          ],
+          "a": 0,
+          "w": "Proverbs are a recognised form of folklore and oral literature."
+        },
+        {
+          "q": "The five-thinai framework connects poetic themes with:",
+          "o": [
+            "Landscape and associated ways of life",
+            "Only grammatical gender",
+            "Modern banking systems",
+            "European political parties"
+          ],
+          "a": 0,
+          "w": "Thinai links ecological landscape with livelihood and poetic convention."
+        },
+        {
+          "q": "Comparative literature studies:",
+          "o": [
+            "Only one author's handwriting",
+            "Literary works across languages, traditions or contexts",
+            "Only spelling rules",
+            "Only book prices"
+          ],
+          "a": 1,
+          "w": "Comparative literature explores relationships among works and literary traditions."
+        },
+        {
+          "q": "A strong critical answer should primarily:",
+          "o": [
+            "Retell the plot only",
+            "Support interpretation with textual features and context",
+            "List unrelated dates",
+            "Avoid discussing literary form"
+          ],
+          "a": 1,
+          "w": "Critical appreciation uses evidence from language, form, structure and context."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Ancient, epic and devotional Tamil texts: close reading",
+      "topics": [
+        "Kuruntokai and Purananuru selections",
+        "Tirukkural Porutpal: political and ministerial chapters",
+        "Silappadikaram, Kambaramayanam, Tiruvasagam and Tiruppavai"
+      ],
+      "notes": [
+        "The 2026 UPSC syllabus prescribes selected poems from Kuruntokai and Purananuru and specified chapters of Tirukkural Porutpal. Close reading should identify speaker, situation, imagery, ethical argument, poetic convention and the relationship between personal experience and public values.",
+        "The prescribed epic selections include Madhurai Kandam from Silappadikaram and Kumbakarunan Vadhai Padalam from Kambaramayanam. Analysis can consider narrative structure, character, justice, duty, emotion, political authority and the representation of society.",
+        "The syllabus includes Neetthal Vinnappam from Tiruvasagam and the full Tiruppavai. Study voice, devotion, metaphor, emotional intensity, ritual setting and the relationship between the individual devotee and the divine."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Ancient poetry and ethical thought",
+            "explanation": "The 2026 UPSC syllabus prescribes selected poems from Kuruntokai and Purananuru and specified chapters of Tirukkural Porutpal. Close reading should identify speaker, situation, imagery, ethical argument, poetic convention and the relationship between personal experience and public values.",
+            "example": "For a Purananuru passage, identify the public theme and explain how the poem uses praise, grief, generosity or impermanence."
+          },
+          {
+            "heading": "Epic narrative and social worlds",
+            "explanation": "The prescribed epic selections include Madhurai Kandam from Silappadikaram and Kumbakarunan Vadhai Padalam from Kambaramayanam. Analysis can consider narrative structure, character, justice, duty, emotion, political authority and the representation of society.",
+            "example": "A critical answer on Silappadikaram may examine the relationship among personal loss, royal justice and the city of Madurai."
+          },
+          {
+            "heading": "Devotional poetry",
+            "explanation": "The syllabus includes Neetthal Vinnappam from Tiruvasagam and the full Tiruppavai. Study voice, devotion, metaphor, emotional intensity, ritual setting and the relationship between the individual devotee and the divine.",
+            "example": "Compare devotional voice and imagery across selected hymns, citing the prescribed text rather than relying on a generic summary."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Kuruntokai",
+            "meaning": "A classical Tamil anthology associated with Akam poetry."
+          },
+          {
+            "term": "Purananuru",
+            "meaning": "A classical anthology of Puram poems."
+          },
+          {
+            "term": "Porutpal",
+            "meaning": "Section of Tirukkural concerned with polity, public life and related ethical themes."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Ilango Adigal",
+            "idea": "Traditionally credited as the author of Silappadikaram."
+          },
+          {
+            "scholar": "Manikkavasagar",
+            "idea": "Author associated with Tiruvasagam."
+          }
+        ],
+        "answerPractice": "Write a text-based critical appreciation of a prescribed ancient, epic or devotional Tamil work, using specific textual evidence. Answer in Tamil.",
+        "revisionPrompt": "Build text sheets for speaker, context, themes, imagery, structure and critical passages."
+      },
+      "test": [
+        {
+          "q": "Kuruntokai is traditionally associated with which broad poetic domain?",
+          "o": [
+            "Akam",
+            "Puram only",
+            "Modern drama",
+            "Scientific prose"
+          ],
+          "a": 0,
+          "w": "Kuruntokai is an anthology of Akam poems."
+        },
+        {
+          "q": "Purananuru is broadly associated with:",
+          "o": [
+            "Puram poetry",
+            "Modern free verse only",
+            "Grammar exercises",
+            "Medical writing"
+          ],
+          "a": 0,
+          "w": "Purananuru is a major anthology of Puram poems."
+        },
+        {
+          "q": "The prescribed Silappadikaram portion in the 2026 syllabus is:",
+          "o": [
+            "Puhar Kandam only",
+            "Madhurai Kandam only",
+            "Vanchi Kandam only",
+            "The entire epic"
+          ],
+          "a": 1,
+          "w": "The listed prescribed portion is Madhurai Kandam."
+        },
+        {
+          "q": "Neetthal Vinnappam belongs to:",
+          "o": [
+            "Tiruvasagam",
+            "Tiruppavai",
+            "Purananuru",
+            "Kuruntokai"
+          ],
+          "a": 0,
+          "w": "Neetthal Vinnappam is a prescribed section from Tiruvasagam."
+        },
+        {
+          "q": "The Tamil Literature optional syllabus requires Paper II answers to be written in:",
+          "o": [
+            "English",
+            "Tamil",
+            "Any language without restriction",
+            "Sanskrit"
+          ],
+          "a": 1,
+          "w": "The official syllabus explicitly states that answers must be written in Tamil."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Modern Tamil writing, drama and folk texts",
+      "topics": [
+        "Modern poetry and social thought",
+        "Prose, novel, short story and drama",
+        "Folk literature and critical appreciation"
+      ],
+      "notes": [
+        "The prescribed modern poetry list includes Kannan Pattu by Bharathiar, Kudumba Vilakku by Bharathidasan and Karappu Malarkal by Naa. Kamarasan. Study voice, form, image, social ideals, gender, community and the poet's engagement with change.",
+        "The prescribed prose and dramatic texts include Aramum Arasiyalum by Mu. Varadharajanar, Ye! Thazhntha Tamilagame by C. N. Annadurai, Chittiraippavai by Akilan, Gurupeedam by Jayakanthan and Yaurkkum Vetkamillai by Cho. Analyse narrative voice, character, conflict, social setting and dramatic method.",
+        "The prescribed folk-literature component includes Muthuppattan Kathai in the listed edited publication. Examine oral transmission, performance, community memory, social hierarchy, belief and the effect of editorial collection on a folk text."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Poetry and social change",
+            "explanation": "The prescribed modern poetry list includes Kannan Pattu by Bharathiar, Kudumba Vilakku by Bharathidasan and Karappu Malarkal by Naa. Kamarasan. Study voice, form, image, social ideals, gender, community and the poet's engagement with change.",
+            "example": "A comparative answer can examine how two prescribed poets represent freedom, social responsibility or family life through different poetic voices."
+          },
+          {
+            "heading": "Prose, fiction and drama",
+            "explanation": "The prescribed prose and dramatic texts include Aramum Arasiyalum by Mu. Varadharajanar, Ye! Thazhntha Tamilagame by C. N. Annadurai, Chittiraippavai by Akilan, Gurupeedam by Jayakanthan and Yaurkkum Vetkamillai by Cho. Analyse narrative voice, character, conflict, social setting and dramatic method.",
+            "example": "For a short story, distinguish narrator, character viewpoint, conflict, turning point and ending before developing a critical interpretation."
+          },
+          {
+            "heading": "Folk literature and cultural context",
+            "explanation": "The prescribed folk-literature component includes Muthuppattan Kathai in the listed edited publication. Examine oral transmission, performance, community memory, social hierarchy, belief and the effect of editorial collection on a folk text.",
+            "example": "A folklore answer should distinguish the living oral tradition from the printed or edited version being studied."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Pudhu kavithai",
+            "meaning": "Modern Tamil poetry associated with newer forms and expressive approaches."
+          },
+          {
+            "term": "Narrative voice",
+            "meaning": "Perspective from which a prose or dramatic story is presented."
+          },
+          {
+            "term": "Oral tradition",
+            "meaning": "Cultural material transmitted through performance and speech across generations."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Subramania Bharati",
+            "idea": "Modern Tamil poet associated with nationalism, social reform and literary innovation."
+          },
+          {
+            "scholar": "Bharathidasan",
+            "idea": "Modern Tamil poet known for social themes and reformist writing."
+          }
+        ],
+        "answerPractice": "Compare the social concerns and literary techniques of two prescribed modern Tamil works. Answer in Tamil and support each point with passages.",
+        "revisionPrompt": "Create author-text cards and compare theme, form, narrator, imagery and historical context."
+      },
+      "test": [
+        {
+          "q": "Kannan Pattu is associated with:",
+          "o": [
+            "Bharathiar",
+            "Bharathidasan",
+            "Jayakanthan",
+            "Akilan"
+          ],
+          "a": 0,
+          "w": "Kannan Pattu is a prescribed work by Bharathiar."
+        },
+        {
+          "q": "Kudumba Vilakku is associated with:",
+          "o": [
+            "Naa. Kamarasan",
+            "Bharathidasan",
+            "Cho",
+            "Mu. Varadharajanar"
+          ],
+          "a": 1,
+          "w": "Kudumba Vilakku is listed under Bharathidasan."
+        },
+        {
+          "q": "Chittiraippavai is associated with:",
+          "o": [
+            "Akilan",
+            "Bharathiar",
+            "Manikkavasagar",
+            "Tolkappiyar"
+          ],
+          "a": 0,
+          "w": "Chittiraippavai is a prescribed novel by Akilan."
+        },
+        {
+          "q": "Muthuppattan Kathai appears in the prescribed syllabus under:",
+          "o": [
+            "Folk literature",
+            "Electrical engineering",
+            "Modern grammar only",
+            "Political science"
+          ],
+          "a": 0,
+          "w": "Muthuppattan Kathai is listed in the folk-literature portion."
+        },
+        {
+          "q": "In critical appreciation of a novel, which combination is most useful?",
+          "o": [
+            "Narrator, character, conflict and social context",
+            "Only the cover design",
+            "Only publication price",
+            "Only page count"
+          ],
+          "a": 0,
+          "w": "Critical reading analyses narrative technique, character and context."
+        }
+      ]
+    }
+  ],
+  "literature: english": [
+    {
+      "paper": "I",
+      "unit": "English literature 1600–1900: periods, movements and forms",
+      "topics": [
+        "Renaissance and Elizabethan/Jacobean drama",
+        "Metaphysical poetry, epic and mock-epic",
+        "Neoclassicism, satire, Romanticism and the Victorian age"
+      ],
+      "notes": [
+        "The 2026 UPSC syllabus organises English Literature Paper I around 1600–1900. General study includes the Renaissance, Elizabethan and Jacobean drama, Metaphysical poetry, the epic and mock-epic, Neoclassicism, satire, the Romantic Movement, the rise of the novel and the Victorian Age.",
+        "Metaphysical poetry often uses intellectual argument, surprising conceits and compressed imagery. The epic works through elevated style and large-scale moral or heroic concerns, while the mock-epic applies elevated conventions to comparatively trivial subjects for satirical effect.",
+        "Drama and the novel explore changing ideas about power, gender, family, society and individual agency. The Romantic movement foregrounds imagination, nature and individual experience; Victorian writing often engages industrialisation, class, institutions and moral conflict."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Periods and literary context",
+            "explanation": "The 2026 UPSC syllabus organises English Literature Paper I around 1600–1900. General study includes the Renaissance, Elizabethan and Jacobean drama, Metaphysical poetry, the epic and mock-epic, Neoclassicism, satire, the Romantic Movement, the rise of the novel and the Victorian Age.",
+            "example": "Link a period to its historical context, literary forms, themes and stylistic features rather than treating dates as isolated facts."
+          },
+          {
+            "heading": "Poetry and epic traditions",
+            "explanation": "Metaphysical poetry often uses intellectual argument, surprising conceits and compressed imagery. The epic works through elevated style and large-scale moral or heroic concerns, while the mock-epic applies elevated conventions to comparatively trivial subjects for satirical effect.",
+            "example": "Compare how a conceit in a metaphysical poem develops an argument and how a mock-epic uses heroic conventions for comic contrast."
+          },
+          {
+            "heading": "Drama, novel and nineteenth-century change",
+            "explanation": "Drama and the novel explore changing ideas about power, gender, family, society and individual agency. The Romantic movement foregrounds imagination, nature and individual experience; Victorian writing often engages industrialisation, class, institutions and moral conflict.",
+            "example": "A comparison of prescribed works can connect narrative or dramatic technique to the social questions of their period."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Conceit",
+            "meaning": "An extended or striking comparison, often associated with metaphysical poetry."
+          },
+          {
+            "term": "Mock-epic",
+            "meaning": "Satirical form that applies epic conventions to a trivial or comic subject."
+          },
+          {
+            "term": "Neoclassicism",
+            "meaning": "Movement valuing order, balance, decorum and classical models."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "John Dryden",
+            "idea": "Influential Restoration writer and critic associated with English neoclassical criticism."
+          },
+          {
+            "scholar": "Samuel Johnson",
+            "idea": "Major eighteenth-century critic, lexicographer and literary essayist."
+          }
+        ],
+        "answerPractice": "Explain how major literary movements from the Renaissance to the Victorian Age shaped English poetry, drama and fiction.",
+        "revisionPrompt": "Prepare a timeline of periods, forms, themes and prescribed authors and texts."
+      },
+      "test": [
+        {
+          "q": "The English Literature Paper I period in the 2026 UPSC syllabus is:",
+          "o": [
+            "1200–1500",
+            "1600–1900",
+            "1900–2020",
+            "Only the medieval period"
+          ],
+          "a": 1,
+          "w": "Paper I covers prescribed literature from 1600 to 1900."
+        },
+        {
+          "q": "Metaphysical poetry is commonly associated with:",
+          "o": [
+            "Intellectual argument and conceits",
+            "Only pastoral simplicity",
+            "Scientific lab reports",
+            "No imagery"
+          ],
+          "a": 0,
+          "w": "Metaphysical poets are known for elaborate conceits and argumentative wit."
+        },
+        {
+          "q": "A mock-epic uses epic conventions mainly for:",
+          "o": [
+            "Satirical or comic effect",
+            "A scientific proof",
+            "A legal judgment",
+            "A travel timetable"
+          ],
+          "a": 0,
+          "w": "The mock-epic parodies the elevated style of epic poetry."
+        },
+        {
+          "q": "Which movement is especially associated with imagination and nature?",
+          "o": [
+            "Romanticism",
+            "Neoclassicism only",
+            "Absurdism",
+            "Naturalism only"
+          ],
+          "a": 0,
+          "w": "Romantic writing often foregrounds imagination, nature and individual experience."
+        },
+        {
+          "q": "The Victorian Age is often studied in relation to:",
+          "o": [
+            "Industrialisation and social change",
+            "Only ancient Greek ritual",
+            "Only medieval feudal law",
+            "Only digital media"
+          ],
+          "a": 0,
+          "w": "Victorian literature frequently engages social, industrial and moral change."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "Prescribed English texts 1600–1900: poetry, drama and fiction",
+      "topics": [
+        "Shakespeare, Donne and Milton",
+        "Pope, Wordsworth and Tennyson",
+        "Prose and fiction in the prescribed period"
+      ],
+      "notes": [
+        "The prescribed Paper I list includes Shakespeare's King Lear and The Tempest, alongside other selected authors and texts. Close reading considers dramatic structure, conflict, character, imagery, stagecraft, political order and competing interpretations.",
+        "The listed texts include selected poems by John Donne, books from Milton's Paradise Lost, Pope's The Rape of the Lock and selected Wordsworth poems, as well as Tennyson's In Memoriam. Analyse speaker, structure, rhythm, imagery, argument, allusion and genre.",
+        "The syllabus includes prescribed prose and dramatic works from the period, including works by Swift, Austen, Fielding, Dickens, George Eliot, Hardy and Mark Twain. Study narrative perspective, social setting, character development, irony and the novel's treatment of class and institutions."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Drama and early modern writing",
+            "explanation": "The prescribed Paper I list includes Shakespeare's King Lear and The Tempest, alongside other selected authors and texts. Close reading considers dramatic structure, conflict, character, imagery, stagecraft, political order and competing interpretations.",
+            "example": "Compare authority, legitimacy and disorder in a prescribed Shakespeare play using specific scenes and character decisions."
+          },
+          {
+            "heading": "Poetry and poetic form",
+            "explanation": "The listed texts include selected poems by John Donne, books from Milton's Paradise Lost, Pope's The Rape of the Lock and selected Wordsworth poems, as well as Tennyson's In Memoriam. Analyse speaker, structure, rhythm, imagery, argument, allusion and genre.",
+            "example": "A short-note answer can move from speaker and situation to form, imagery and the poem's larger argument."
+          },
+          {
+            "heading": "Fiction and social critique",
+            "explanation": "The syllabus includes prescribed prose and dramatic works from the period, including works by Swift, Austen, Fielding, Dickens, George Eliot, Hardy and Mark Twain. Study narrative perspective, social setting, character development, irony and the novel's treatment of class and institutions.",
+            "example": "A comparative essay can examine how two novelists represent social mobility, education or moral choice through different narrative methods."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Dramatic irony",
+            "meaning": "A gap between what a character knows and what the audience understands."
+          },
+          {
+            "term": "Elegy",
+            "meaning": "A poem of reflection or lament, often associated with loss and mortality."
+          },
+          {
+            "term": "Narrative perspective",
+            "meaning": "The viewpoint and voice through which a narrative is presented."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "William Shakespeare",
+            "idea": "Major dramatist whose plays explore power, identity, conflict and human motives."
+          },
+          {
+            "scholar": "William Wordsworth",
+            "idea": "Central Romantic poet who developed a distinctive account of nature and ordinary experience."
+          }
+        ],
+        "answerPractice": "Write a comparative critical note on two prescribed Paper I texts, referring to form, language and historical context.",
+        "revisionPrompt": "Make one text sheet per prescribed work: form, plot or argument, characters or speaker, imagery and critical issues."
+      },
+      "test": [
+        {
+          "q": "King Lear is written by:",
+          "o": [
+            "John Milton",
+            "William Shakespeare",
+            "Alexander Pope",
+            "John Donne"
+          ],
+          "a": 1,
+          "w": "King Lear is a tragedy by William Shakespeare."
+        },
+        {
+          "q": "Paradise Lost is associated with:",
+          "o": [
+            "John Milton",
+            "William Wordsworth",
+            "Thomas Hardy",
+            "Jane Austen"
+          ],
+          "a": 0,
+          "w": "John Milton wrote Paradise Lost."
+        },
+        {
+          "q": "The Rape of the Lock is a mock-epic by:",
+          "o": [
+            "Alexander Pope",
+            "Tennyson",
+            "Ibsen",
+            "Mark Twain"
+          ],
+          "a": 0,
+          "w": "Alexander Pope's poem is a major example of the mock-epic."
+        },
+        {
+          "q": "In Memoriam is associated with:",
+          "o": [
+            "Alfred Tennyson",
+            "John Donne",
+            "William Shakespeare",
+            "George Eliot"
+          ],
+          "a": 0,
+          "w": "In Memoriam is a major poem by Alfred, Lord Tennyson."
+        },
+        {
+          "q": "A critical reading of a novel should consider:",
+          "o": [
+            "Narrative perspective and social context",
+            "Only the number of pages",
+            "Only the cover illustration",
+            "Only the author's birthplace"
+          ],
+          "a": 0,
+          "w": "Narrative voice, character and social context are central to literary interpretation."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "English literature 1900–1990: modernism and post-war writing",
+      "topics": [
+        "Modernism and poets of the 1930s",
+        "Stream of consciousness and the modern novel",
+        "Absurd drama, colonialism and post-colonialism"
+      ],
+      "notes": [
+        "The 2026 UPSC syllabus organises Paper II around 1900–1990 and includes Modernism, poets of the Thirties, stream-of-consciousness fiction, Absurd Drama, colonialism and post-colonialism, Indian Writing in English and critical approaches such as Marxist, psychoanalytical and feminist criticism.",
+        "The prescribed Paper II includes selected poems by W. B. Yeats, T. S. Eliot and W. H. Auden among other writers. Analyse speaker, historical reference, symbolism, rhythm, structure and the tension between personal experience and public events.",
+        "Absurd drama explores instability in language, action and meaning; postcolonial writing examines power, identity, representation and the afterlife of empire. Marxist, feminist and psychoanalytical approaches ask different questions of the same text and should be supported by textual evidence."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Modernism",
+            "explanation": "The 2026 UPSC syllabus organises Paper II around 1900–1990 and includes Modernism, poets of the Thirties, stream-of-consciousness fiction, Absurd Drama, colonialism and post-colonialism, Indian Writing in English and critical approaches such as Marxist, psychoanalytical and feminist criticism.",
+            "example": "A modernist reading may examine fragmentation, shifting perspective, allusion, discontinuity and the search for meaning in changing social conditions."
+          },
+          {
+            "heading": "Poetry and consciousness",
+            "explanation": "The prescribed Paper II includes selected poems by W. B. Yeats, T. S. Eliot and W. H. Auden among other writers. Analyse speaker, historical reference, symbolism, rhythm, structure and the tension between personal experience and public events.",
+            "example": "A close reading should connect imagery and formal choices to the movement of thought rather than paraphrase each line."
+          },
+          {
+            "heading": "Drama, fiction and critical approaches",
+            "explanation": "Absurd drama explores instability in language, action and meaning; postcolonial writing examines power, identity, representation and the afterlife of empire. Marxist, feminist and psychoanalytical approaches ask different questions of the same text and should be supported by textual evidence.",
+            "example": "A feminist interpretation may examine voice, agency and gendered power relations; a postcolonial reading may examine language, identity and representation."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Stream of consciousness",
+            "meaning": "Narrative technique representing the flow of a character's thoughts and perceptions."
+          },
+          {
+            "term": "Postcolonial criticism",
+            "meaning": "Study of literature in relation to colonial power, identity, language and its aftermath."
+          },
+          {
+            "term": "Absurd drama",
+            "meaning": "Drama that stages instability or apparent meaninglessness in human existence and communication."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "T. S. Eliot",
+            "idea": "Modernist poet and critic associated with allusion, fragmentation and influential critical essays."
+          },
+          {
+            "scholar": "Virginia Woolf",
+            "idea": "Modernist novelist known for experimentation with perspective and consciousness."
+          }
+        ],
+        "answerPractice": "Compare modernist and postcolonial approaches to a prescribed English text using precise textual evidence.",
+        "revisionPrompt": "Revise modernist techniques, critical schools and prescribed Paper II authors and works."
+      },
+      "test": [
+        {
+          "q": "The English Literature Paper II period in the 2026 UPSC syllabus is:",
+          "o": [
+            "1600–1700",
+            "1700–1800",
+            "1900–1990",
+            "1990–2026"
+          ],
+          "a": 2,
+          "w": "Paper II covers prescribed literature from 1900 to 1990."
+        },
+        {
+          "q": "Stream of consciousness is a technique that represents:",
+          "o": [
+            "A character's flow of thoughts and perceptions",
+            "Only external action",
+            "A chronological list of dates",
+            "A legal argument"
+          ],
+          "a": 0,
+          "w": "The technique presents the flow of consciousness, thought and perception."
+        },
+        {
+          "q": "Postcolonial criticism commonly examines:",
+          "o": [
+            "Colonial power, identity and representation",
+            "Only rhyme schemes",
+            "Only punctuation",
+            "Only market price"
+          ],
+          "a": 0,
+          "w": "Postcolonial approaches examine the cultural and literary effects of colonialism."
+        },
+        {
+          "q": "Which author is associated with The Second Coming?",
+          "o": [
+            "W. B. Yeats",
+            "John Milton",
+            "Alexander Pope",
+            "Jane Austen"
+          ],
+          "a": 0,
+          "w": "The Second Coming is a poem by W. B. Yeats."
+        },
+        {
+          "q": "A strong unseen-passage analysis should:",
+          "o": [
+            "Use details from the passage to support interpretation",
+            "Rely only on memorised biography",
+            "Ignore form and language",
+            "Invent the historical context"
+          ],
+          "a": 0,
+          "w": "Close reading is grounded in the passage's language, form and structure."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Prescribed English texts 1900–1990: close reading and criticism",
+      "topics": [
+        "Yeats, Eliot and Auden selections",
+        "Modern drama, fiction and Indian Writing in English",
+        "Marxist, psychoanalytical and feminist readings"
+      ],
+      "notes": [
+        "Prescribed Paper II poetry includes works by Yeats, Eliot and Auden. Read poems through speaker, structure, allusion, symbol, historical moment and tonal movement. Repeated images or mythic references should be interpreted in the poem's specific context.",
+        "The paper includes modern drama, prose and fiction across the twentieth century. Critical study may address fractured time, unreliable narration, interior monologue, dramatic silence, absurdity, gender and social change.",
+        "Marxist criticism considers class, labour, ideology and material relations; psychoanalytical criticism examines desire, repression and symbolic patterns; feminist criticism studies gendered representation and power. These approaches are interpretive tools, not substitutes for close reading."
+      ],
+      "lesson": {
+        "objective": "Study the prescribed syllabus through context, close reading, literary form and evidence-based critical interpretation.",
+        "sections": [
+          {
+            "heading": "Poetry and allusion",
+            "explanation": "Prescribed Paper II poetry includes works by Yeats, Eliot and Auden. Read poems through speaker, structure, allusion, symbol, historical moment and tonal movement. Repeated images or mythic references should be interpreted in the poem's specific context.",
+            "example": "An answer on a recurring symbol should show how its meaning shifts across the poem rather than assign a single fixed meaning."
+          },
+          {
+            "heading": "Modern fiction and drama",
+            "explanation": "The paper includes modern drama, prose and fiction across the twentieth century. Critical study may address fractured time, unreliable narration, interior monologue, dramatic silence, absurdity, gender and social change.",
+            "example": "A comparison of two dramatic scenes can examine how dialogue, silence and stage direction develop conflict."
+          },
+          {
+            "heading": "Theory and literary argument",
+            "explanation": "Marxist criticism considers class, labour, ideology and material relations; psychoanalytical criticism examines desire, repression and symbolic patterns; feminist criticism studies gendered representation and power. These approaches are interpretive tools, not substitutes for close reading.",
+            "example": "A strong theoretical answer briefly defines its lens and then demonstrates it through specific details in the prescribed text."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Allusion",
+            "meaning": "An indirect reference to another text, event, person or cultural tradition."
+          },
+          {
+            "term": "Interior monologue",
+            "meaning": "Technique presenting a character's inner speech or thought."
+          },
+          {
+            "term": "Ideology",
+            "meaning": "A system of ideas and assumptions shaping social and political understanding."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "W. H. Auden",
+            "idea": "Poet whose work engages public events, ethics and modern social experience."
+          },
+          {
+            "scholar": "Mikhail Bakhtin",
+            "idea": "Literary theorist associated with dialogism and the novel's multiple voices."
+          }
+        ],
+        "answerPractice": "Apply one critical approach to a prescribed Paper II text and demonstrate how close reading supports the interpretation.",
+        "revisionPrompt": "Practise one poetry passage, one prose passage and one theory-based comparative answer."
+      },
+      "test": [
+        {
+          "q": "An allusion is:",
+          "o": [
+            "An indirect reference to another text or cultural source",
+            "A type of accounting entry",
+            "A change in tense only",
+            "A stage curtain"
+          ],
+          "a": 0,
+          "w": "Allusion invokes another text, event or cultural reference."
+        },
+        {
+          "q": "Marxist literary criticism commonly examines:",
+          "o": [
+            "Class, labour and ideology",
+            "Only vowel sounds",
+            "Only weather",
+            "Only book dimensions"
+          ],
+          "a": 0,
+          "w": "Marxist criticism relates literature to material and social relations."
+        },
+        {
+          "q": "Feminist criticism focuses on:",
+          "o": [
+            "Gender, representation and power",
+            "Only metre",
+            "Only publication date",
+            "Only geographical maps"
+          ],
+          "a": 0,
+          "w": "Feminist criticism studies gendered representation, voice and structures of power."
+        },
+        {
+          "q": "Interior monologue is used to represent:",
+          "o": [
+            "A character's inner thought",
+            "Only landscape description",
+            "A list of stage props",
+            "A legal notice"
+          ],
+          "a": 0,
+          "w": "Interior monologue makes a character's thought directly available to the reader."
+        },
+        {
+          "q": "The best basis for an interpretation of a prescribed text is:",
+          "o": [
+            "Textual evidence and a clearly explained critical method",
+            "An unsupported opinion",
+            "An author's photograph",
+            "A memorised quotation unrelated to the question"
+          ],
+          "a": 0,
+          "w": "A persuasive interpretation is grounded in the text and explains its method."
+        }
+      ]
+    }
   ]
 }
