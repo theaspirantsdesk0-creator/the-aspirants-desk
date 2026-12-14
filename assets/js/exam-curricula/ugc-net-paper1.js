@@ -39,6 +39,10 @@
         "Communication involves a sender, a message, a channel, a receiver and feedback. Encoding and decoding convert meaning into and out of symbols. Context, noise and feedback influence whether communication succeeds. Verbal, non-verbal, written, visual and digital forms may work together. UGC NET focus: identify the role of each element in a short communication example."
       ],
       [
+        "Inclusive communication and feedback",
+        "Inclusive communication makes information understandable and accessible to people with different languages, abilities and learning needs. Use clear structure, suitable language, captions or alternative formats where appropriate, and opportunities for questions. Feedback should be specific, timely and connected to the learning objective. UGC NET focus: choose a communication strategy that removes the stated barrier without excluding another group."
+      ],
+      [
         "Barriers, classroom and mass communication",
         "Communication barriers can be physical, semantic, psychological, cultural or organisational. Unclear language, noise, status differences and lack of feedback can distort a message. Active listening and accessible language help reduce barriers. Classroom communication should support participation and feedback. UGC NET focus: classify the barrier and select a suitable corrective measure."
       ]
@@ -55,6 +59,10 @@
       [
         "Unit 6 — Deductive, inductive and analogical reasoning",
         "Deductive reasoning applies a general rule to a particular case. Inductive reasoning develops a general pattern from observations but does not guarantee certainty. Analogical reasoning transfers a relationship from one pair or situation to another. Syllogisms and Venn diagrams help test whether conclusions follow from premises. UGC NET focus: distinguish a necessary conclusion from a plausible guess."
+      ],
+      [
+        "Propositions, truth conditions and inference",
+        "A proposition is a statement that can be evaluated as true or false. Compound propositions use logical connectives such as AND, OR, NOT and IF–THEN. A conditional is false only when its condition is true and its conclusion is false. Valid inference preserves truth from premises to conclusion. UGC NET focus: translate a sentence into its logical relationship before judging an argument."
       ],
       [
         "Arguments, fallacies and logical relationships",
@@ -75,6 +83,10 @@
         "ICT includes computer hardware, software, operating systems, networks, internet services and digital communication. Understand input and output devices, storage, memory, file types, databases and common productivity tools. The internet supports communication, information retrieval and online learning, but users must assess source credibility and protect personal data. UGC NET focus: distinguish hardware from software and a local network from the wider internet."
       ],
       [
+        "Digital data, networks and information security",
+        "Digital information is represented and processed using binary data. Networks connect devices and exchange information through agreed protocols; bandwidth, latency and reliability affect performance. Information security aims to protect confidentiality, integrity and availability. Backups support recovery, while access controls limit who can view or change information. UGC NET focus: match a digital problem with the relevant concept rather than treating every issue as a hardware problem."
+      ],
+      [
         "Digital learning, cyber safety and ICT in education",
         "Digital learning uses online platforms, learning management systems, digital resources and communication tools to support teaching. Accessibility, connectivity, digital literacy and learner support affect its effectiveness. Cyber safety includes strong authentication, cautious handling of links and attachments, privacy settings, backups and awareness of phishing and malware. UGC NET focus: evaluate ICT by learning purpose, accessibility and safe use."
       ]
@@ -85,12 +97,20 @@
         "This unit connects population, development and environmental quality. Study sustainable development, environmental resources, pollution, climate change, biodiversity and environmental protection. Development indicators should be interpreted with attention to health, education, equity and ecological limits. UGC NET focus: explain the relationship between human activity, environmental impact and sustainable choices."
       ],
       [
+        "Biodiversity, conservation and environmental assessment",
+        "Biodiversity includes variation within species, between species and across ecosystems. Conservation may protect habitats in situ or preserve species and genetic material ex situ. Environmental impact assessment identifies likely effects of a proposed activity, considers alternatives and supports mitigation and monitoring. UGC NET focus: distinguish conservation approaches and understand assessment as a decision-support process."
+      ],
+      [
         "Pollution, climate and sustainability",
         "Air, water, soil and noise pollution have different sources and effects. Prevention, monitoring, regulation and treatment are complementary responses. Climate change involves long-term shifts in climate patterns and risks to people, ecosystems and infrastructure. Sustainable development balances social needs, economic opportunity and environmental protection across generations. UGC NET focus: distinguish mitigation from adaptation."
       ],
       [
         "Unit 10 — Higher education system in India",
         "The higher education system includes universities, colleges, research institutions, regulators and accreditation or quality-assurance mechanisms. Study broad historical development, policy context, governance, access and equity. Teaching, research, extension, autonomy, accountability and quality are connected functions. UGC NET focus: identify the role of an institution or policy and distinguish regulation from accreditation."
+      ],
+      [
+        "Equity, access and emerging priorities in higher education",
+        "Equity in higher education concerns fair opportunity to enter, participate and succeed. Access is influenced by affordability, geography, language, disability access, digital connectivity and social support. Quality improvement should consider learning outcomes, academic integrity, research culture and student services. UGC NET focus: assess a policy or institutional measure by the barrier it addresses and the evidence needed to evaluate its impact."
       ],
       [
         "Institutions, governance and quality assurance",
