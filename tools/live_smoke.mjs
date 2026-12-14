@@ -82,6 +82,27 @@ try {
   if (!publishedVersionReady) throw new Error('Latest build did not appear on Pages within ten minutes; HTTP=' + (response?.status() ?? 'no response') + '; DOM=' + JSON.stringify(lastDomAudit));
   await page.waitForTimeout(4000);
 
+  // Daily Learning Brief must load real source-linked items and follow the selected exam.
+  await page.waitForFunction(() => document.querySelectorAll('#nsDailyCards .ns-daily-card').length > 0, { timeout: 20000 });
+  const dailyBriefAudit = await page.evaluate(() => ({
+    section: Boolean(document.getElementById('nsDailyLearning')),
+    script: Boolean(document.querySelector('script[src="assets/js/daily-learning.js"]')),
+    selectedExam: document.getElementById('globalExamSelector')?.value || '',
+    feedExam: document.getElementById('nsDailyExam')?.textContent || '',
+    cards: document.querySelectorAll('#nsDailyCards .ns-daily-card').length,
+    sourceLinks: [...document.querySelectorAll('#nsDailyCards .ns-daily-card a')].every(a => /^https:\\/\\//.test(a.href)),
+    brainstorms: document.querySelectorAll('#nsDailyCards .ns-daily-brainstorm').length
+  }));
+  if (!dailyBriefAudit.section || !dailyBriefAudit.script || dailyBriefAudit.cards < 1 ||
+      dailyBriefAudit.feedExam !== dailyBriefAudit.selectedExam || !dailyBriefAudit.sourceLinks ||
+      dailyBriefAudit.brainstorms !== dailyBriefAudit.cards) {
+    throw new Error('Daily Learning Brief failed its source/exam/brainstorm checks: ' + JSON.stringify(dailyBriefAudit));
+  }
+  await page.selectOption('#globalExamSelector', 'SSC CGL');
+  await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'SSC CGL');
+  await page.selectOption('#globalExamSelector', 'UPSC CSE');
+  await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'UPSC CSE');
+
   // Check account recovery, personal reminder controls and the learner note
   // workspace are present in the public app shell. Sending a reset email or
   // requesting browser notification permission requires a real user action,
