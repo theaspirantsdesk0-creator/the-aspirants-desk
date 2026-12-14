@@ -126,6 +126,19 @@ try {
       subjectLibraryAudit.progressBars !== subjectLibraryAudit.cards) {
     throw new Error('Subject Learning Library failed its subject/progress checks: ' + JSON.stringify(subjectLibraryAudit));
   }
+  const glossaryAudit = await page.locator('#nsSubjectLibrary [data-subject-glossary]').count();
+  if (glossaryAudit !== subjectLibraryAudit.cards) throw new Error('Every subject folder should expose a glossary section');
+  const firstGlossary = page.locator('#nsSubjectLibrary [data-subject-glossary]').first();
+  await firstGlossary.locator('summary').click();
+  const glossaryTerms = await firstGlossary.locator('.ns-glossary-term').count();
+  if (!glossaryTerms && !(await firstGlossary.innerText()).includes('not yet mapped')) throw new Error('Glossary should show reviewed terms or an honest mapping gap');
+  const revisionButton = page.locator('#nsSubjectLibrary [data-subject-test]').first();
+  if (await revisionButton.isDisabled()) throw new Error('Revision test should be available when mapped recall prompts exist');
+  await revisionButton.click();
+  await page.waitForFunction(() => !document.getElementById('nsRevisionTest')?.hidden && document.getElementById('nsRevisionTest')?.textContent.includes('revision'));
+  const revisionAudit = await page.locator('#nsRevisionTest').innerText();
+  if (!revisionAudit.includes('SELF-CHECK') && !revisionAudit.includes('SUBJECT REVISION TEST')) throw new Error('Revision test did not render its mapped questions');
+  await page.locator('#nsRevisionTest [data-revision-close]').click();
   await page.locator('#nsSubjectLibrary [data-subject-open]').first().click();
   await page.waitForFunction(() => document.querySelector('#nsFilters [aria-pressed="true"]')?.textContent !== 'All');
   const subjectNavigationAudit = await page.evaluate(() => ({
