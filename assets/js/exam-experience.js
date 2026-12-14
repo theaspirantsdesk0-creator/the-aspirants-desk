@@ -179,7 +179,7 @@
     groups.forEach((heading,index)=>{
       const folder=document.createElement("details");
       folder.className="nav-folder";
-      folder.open=index===0||/study deck|ai learning companion/i.test(heading.textContent);
+      folder.open=index===0||index===1||/study deck/i.test(heading.textContent);
       const summary=document.createElement("summary");
       summary.textContent=heading.textContent.trim();
       folder.append(summary);
