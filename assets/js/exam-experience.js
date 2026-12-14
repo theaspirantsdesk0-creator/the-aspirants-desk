@@ -77,10 +77,10 @@
       ["📝","Tier-wise practice","Practice sets and revision","dailytest"]
     ],
     "SSC JE Civil": [
-      ["🏗️","Civil engineering","Core technical subject folders","notes"],
-      ["📐","Engineering mathematics","Technical mathematics foundations","notes"],
-      ["🧩","Reasoning","General intelligence and practice","notes"],
-      ["📝","Technical practice","Subject revision and question practice","dailytest"]
+      ["🏗️","Civil & structural engineering","Materials, construction, mechanics and design","notes"],
+      ["📐","Surveying & geotechnics","Geomatics, soil mechanics and foundations","notes"],
+      ["🌊","Hydraulics & transport","Irrigation, roads and environmental basics","notes"],
+      ["📅","SSC JE notifications","Paper I and Paper II updates","updates"]
     ],
     "Banking PO": [
       ["🔢","Quantitative aptitude & DI","Numerical ability and data interpretation","notes"],
@@ -95,28 +95,28 @@
       ["📝","Sectional practice","Exam-oriented question practice","dailytest"]
     ],
     "GATE Civil": [
-      ["🏗️","Civil engineering","Technical subject folders","notes"],
-      ["📐","Engineering mathematics","Applied mathematics","notes"],
-      ["📚","Technical study notes","Civil engineering concepts and examples","notes"],
-      ["🗓️","Study planner","Plan topic-wise technical revision","planner"]
+      ["📐","Mathematics & aptitude","Engineering mathematics and General Aptitude","notes"],
+      ["🏗️","Structures & materials","Solid mechanics, structures and materials","notes"],
+      ["🌍","Geotechnical & geomatics","Soil mechanics, foundations and surveying","notes"],
+      ["💧","Water, environment & transport","Hydraulics, irrigation, roads and management","notes"]
     ],
     "ESE Civil": [
-      ["🏗️","Civil engineering","Technical subject folders","notes"],
-      ["📐","Engineering mathematics","Applied mathematics","notes"],
-      ["📚","Technical study notes","Civil engineering concepts and examples","notes"],
-      ["🗓️","Study planner","Plan technical revision and practice","planner"]
+      ["🧭","General Studies & Engineering Aptitude","Common paper: reasoning, numerical and engineering aptitude","notes"],
+      ["🏗️","Civil Prelims Paper II","Technical Civil syllabus and core concepts","notes"],
+      ["✍️","Civil Mains Paper I","Advanced Civil engineering learning folders","notes"],
+      ["📚","Civil Mains Paper II","Advanced applications and engineering analysis","notes"]
     ],
     "RRB NTPC": [
-      ["🔢","Mathematics","Arithmetic and numerical foundations","notes"],
-      ["🧩","Reasoning","General intelligence and logic","notes"],
-      ["🌏","General awareness","Current affairs and general knowledge","notes"],
-      ["📅","Railway exam updates","Track RRB notifications and dates","updates"]
+      ["🔢","Mathematics","Arithmetic, algebra, geometry and statistics","notes"],
+      ["🧩","Reasoning","Analogy, series, coding and analytical reasoning","notes"],
+      ["🌏","General Awareness & Science","History, polity, geography, economy and science","notes"],
+      ["📅","RRB NTPC notifications","CEN-specific dates and stage updates","updates"]
     ],
     "RRB JE Civil": [
-      ["🏗️","Civil engineering","Technical subject folders","notes"],
-      ["📐","Engineering mathematics","Applied mathematics","notes"],
-      ["🧩","Reasoning","General intelligence and logic","notes"],
-      ["🗓️","Study planner","Plan technical topic revision","planner"]
+      ["🧮","CBT 1 foundations","Mathematics, reasoning, general awareness and science","notes"],
+      ["🏗️","Civil & Allied Engineering I","Mechanics, construction, materials and surveying","notes"],
+      ["🌊","Civil & Allied Engineering II","Structures, irrigation, transport and environment","notes"],
+      ["📅","RRB JE notifications","CEN-specific stages and technical updates","updates"]
     ],
     "NDA": [
       ["🔢","Mathematics","Core mathematics foundations","notes"],
@@ -131,10 +131,10 @@
       ["📝","Written examination practice","Paper-based practice and revision","dailytest"]
     ],
     "UGC NET Paper 1": [
-      ["🎓","Teaching aptitude","Teaching-learning concepts","notes"],
-      ["🔬","Research aptitude","Research methods and ethics","notes"],
-      ["📊","Reasoning & data interpretation","Logical and quantitative reasoning","notes"],
-      ["🗓️","Study planner","Plan teaching and research aptitude revision","planner"]
+      ["🎓","Teaching & research","Units 1–2: teaching and research aptitude","notes"],
+      ["💬","Communication & comprehension","Units 3–4: reading and communication","notes"],
+      ["🧠","Reasoning & mathematics","Units 5–6: mathematical and logical reasoning","notes"],
+      ["💻","Data, ICT & higher education","Units 7–10: data, technology, environment and higher education","notes"]
     ]
   };
 
