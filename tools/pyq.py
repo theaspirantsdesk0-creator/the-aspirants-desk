@@ -31,7 +31,7 @@ def _paper_identity(value):
     label = str(value or "").strip().casefold()
     if "essay" in label:
         return "essay"
-    match = re.search(r"paper\\s*(i{1,3}|iv|v|1|2|3|4|5)\\b", label)
+    match = re.search(r"paper\s*(i{1,3}|iv|v|1|2|3|4|5)\b", label)
     return match.group(1).upper() if match else label
 
 
