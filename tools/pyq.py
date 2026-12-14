@@ -7,22 +7,42 @@ import json
 import sys
 from collections import Counter
 from pathlib import Path
+import re
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "pyq" / "questions.json"
 SOURCES = ROOT / "data" / "pyq" / "sources.json"
 COVERAGE = ROOT / "data" / "pyq" / "coverage.json"
+VERIFIED = ROOT / "data" / "pyq" / "verified-documents.json"
 YEARS = range(2001, 2026)
 
 
-def validate_records(records, source_manifest):
-    """Reject public records without registered official provenance and verification."""
+def _official_document_path(value):
+    """Normalize an official UPSC PDF URL without treating other hosts as official."""
+    parsed = urlparse(str(value or ""))
+    if parsed.scheme != "https" or parsed.hostname not in {"upsc.gov.in", "www.upsc.gov.in"}:
+        return ""
+    return parsed.path.rstrip("/")
+
+
+def _paper_identity(value):
+    """Map labels such as 'Optional Paper I' and 'Paper I' to one paper identity."""
+    label = str(value or "").strip().casefold()
+    if "essay" in label:
+        return "essay"
+    match = re.search(r"paper\\s*(i{1,3}|iv|v|1|2|3|4|5)\\b", label)
+    return match.group(1).upper() if match else label
+
+
+def validate_records(records, source_manifest, verified_manifest):
+    """Reject public records without a matching, individually verified official PDF."""
     errors = []
     if not isinstance(records, list):
         return ["questions.json must contain a JSON array"]
     source_rows = source_manifest.get("sources", []) if isinstance(source_manifest, dict) else []
     sources = {item.get("id"): item for item in source_rows if isinstance(item, dict) and item.get("id")}
+    verified_rows = verified_manifest.get("documents", []) if isinstance(verified_manifest, dict) else []
     ids, paper_positions = set(), set()
 
     for number, item in enumerate(records, 1):
@@ -76,6 +96,27 @@ def validate_records(records, source_manifest):
         if (not allowed_host or parsed.scheme != "https" or not parsed.hostname
                 or not (parsed.hostname == allowed_host or parsed.hostname.endswith("." + allowed_host))):
             errors.append(f"{label}: document_url must be HTTPS on the registered official host")
+
+        item_paper = _paper_identity(item.get("paper"))
+        optional_subject = str(item.get("optional_subject") or "").strip().casefold()
+        matched_documents = [
+            doc for doc in verified_rows
+            if isinstance(doc, dict)
+            and doc.get("status") == "verified"
+            and doc.get("year") == year
+            and str(doc.get("stage") or "").casefold() == str(item.get("stage") or "").casefold()
+            and _official_document_path(doc.get("document_url")) == _official_document_path(document_url)
+            and _paper_identity(doc.get("paper")) == item_paper
+            and (
+                not optional_subject
+                or str(doc.get("subject") or "").strip().casefold() == optional_subject
+            )
+        ]
+        if len(matched_documents) != 1:
+            errors.append(
+                f"{label}: source PDF must match exactly one verified-document register entry "
+                f"for year/stage/paper/optional subject; found {len(matched_documents)}"
+            )
 
         verification = item.get("verification") if isinstance(item.get("verification"), dict) else {}
         if verification.get("status") != "verified":
@@ -215,6 +256,7 @@ def load_inputs():
         json.loads(DATA.read_text(encoding="utf-8")),
         json.loads(SOURCES.read_text(encoding="utf-8")),
         json.loads(COVERAGE.read_text(encoding="utf-8")),
+        json.loads(VERIFIED.read_text(encoding="utf-8")),
     )
 
 
@@ -226,12 +268,12 @@ def main():
     args = parser.parse_args()
 
     try:
-        records, manifest, coverage = load_inputs()
+        records, manifest, coverage, verified_manifest = load_inputs()
     except (OSError, json.JSONDecodeError) as exc:
         print(f"ERROR: cannot read PYQ data, source manifest, or coverage map: {exc}")
         return 1
 
-    errors = validate_records(records, manifest)
+    errors = validate_records(records, manifest, verified_manifest)
     if args.report or args.command == "report":
         rendered = json.dumps(build_coverage_report(records, coverage), indent=2, ensure_ascii=False) + "\n"
         if args.output:
