@@ -60,6 +60,12 @@ Keep the Site URL set to the canonical published site. If a custom domain is int
 - **Leaked-password protection:** Supabase Security Advisor currently reports this as the one remaining security warning. It can be enabled in the project's Authentication password-security settings if the subscription plan supports it. Supabase documents this protection as available on the Pro plan and above. See [Supabase password security](https://supabase.com/docs/guides/auth/password-security).
 - **Future object default grants:** the current database tool was not authorised to change the default ACLs owned by the database roles. This does not change the current tables: all 14 public tables have RLS enabled and the existing grants/policies have been tightened. Optional SQL for the project owner to review and run is in `supabase/manual/secure-public-default-privileges.sql`. Do not try to bypass a permission error.
 
+## Exam-first interface release (14 December 2026)
+
+The exam workspace controller is loaded by the published page. It creates grouped navigation folders, exam-specific home feature cards, exact-category notification lists and a daily quote rotation that avoids adjacent-day repeats using browser-local history. UPSC-only modules (UPSC 2027 command centre, Mains, concept map, press/PIB analysis, optional tracker, mock exams and UPSC flashcards) are hidden outside the UPSC workspace. Daily practice is locked to the selected supported exam family; exams without an appropriate question set do not fall back to UPSC questions.
+
+The interface uses a warm-paper, forest-green and muted-brass reading palette, with original educational illustrations. Owner notification publishing supports every listed exam, detailed multiline update notes and an optional official source URL. See `docs/PROJECT-STRUCTURE.md` for folder responsibilities and exam-scoping rules.
+
 ## Current deployment notes (14 December 2026)
 
 The current production project has the following deployed Edge Functions:
@@ -89,7 +95,7 @@ The deployed reminder functions and scheduled job exist, but the live `public.pu
 - The AI Mains evaluator derives the final practice mark from its five rubric scores (each out of four), then scales that total to the requested question marks. Feedback remains formative and is not an official UPSC score.
 - The authentication listener in `index.html` schedules learner-data refresh outside the synchronous Supabase auth callback to avoid refresh-lock deadlocks.
 - Sign-in and sign-up preserve the exact password entered (including intentional leading/trailing spaces). Sign-out is scoped to the current browser/device so it does not unexpectedly log the learner out elsewhere. If local session removal fails, the signed-in state is retained; a remote revocation warning is logged when the local session has already been cleared.
-- The current service-worker cache version is `desk-v86-multi-exam-packs-and-practice-bank`.
+- The current service-worker cache version is `desk-v88-exam-workspace-scope-and-reader-theme`.
 - The browser subscribes from the Dashboard's **Daily study reminder** card after a learner signs in and grants browser notification permission.
 - Each browser/device needs its own subscription. Reminders are sent at the selected local time and are skipped when the account has saved study activity that day.
 - The VAPID private key and cron secret must remain in Supabase Edge Function secrets. Never commit them.
@@ -125,4 +131,4 @@ The official PYQ view now merges the static verified archive with live Supabase 
 
 Current database audit (14 December 2026): **319 published, source-verified non-verbatim topic references** in `public.pyq_questions`, matching the 319 static archive records. The 2,575-row paper inventory tracks source coverage separately: 33 verified official PDFs, 76 source-found links and 2,466 unchecked records. Question-level references do not imply that complete official paper text or answer keys have been imported. No generated or coaching questions are promoted as official UPSC PYQs.
 
-The PYQ UI and publication rules are checked by the project quality workflow. Current service-worker version: `desk-v86-multi-exam-packs-and-practice-bank`.
+The PYQ UI and publication rules are checked by the project quality workflow. Current service-worker version: `desk-v88-exam-workspace-scope-and-reader-theme`.
