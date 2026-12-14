@@ -14847,6 +14847,266 @@
           "w": "Resource planning must include social, economic and environmental dimensions, not merely resource presence."
         }
       ]
+    },
+    {
+      "paper": "I",
+      "unit": "Biogeography and environmental geography",
+      "topics": [
+        "Ecosystems and biomes",
+        "Soils, vegetation and biodiversity",
+        "Human impacts and conservation"
+      ],
+      "notes": [
+        "Biogeography studies the spatial distribution of plants, animals and ecosystems and the processes shaping those patterns.",
+        "Climate, soils, relief, evolutionary history and human activity interact to influence biodiversity.",
+        "Environmental geography examines relationships between human societies and the physical environment, including resource use and conservation."
+      ],
+      "lesson": {
+        "objective": "Understand the historical and geographical evidence behind biogeography and environmental geography.",
+        "sections": [
+          {
+            "heading": "Ecosystems and biomes",
+            "explanation": [
+              "An ecosystem includes living organisms, their physical environment and the interactions connecting them. Energy flows through food chains and food webs, while nutrients cycle through ecological systems.",
+              "Biomes are broad ecological regions associated with climate and characteristic vegetation; boundaries are affected by altitude, soils and disturbance."
+            ],
+            "example": ""
+          },
+          {
+            "heading": "Soils and biodiversity",
+            "explanation": [
+              "Soil formation reflects parent material, climate, organisms, relief and time. Soil properties influence vegetation, agriculture and ecosystem functioning.",
+              "Biodiversity includes variation within species, between species and among ecosystems. Habitat fragmentation, invasive species, pollution and climate change can affect it."
+            ],
+            "example": ""
+          },
+          {
+            "heading": "Human impacts and conservation",
+            "explanation": [
+              "Land-use change, extraction, infrastructure and pollution alter ecosystems. Effects depend on scale, intensity, governance and local livelihoods.",
+              "Conservation approaches include protected areas, habitat restoration, sustainable use and community participation."
+            ],
+            "example": ""
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Biome",
+            "meaning": "A broad ecological region associated with climate and characteristic life forms."
+          },
+          {
+            "term": "Biodiversity",
+            "meaning": "Variation within species, between species and across ecosystems."
+          },
+          {
+            "term": "Habitat fragmentation",
+            "meaning": "Breaking continuous habitat into smaller, separated patches."
+          },
+          {
+            "term": "Ecosystem services",
+            "meaning": "Benefits people obtain from ecosystem processes and functions."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "A. G. Tansley",
+            "idea": "Introduced the term ecosystem to emphasise organisms and their physical environment as an interacting system."
+          },
+          {
+            "scholar": "E. P. Odum",
+            "idea": "A major contributor to ecosystem ecology and systems-based ecological study."
+          }
+        ],
+        "answerPractice": "Explain the factors shaping biogeographical patterns and discuss the role of human activity in ecosystem change.",
+        "revisionPrompt": "Connect climate, soils, vegetation, biodiversity and human land use in a concept map."
+      },
+      "test": [
+        {
+          "q": "An ecosystem consists of:",
+          "o": [
+            "Organisms and their interacting physical environment",
+            "Only animals",
+            "Only climate data",
+            "Only human settlements"
+          ],
+          "a": 0,
+          "w": "An ecosystem includes biotic and abiotic components and their interactions."
+        },
+        {
+          "q": "Which is a major cause of habitat fragmentation?",
+          "o": [
+            "Roads and land conversion",
+            "Natural soil formation only",
+            "Seasonal rainfall alone",
+            "Ocean tides"
+          ],
+          "a": 0,
+          "w": "Infrastructure and land conversion can divide continuous habitats."
+        },
+        {
+          "q": "Biodiversity includes variation:",
+          "o": [
+            "Within species, between species and among ecosystems",
+            "Only in climate",
+            "Only in soil colour",
+            "Only in crop prices"
+          ],
+          "a": 0,
+          "w": "Biodiversity is considered at genetic, species and ecosystem levels."
+        },
+        {
+          "q": "The term ecosystem is associated with:",
+          "o": [
+            "A. G. Tansley",
+            "W. M. Davis",
+            "Alfred Marshall",
+            "John Rawls"
+          ],
+          "a": 0,
+          "w": "Tansley introduced the term ecosystem."
+        },
+        {
+          "q": "A sound conservation strategy should:",
+          "o": [
+            "Combine ecological evidence with local social contexts",
+            "Ignore local communities",
+            "Focus on one species everywhere",
+            "Assume protected areas solve every issue"
+          ],
+          "a": 0,
+          "w": "Conservation must consider ecological goals and social contexts."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Indian agriculture and regional development",
+      "topics": [
+        "Agricultural systems and cropping patterns",
+        "Irrigation, inputs and regional disparities",
+        "Food security and sustainable agriculture"
+      ],
+      "notes": [
+        "Indian agriculture varies by agro-climatic conditions, landholding patterns, irrigation access, technology and market connectivity.",
+        "The Green Revolution increased production of selected crops in particular regions, while benefits and environmental costs were unevenly distributed.",
+        "Food security depends on availability, access, utilisation and stability, not simply aggregate production."
+      ],
+      "lesson": {
+        "objective": "Understand the historical and geographical evidence behind indian agriculture and regional development.",
+        "sections": [
+          {
+            "heading": "Cropping patterns",
+            "explanation": [
+              "Cropping patterns reflect rainfall, temperature, soils, irrigation, prices, technology, infrastructure and policy. The same crop may have different productivity and risk profiles across regions.",
+              "Cropping intensity and diversification are influenced by water availability, farm size, market access and procurement arrangements."
+            ],
+            "example": ""
+          },
+          {
+            "heading": "Technology and regional differences",
+            "explanation": [
+              "Irrigation, improved seeds, fertilisers, mechanisation and extension services influence productivity. Access to these inputs differs across regions and farm households.",
+              "The Green Revolution contributed to higher yields in important cereal-producing regions, but its gains were uneven and intensive input use raised concerns about groundwater and soil health."
+            ],
+            "example": ""
+          },
+          {
+            "heading": "Food security and sustainability",
+            "explanation": [
+              "Food security includes availability, access, utilisation and stability. Household purchasing power, nutrition, public distribution, storage and transport all matter.",
+              "Sustainable agriculture may involve crop diversification, efficient water use, soil conservation and locally appropriate practices."
+            ],
+            "example": ""
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Cropping pattern",
+            "meaning": "The proportion of area under different crops in a region or season."
+          },
+          {
+            "term": "Cropping intensity",
+            "meaning": "The extent to which the same land is cropped more than once in a year."
+          },
+          {
+            "term": "Food security",
+            "meaning": "Reliable access to sufficient, safe and nutritious food."
+          },
+          {
+            "term": "Agro-climatic region",
+            "meaning": "An area with broadly similar climate and agricultural resource conditions."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "M. S. Swaminathan",
+            "idea": "Played a major role in India's agricultural science and food-security debates."
+          },
+          {
+            "scholar": "Amartya Sen",
+            "idea": "Highlighted access and entitlements as central to understanding famine and food security."
+          }
+        ],
+        "answerPractice": "Assess spatial variations in Indian agriculture and discuss challenges to inclusive and sustainable development.",
+        "revisionPrompt": "Compare irrigated and rainfed farming in terms of risks, inputs, productivity and policy needs."
+      },
+      "test": [
+        {
+          "q": "Cropping patterns are influenced by:",
+          "o": [
+            "Climate, soils, irrigation, markets and policy",
+            "Only national borders",
+            "Only language",
+            "Only latitude"
+          ],
+          "a": 0,
+          "w": "Agricultural choices reflect multiple physical and socio-economic factors."
+        },
+        {
+          "q": "The Green Revolution in India initially had stronger gains in:",
+          "o": [
+            "Selected irrigated regions and crops",
+            "Every crop in every district equally",
+            "Only forest regions",
+            "Only pastoral economies"
+          ],
+          "a": 0,
+          "w": "Early gains were concentrated in crops and regions with supportive infrastructure."
+        },
+        {
+          "q": "Food security includes:",
+          "o": [
+            "Availability, access, utilisation and stability",
+            "Only total grain production",
+            "Only exports",
+            "Only rainfall"
+          ],
+          "a": 0,
+          "w": "Food security is multidimensional and includes access and nutrition."
+        },
+        {
+          "q": "A sustainability concern associated with intensive irrigation can be:",
+          "o": [
+            "Groundwater depletion",
+            "Permanent increase in soil fertility everywhere",
+            "Elimination of all drought risk",
+            "No environmental impact"
+          ],
+          "a": 0,
+          "w": "Over-extraction can lower groundwater levels in intensively irrigated regions."
+        },
+        {
+          "q": "An inclusive agricultural policy should:",
+          "o": [
+            "Consider smallholders, rainfed regions and ecological sustainability",
+            "Focus only on aggregate output",
+            "Ignore access to markets",
+            "Assume every farm has equal resources"
+          ],
+          "a": 0,
+          "w": "Inclusion requires attention to diverse farmers, regions and resource constraints."
+        }
+      ]
     }
   ],
   "history": [
@@ -15365,6 +15625,266 @@
           ],
           "a": 0,
           "w": "Independence and Partition were closely linked and had profound, uneven regional consequences."
+        }
+      ]
+    },
+    {
+      "paper": "I",
+      "unit": "Harappan civilisation: urbanism, economy and society",
+      "topics": [
+        "Chronology and regional extent",
+        "Urban planning, craft production and trade",
+        "Society, script and interpretations of transformation"
+      ],
+      "notes": [
+        "The Harappan civilisation was a major Bronze Age urban tradition with a wide and regionally varied settlement network.",
+        "Archaeological evidence includes planned streets, drainage, water systems, craft areas, seals, weights and ceramics. Its script remains undeciphered, so interpretations must distinguish material evidence from speculation.",
+        "The transformation after the mature urban phase was regionally varied and should not be reduced to a single universally accepted cause."
+      ],
+      "lesson": {
+        "objective": "Understand the historical and geographical evidence behind harappan civilisation: urbanism, economy and society.",
+        "sections": [
+          {
+            "heading": "Urban centres and planning",
+            "explanation": [
+              "Harappa, Mohenjo-daro, Dholavira and Lothal reveal planned built environments, although layouts differ. Drainage, water management, streets and public spaces are important archaeological features.",
+              "Standardised bricks and weights indicate shared practices across parts of the civilisation, alongside regional variation."
+            ],
+            "example": "Dholavira is notable for its reservoirs and water-management features."
+          },
+          {
+            "heading": "Economy and exchange",
+            "explanation": [
+              "Agriculture, animal husbandry, craft production and exchange supported urban life. Bead-making, metallurgy, pottery and shell-working are documented crafts.",
+              "Seals, weights, raw materials and artefacts help reconstruct exchange networks extending beyond the Indus region."
+            ],
+            "example": "Bead production offers evidence of specialised craft activity."
+          },
+          {
+            "heading": "Society and transformation",
+            "explanation": [
+              "The undeciphered script limits confident claims about rulers, social categories and religious beliefs. Archaeological patterns suggest organisation but do not directly reveal every institution.",
+              "Settlement patterns changed after the mature urban phase. Climate variability, river changes, trade shifts and local adaptation are studied as interacting factors."
+            ],
+            "example": "Compare archaeological evidence across multiple sites rather than assuming a uniform pattern."
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Stratigraphy",
+            "meaning": "Study of layers in archaeological deposits to establish sequence."
+          },
+          {
+            "term": "Standardisation",
+            "meaning": "Use of broadly consistent forms, measures or production practices."
+          },
+          {
+            "term": "Material culture",
+            "meaning": "Objects and built features through which past societies are studied."
+          },
+          {
+            "term": "Urbanism",
+            "meaning": "The social, economic and spatial organisation of urban settlements."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Gregory Possehl",
+            "idea": "Produced influential archaeological syntheses of the Indus civilisation and its regional diversity."
+          },
+          {
+            "scholar": "R. S. Bisht",
+            "idea": "Led important excavations and research at Dholavira."
+          }
+        ],
+        "answerPractice": "Discuss the urban features of the Harappan civilisation and explain the limits of archaeological interpretation.",
+        "revisionPrompt": "Prepare a site-evidence table for Harappa, Mohenjo-daro, Dholavira and Lothal."
+      },
+      "test": [
+        {
+          "q": "The Harappan civilisation is primarily studied through:",
+          "o": [
+            "Archaeological and material evidence",
+            "Extensive deciphered royal chronicles",
+            "Modern parliamentary records",
+            "Medieval court biographies"
+          ],
+          "a": 0,
+          "w": "The script remains undeciphered, so archaeology is central to reconstruction."
+        },
+        {
+          "q": "Which site is especially noted for water-management features?",
+          "o": [
+            "Dholavira",
+            "Pataliputra",
+            "Sanchi",
+            "Taxila"
+          ],
+          "a": 0,
+          "w": "Dholavira is well known for reservoirs and water-management structures."
+        },
+        {
+          "q": "Standardised weights provide evidence for:",
+          "o": [
+            "Shared systems of measurement and exchange",
+            "A fully deciphered script",
+            "The names of all rulers",
+            "One language across all settlements"
+          ],
+          "a": 0,
+          "w": "Weights suggest standardised practices, but do not reveal every political detail."
+        },
+        {
+          "q": "A major limitation in interpreting Harappan society is that:",
+          "o": [
+            "The script remains undeciphered",
+            "No material remains survive",
+            "There were no settlements",
+            "All sites have identical layouts"
+          ],
+          "a": 0,
+          "w": "The undeciphered script limits direct access to written records."
+        },
+        {
+          "q": "Harappan urban transformation is best explained as:",
+          "o": [
+            "A regionally varied process with multiple factors",
+            "One event with one accepted cause",
+            "A sudden transition to the Mughal Empire",
+            "A change unrelated to environment or economy"
+          ],
+          "a": 0,
+          "w": "Current interpretations consider interacting environmental, economic and regional processes."
+        }
+      ]
+    },
+    {
+      "paper": "II",
+      "unit": "Colonial economy: land revenue and nationalist critique",
+      "topics": [
+        "Permanent Settlement, Ryotwari and Mahalwari",
+        "Commercialisation and rural change",
+        "Drain of wealth and nationalist economic criticism"
+      ],
+      "notes": [
+        "Colonial economic policies altered land rights, taxation, production incentives and India's relationship with global trade.",
+        "The Permanent Settlement, Ryotwari and Mahalwari systems differed in revenue arrangements and regional operation.",
+        "Nationalist thinkers criticised colonial economic structures; historians continue to examine the scale and regional variation of economic change."
+      ],
+      "lesson": {
+        "objective": "Understand the historical and geographical evidence behind colonial economy: land revenue and nationalist critique.",
+        "sections": [
+          {
+            "heading": "Land revenue arrangements",
+            "explanation": [
+              "The Permanent Settlement recognised zamindars as revenue intermediaries in Bengal; Ryotwari dealt more directly with cultivators in parts of southern and western India; Mahalwari operated through village or estate-based units in parts of north India.",
+              "Implementation varied and interacted with local property relations, state demands and market conditions."
+            ],
+            "example": ""
+          },
+          {
+            "heading": "Agrarian and industrial change",
+            "explanation": [
+              "Commercialisation encouraged production for markets, but cultivators faced price fluctuations, indebtedness and uneven access to credit.",
+              "Debates on deindustrialisation examine the decline or restructuring of some handicraft sectors, competition from imported manufactures and the growth of new industries in particular regions."
+            ],
+            "example": ""
+          },
+          {
+            "heading": "Economic critique",
+            "explanation": [
+              "Nationalist thinkers argued that colonial rule transferred resources and constrained domestic development. Dadabhai Naoroji's drain theory became a prominent part of this critique.",
+              "R. C. Dutt and others examined land revenue, poverty and economic policy, connecting economic grievances with demands for self-government."
+            ],
+            "example": ""
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Permanent Settlement",
+            "meaning": "A colonial revenue arrangement that fixed the land revenue demand with zamindars in Bengal from 1793."
+          },
+          {
+            "term": "Ryotwari",
+            "meaning": "A revenue system based on settlement with individual cultivators in relevant regions."
+          },
+          {
+            "term": "Commercialisation",
+            "meaning": "Increasing production and exchange for markets rather than only subsistence."
+          },
+          {
+            "term": "Drain theory",
+            "meaning": "The nationalist argument that resources were transferred from India without adequate economic return."
+          }
+        ],
+        "scholarLens": [
+          {
+            "scholar": "Dadabhai Naoroji",
+            "idea": "Developed the drain theory as a critique of colonial economic extraction."
+          },
+          {
+            "scholar": "R. C. Dutt",
+            "idea": "Analysed colonial economic policy, land revenue and its effects on Indian society."
+          }
+        ],
+        "answerPractice": "Compare colonial land-revenue systems and discuss how economic criticism contributed to Indian nationalism.",
+        "revisionPrompt": "Compare Permanent Settlement, Ryotwari and Mahalwari by settlement unit, region and implications."
+      },
+      "test": [
+        {
+          "q": "The Permanent Settlement was introduced in:",
+          "o": [
+            "1793",
+            "1857",
+            "1905",
+            "1919"
+          ],
+          "a": 0,
+          "w": "The Permanent Settlement was introduced under Cornwallis in 1793."
+        },
+        {
+          "q": "Ryotwari settlements were made primarily with:",
+          "o": [
+            "Individual cultivators",
+            "Only village councils",
+            "European trading companies",
+            "Urban municipal bodies"
+          ],
+          "a": 0,
+          "w": "Ryotwari arrangements dealt with cultivators as revenue payers."
+        },
+        {
+          "q": "Commercialisation of agriculture refers to:",
+          "o": [
+            "Growing production for market exchange",
+            "Complete end of cash transactions",
+            "Only subsistence cultivation",
+            "Abolition of all land revenue"
+          ],
+          "a": 0,
+          "w": "Commercialisation links agricultural production more closely to markets."
+        },
+        {
+          "q": "Dadabhai Naoroji is associated with:",
+          "o": [
+            "Drain theory",
+            "Doctrine of Lapse",
+            "Subsidiary Alliance",
+            "Permanent Settlement"
+          ],
+          "a": 0,
+          "w": "Naoroji's drain theory criticised resource transfers under colonial rule."
+        },
+        {
+          "q": "A sound assessment of colonial economic change should:",
+          "o": [
+            "Recognise regional variation and historical debate",
+            "Assume identical effects in every region",
+            "Ignore policy differences",
+            "Use only one statistic"
+          ],
+          "a": 0,
+          "w": "Colonial economic change varied across regions, sectors and periods."
         }
       ]
     }
