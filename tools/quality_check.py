@@ -1082,6 +1082,26 @@ def main() -> int:
         check("function recordRecall" in notes_js and 'data-recall="confident"' in notes_js and 'data-recall="review"' in notes_js and "nextReviewAt" in notes_js,
               "Active recall outcomes must update topic mastery and spaced revision dates")
 
+    # Daily Learning Brief must provide bilingual, topic-based micro-lessons and practice prompts.
+    daily_learning_path = ROOT / "assets" / "js" / "daily-learning.js"
+    check(daily_learning_path.is_file(), "Daily Learning lesson generator is missing")
+    if daily_learning_path.is_file():
+        daily_learning_js = daily_learning_path.read_text(encoding="utf-8")
+        run_node_check(daily_learning_js, "assets/js/daily-learning.js")
+        required_lesson_topics = ("governance", "economy", "international relations", "environment",
+                                  "science and technology", "education and society",
+                                  "engineering and infrastructure", "defence and security", "general knowledge")
+        check(all(('\"' + topic + '\"') in daily_learning_js for topic in required_lesson_topics),
+              "Daily Learning must include a micro-lesson for every supported topic group")
+        check('lang:\"ta\"' not in daily_learning_js and 'lang=\"ta\"' in daily_learning_js
+              and "Quick revision:" in daily_learning_js and "Practice · " in daily_learning_js,
+              "Daily Learning cards must include Tamil explanations, revision cues and practice prompts")
+        check('assets/js/daily-learning.js' in index_html and 'id=\"nsDailyLearning\"' in index_html,
+              "Daily Learning UI and browser module must be connected to Notes Studio")
+        if sw_path.is_file():
+            check('assets/js/daily-learning.js' in sw_source,
+                  "Daily Learning module must be included in the offline service-worker shell")
+
     # Exam-specific lesson packs must load before the app builds its subject list.
     other_exam_js_path = ROOT / "assets" / "js" / "other-exam-content.js"
     check(other_exam_js_path.is_file(), "Other-exam lesson pack is missing")
