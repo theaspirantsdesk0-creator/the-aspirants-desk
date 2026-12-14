@@ -97,26 +97,26 @@
     "GATE Civil": [
       ["🏗️","Civil engineering","Technical subject folders","notes"],
       ["📐","Engineering mathematics","Applied mathematics","notes"],
-      ["📝","Technical practice","Topic-wise practice and revision","dailytest"],
-      ["📅","Exam updates","GATE-specific notices","updates"]
+      ["📚","Technical study notes","Civil engineering concepts and examples","notes"],
+      ["🗓️","Study planner","Plan topic-wise technical revision","planner"]
     ],
     "ESE Civil": [
       ["🏗️","Civil engineering","Technical subject folders","notes"],
       ["📐","Engineering mathematics","Applied mathematics","notes"],
-      ["📝","Technical practice","Prelims and Mains preparation","dailytest"],
-      ["📅","Exam updates","Engineering Services notices","updates"]
+      ["📚","Technical study notes","Civil engineering concepts and examples","notes"],
+      ["🗓️","Study planner","Plan technical revision and practice","planner"]
     ],
     "RRB NTPC": [
       ["🔢","Mathematics","Arithmetic and numerical foundations","notes"],
       ["🧩","Reasoning","General intelligence and logic","notes"],
       ["🌏","General awareness","Current affairs and general knowledge","notes"],
-      ["📝","CBT practice","Railway examination question practice","dailytest"]
+      ["📅","Railway exam updates","Track RRB notifications and dates","updates"]
     ],
     "RRB JE Civil": [
       ["🏗️","Civil engineering","Technical subject folders","notes"],
       ["📐","Engineering mathematics","Applied mathematics","notes"],
       ["🧩","Reasoning","General intelligence and logic","notes"],
-      ["📝","Technical practice","Railway JE question practice","dailytest"]
+      ["🗓️","Study planner","Plan technical topic revision","planner"]
     ],
     "NDA": [
       ["🔢","Mathematics","Core mathematics foundations","notes"],
@@ -134,7 +134,7 @@
       ["🎓","Teaching aptitude","Teaching-learning concepts","notes"],
       ["🔬","Research aptitude","Research methods and ethics","notes"],
       ["📊","Reasoning & data interpretation","Logical and quantitative reasoning","notes"],
-      ["📝","Paper I practice","Teaching and research aptitude practice","dailytest"]
+      ["🗓️","Study planner","Plan teaching and research aptitude revision","planner"]
     ]
   };
 
@@ -234,10 +234,13 @@
 
   function updateNavScope(){
     const selected=exam(),isUpsc=selected==="UPSC CSE";
-    const onlyUpsc=new Set(["upsc-2027","concept-map","mains","press"]);
+    const familyName=family(selected);
+    const hasPractice=["UPSC","TNPSC","SSC","Banking","Defence"].includes(familyName);
+    const onlyUpsc=new Set(["upsc-2027","concept-map","mains","press","mockexams","flashcards"]);
     document.querySelectorAll("#sidebar .nav-link[data-nav]").forEach(link=>{
       const route=link.dataset.nav;
-      link.hidden=onlyUpsc.has(route)&&!isUpsc;
+      link.hidden=(onlyUpsc.has(route)&&!isUpsc) ||
+        (!hasPractice&&["dailytest","pyq"].includes(route));
     });
     document.querySelectorAll("#sidebar .nav-folder").forEach(folder=>{
       const links=[...folder.querySelectorAll(".nav-link")];
@@ -247,6 +250,10 @@
     const mains=$("mains");if(mains)mains.hidden=!isUpsc;
     const concept=$("concept-map");if(concept)concept.hidden=!isUpsc;
     const pressView=$("press");if(pressView)pressView.hidden=!isUpsc;
+    const mockView=$("mockexams");if(mockView)mockView.hidden=!isUpsc;
+    const flashcardView=$("flashcards");if(flashcardView)flashcardView.hidden=!isUpsc;
+    const practiceView=$("dailytest");if(practiceView)practiceView.hidden=!hasPractice;
+    const pyqView=$("pyq");if(pyqView)pyqView.hidden=!hasPractice;
     const syllabusTracker=$("tadSyllabusTracker");if(syllabusTracker)syllabusTracker.hidden=!isUpsc;
     const notes=$("notes");
     if(notes){
@@ -328,8 +335,10 @@
     const dtExam=$("dtExam");
     if(dtExam){
       const bucket=family(selected);
-      const wanted=bucket==="TNPSC"?"TNPSC":bucket==="SSC"?"SSC":bucket==="Banking"?"Banking":bucket==="Defence"?"Defence":bucket==="UPSC"?"UPSC":"ALL";
+      const wanted=bucket==="TNPSC"?"TNPSC":bucket==="SSC"?"SSC":bucket==="Banking"?"Banking":bucket==="Defence"?"Defence":bucket==="UPSC"?"UPSC":"Other";
       if([...dtExam.options].some(option=>option.value===wanted)){dtExam.value=wanted;dtExam.dispatchEvent(new Event("change",{bubbles:true}));}
+      dtExam.disabled=true;
+      dtExam.setAttribute("aria-label","Practice bank locked to the active exam family");
     }
   }
 
