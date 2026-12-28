@@ -67,12 +67,16 @@ try {
         curriculumRegistry: typeof window.TAD_REGISTER_EXAM_CURRICULUM,
         curriculumCount: Object.keys(window.TAD?.EXAM_CURRICULA || {}).length,
         loadedCurricula: Object.keys(window.TAD?.EXAM_CURRICULA || {}),
+        pyqInventoryCount: await fetch('data/pyq/documents.json', { cache: 'no-store' })
+          .then(result => result.ok ? result.json() : null)
+          .then(data => Array.isArray(data?.documents) ? data.documents.length : -1)
+          .catch(() => -1),
         bodyStart: document.body?.innerText?.slice(0, 220) || ''
       }));
       if (lastDomAudit.mentor === 1 && lastDomAudit.practiceBank === 1 && lastDomAudit.anbuuAnchor === 1 &&
           lastDomAudit.examWorkspaceController && lastDomAudit.readerTheme && lastDomAudit.examUpdatesRenderer &&
           lastDomAudit.curriculumRegistry === 'function' && lastDomAudit.curriculumCount >= 6 &&
-          curriculumResponses.length >= 7) {
+          lastDomAudit.pyqInventoryCount === 2575 && curriculumResponses.length >= 7) {
         publishedVersionReady = true;
         break;
       }
