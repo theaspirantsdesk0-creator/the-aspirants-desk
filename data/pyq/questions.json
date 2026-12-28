@@ -7654,5 +7654,1349 @@
       "method": "Opened official UPSC-hosted bilingual PDF; checked 2025 CSE Mains heading, Public Administration paper identity, English prompt, question identifier and marks."
     },
     "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000001",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Lycopodium gametophyte types and field collection",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Lycopodium gametophyte types and field collection.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000002",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Heterocyst differentiation, formation controls and functions",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Heterocyst differentiation, formation controls and functions.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000003",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Numerical data in plant systematics",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Numerical data in plant systematics.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000004",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Mycoplasma diseases in humans, animals and plants",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Mycoplasma diseases in humans, animals and plants.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000005",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Effects of pathogen infection on host-plant physiology",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): Effects of pathogen infection on host-plant physiology.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000006",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Fungal fruiting bodies and ascus formation",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): Fungal fruiting bodies and ascus formation.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000007",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Infection and spread of virus-caused plant diseases",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): Infection and spread of virus-caused plant diseases.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000008",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Gnetum male and female strobili and gymnosperm characters",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): Gnetum male and female strobili and gymnosperm characters.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000009",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Progressive sterilisation of sporogenous tissue in bryophytes",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Progressive sterilisation of sporogenous tissue in bryophytes.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000010",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Thallus organisation in Chlorophyceae",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Thallus organisation in Chlorophyceae.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000011",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Botanical nomenclatural types and binomial nomenclature",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Botanical nomenclatural types and binomial nomenclature.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000012",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Early blight of potato and rice blast: causes, cycles and control",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Early blight of potato and rice blast: causes, cycles and control.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000013",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Eusporangiate and leptosporangiate sporangia; fern sori",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Eusporangiate and leptosporangiate sporangia; fern sori.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000014",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Cycas megasporophyll variation and primitive features",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): Cycas megasporophyll variation and primitive features.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000015",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Post-fertilisation changes leading to angiosperm seed formation",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): Post-fertilisation changes leading to angiosperm seed formation.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000016",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Anomalous secondary growth in dicot plants",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): Anomalous secondary growth in dicot plants.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000017",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Indian botanical gardens and modern plant research",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): Indian botanical gardens and modern plant research.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000018",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Source plants and families of selected medicinal products",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): Source plants and families of selected medicinal products.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000019",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Embryo rescue in crop improvement and its limitations",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): Embryo rescue in crop improvement and its limitations.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000020",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Diagnostic characters and economic importance of Cucurbitaceae and Poaceae",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): Diagnostic characters and economic importance of Cucurbitaceae and Poaceae.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000021",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Vavilov on crop origins and Indian dye-yielding plants",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): Vavilov on crop origins and Indian dye-yielding plants.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000022",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Pollen storage methods and test-tube fertilisation",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Pollen storage methods and test-tube fertilisation.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000023",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Economic plants: safflower, fennel, chicory, tapioca and teak",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Economic plants: safflower, fennel, chicory, tapioca and teak.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000024",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Plant protoplast culture, limitations and somatic hybridisation",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Plant protoplast culture, limitations and somatic hybridisation.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000025",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Wood parenchyma types and phylogenetic significance",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): Wood parenchyma types and phylogenetic significance.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000026",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Micropropagation, crop improvement and endangered-plant conservation",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): Micropropagation, crop improvement and endangered-plant conservation.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000027",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Polyembryony and parthenocarpy: distinctions and significance",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): Polyembryony and parthenocarpy: distinctions and significance.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000028",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper I",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Cybrid production, genetic composition and applications",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): Cybrid production, genetic composition and applications.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper I, code SLPM-P-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000029",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Nuclear pore complex",
+    "question_type": "descriptive",
+    "question_number": "1(a)",
+    "question": "Topic reference only (not verbatim): Nuclear pore complex.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000030",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Epistasis",
+    "question_type": "descriptive",
+    "question_number": "1(b)",
+    "question": "Topic reference only (not verbatim): Epistasis.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000031",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Synaptonemal complex",
+    "question_type": "descriptive",
+    "question_number": "1(c)",
+    "question": "Topic reference only (not verbatim): Synaptonemal complex.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000032",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Amphidiploidy",
+    "question_type": "descriptive",
+    "question_number": "1(d)",
+    "question": "Topic reference only (not verbatim): Amphidiploidy.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000033",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Lysosome",
+    "question_type": "descriptive",
+    "question_number": "1(e)",
+    "question": "Topic reference only (not verbatim): Lysosome.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000034",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "DNA sequencing methods and shotgun sequencing",
+    "question_type": "descriptive",
+    "question_number": "2(a)",
+    "question": "Topic reference only (not verbatim): DNA sequencing methods and shotgun sequencing.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000035",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Genetic linkage and its relation to Mendel’s second law",
+    "question_type": "descriptive",
+    "question_number": "2(b)",
+    "question": "Topic reference only (not verbatim): Genetic linkage and its relation to Mendel’s second law.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000036",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Structure and behaviour of plant B chromosomes",
+    "question_type": "descriptive",
+    "question_number": "2(c)",
+    "question": "Topic reference only (not verbatim): Structure and behaviour of plant B chromosomes.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000037",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Molecular basis of plant sex determination and sex chromosomes",
+    "question_type": "descriptive",
+    "question_number": "3(a)",
+    "question": "Topic reference only (not verbatim): Molecular basis of plant sex determination and sex chromosomes.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000038",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Nucleosome structure and DNA packaging",
+    "question_type": "descriptive",
+    "question_number": "3(b)",
+    "question": "Topic reference only (not verbatim): Nucleosome structure and DNA packaging.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000039",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Methods of plant hybridisation",
+    "question_type": "descriptive",
+    "question_number": "3(c)",
+    "question": "Topic reference only (not verbatim): Methods of plant hybridisation.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000040",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Indirect evidence for organic evolution",
+    "question_type": "descriptive",
+    "question_number": "4(a)",
+    "question": "Topic reference only (not verbatim): Indirect evidence for organic evolution.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000041",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Chloroplast structure and functions",
+    "question_type": "descriptive",
+    "question_number": "4(b)",
+    "question": "Topic reference only (not verbatim): Chloroplast structure and functions.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000042",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Mutations in plant breeding and crop improvement",
+    "question_type": "descriptive",
+    "question_number": "4(c)",
+    "question": "Topic reference only (not verbatim): Mutations in plant breeding and crop improvement.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000043",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Tests of significance",
+    "question_type": "descriptive",
+    "question_number": "5(a)",
+    "question": "Topic reference only (not verbatim): Tests of significance.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000044",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Kranz anatomy and significance",
+    "question_type": "descriptive",
+    "question_number": "5(b)",
+    "question": "Topic reference only (not verbatim): Kranz anatomy and significance.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000045",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Vernalisation",
+    "question_type": "descriptive",
+    "question_number": "5(c)",
+    "question": "Topic reference only (not verbatim): Vernalisation.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000046",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "IUCN Red List categories",
+    "question_type": "descriptive",
+    "question_number": "5(d)",
+    "question": "Topic reference only (not verbatim): IUCN Red List categories.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000047",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Endemism",
+    "question_type": "descriptive",
+    "question_number": "5(e)",
+    "question": "Topic reference only (not verbatim): Endemism.",
+    "marks": "10.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000048",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Prospects and risks of transgenic crops",
+    "question_type": "descriptive",
+    "question_number": "6(a)",
+    "question": "Topic reference only (not verbatim): Prospects and risks of transgenic crops.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000049",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Biological and symbiotic nitrogen fixation",
+    "question_type": "descriptive",
+    "question_number": "6(b)",
+    "question": "Topic reference only (not verbatim): Biological and symbiotic nitrogen fixation.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000050",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Indian forest types and ecosystem services",
+    "question_type": "descriptive",
+    "question_number": "6(c)",
+    "question": "Topic reference only (not verbatim): Indian forest types and ecosystem services.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000051",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Plant gene-transfer methods, especially direct transfer",
+    "question_type": "descriptive",
+    "question_number": "7(a)",
+    "question": "Topic reference only (not verbatim): Plant gene-transfer methods, especially direct transfer.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000052",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Carbon-fixation pathways and CAM in stomatal activity",
+    "question_type": "descriptive",
+    "question_number": "7(b)",
+    "question": "Topic reference only (not verbatim): Carbon-fixation pathways and CAM in stomatal activity.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000053",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Global warming and climate-change causes, effects and responses",
+    "question_type": "descriptive",
+    "question_number": "7(c)",
+    "question": "Topic reference only (not verbatim): Global warming and climate-change causes, effects and responses.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000054",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "In-situ and ex-situ biodiversity conservation",
+    "question_type": "descriptive",
+    "question_number": "8(a)",
+    "question": "Topic reference only (not verbatim): In-situ and ex-situ biodiversity conservation.",
+    "marks": "20.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000055",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Auxin in plant growth, development and mechanism",
+    "question_type": "descriptive",
+    "question_number": "8(b)",
+    "question": "Topic reference only (not verbatim): Auxin in plant growth, development and mechanism.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
+  },
+  {
+    "id": "b0250000-0000-4000-8000-000000000056",
+    "exam": "Civil Services Examination",
+    "stage": "Mains",
+    "paper": "Optional Paper II",
+    "year": 2025,
+    "subject": "Botany",
+    "optional_subject": "Botany",
+    "topic": "Tropic movements in plants and their mechanisms",
+    "question_type": "descriptive",
+    "question_number": "8(c)",
+    "question": "Topic reference only (not verbatim): Tropic movements in plants and their mechanisms.",
+    "marks": "15.00",
+    "source": {
+      "id": "upsc-question-paper-archive",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf"
+    },
+    "verification": {
+      "status": "verified",
+      "verified_at": "2026-12-28",
+      "method": "Opened official UPSC CSE Mains 2025 PDF; confirmed Botany Optional Paper II, code SLPM-B-BTN, question identifier and marks. Displayed entry is a non-verbatim topic reference."
+    },
+    "status": "published"
   }
 ]
