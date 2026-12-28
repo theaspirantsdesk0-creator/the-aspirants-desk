@@ -55,7 +55,7 @@ try {
     response = await page.goto(base, { waitUntil: 'domcontentloaded', timeout: 45000 });
     if (response && response.ok()) {
       await page.waitForTimeout(1200);
-      lastDomAudit = await page.evaluate(() => ({
+      lastDomAudit = await page.evaluate(async () => ({
         title: document.title,
         url: location.href,
         mentor: document.querySelectorAll('#mentor').length,
