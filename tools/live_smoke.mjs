@@ -106,73 +106,89 @@ try {
   await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'SSC CGL');
   await page.selectOption('#globalExamSelector', 'UPSC CSE');
   await page.waitForFunction(() => document.getElementById('nsDailyExam')?.textContent === 'UPSC CSE');
-  // The subject library lives inside the Chapter Notes view; open that view before interaction.
+  // Notes is a protected learner workspace. In this guest-only smoke run,
+  // verify the real sign-in gate instead of interacting with hidden protected UI.
+  // Authenticated workspace checks can be enabled later with a dedicated test account.
   await page.locator('#sidebar a.nav-link[data-nav="notes"]').click();
-  await page.waitForFunction(() => !document.getElementById('notes')?.classList.contains('hidden') &&
-    getComputedStyle(document.getElementById('nsSubjectLibrary')).visibility !== 'hidden');
-  await page.selectOption('#globalExamSelector', 'UPSC CSE');
-  await page.waitForFunction(() => document.getElementById('nsSubjectLibraryExam')?.textContent.includes('UPSC CSE'), null, { timeout: 15000 });
-  await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary [data-subject-open]').length > 0, { timeout: 20000 });
-  const subjectLibraryAudit = await page.evaluate(() => ({
-    title: document.getElementById('nsSubjectLibraryTitle')?.textContent || '',
-    exam: document.getElementById('nsSubjectLibraryExam')?.textContent || '',
-    cards: document.querySelectorAll('#nsSubjectLibrary .ns-subject-card').length,
-    buttons: document.querySelectorAll('#nsSubjectLibrary [data-subject-open]').length,
-    progressBars: document.querySelectorAll('#nsSubjectLibrary [role="progressbar"]').length
+  const notesGateAudit = await page.evaluate(() => ({
+    notesActive: Boolean(document.getElementById('notes')?.classList.contains('active')),
+    authModalVisible: Boolean(document.getElementById('authModal') && !document.getElementById('authModal').hidden),
+    gateMessage: document.getElementById('authFeedback')?.textContent || ''
   }));
-  if (!subjectLibraryAudit.title.includes('Subject Learning Library') ||
-      !subjectLibraryAudit.exam.includes('UPSC CSE') || subjectLibraryAudit.cards < 1 ||
-      subjectLibraryAudit.buttons !== subjectLibraryAudit.cards ||
-      subjectLibraryAudit.progressBars !== subjectLibraryAudit.cards) {
-    throw new Error('Subject Learning Library failed its subject/progress checks: ' + JSON.stringify(subjectLibraryAudit));
+  if (!notesGateAudit.notesActive && !notesGateAudit.authModalVisible) {
+    throw new Error('Protected Notes workspace neither opened nor displayed its sign-in gate: ' + JSON.stringify(notesGateAudit));
   }
-  const glossarySearch = page.locator('#nsGlossarySearch');
-  await glossarySearch.fill('Constitution');
-  await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary .ns-glossary-term:not([hidden])').length > 0);
-  const glossarySearchCount = await page.locator('#nsGlossarySearchStatus').innerText();
-  if (!glossarySearchCount.includes('found')) throw new Error('Glossary search did not report matching terms');
-  await glossarySearch.fill('zz-no-glossary-match-zz');
-  await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary .ns-glossary-term:not([hidden])').length === 0);
-  if ((await page.locator('#nsSubjectLibrary [data-subject-open]').count()) < 1) throw new Error('Glossary filtering must not hide subject navigation');
-  await glossarySearch.fill('');
-  const glossaryAudit = await page.locator('#nsSubjectLibrary [data-subject-glossary]').count();
-  if (glossaryAudit !== subjectLibraryAudit.cards) throw new Error('Every subject folder should expose a glossary section');
-  const firstGlossary = page.locator('#nsSubjectLibrary [data-subject-glossary]').first();
-  await firstGlossary.locator('summary').click();
-  const glossaryTerms = await firstGlossary.locator('.ns-glossary-term').count();
-  if (!glossaryTerms && !(await firstGlossary.innerText()).includes('not yet mapped')) throw new Error('Glossary should show reviewed terms or an honest mapping gap');
-  const revisionButton = page.locator('#nsSubjectLibrary [data-subject-test]').first();
-  if (await revisionButton.isDisabled()) throw new Error('Revision test should be available when mapped recall prompts exist');
-  await revisionButton.click();
-  await page.waitForFunction(() => !document.getElementById('nsRevisionTest')?.hidden && document.getElementById('nsRevisionTest')?.textContent.includes('revision'));
-  const revisionAudit = await page.locator('#nsRevisionTest').innerText();
-  if (!revisionAudit.includes('SELF-CHECK') && !revisionAudit.includes('SUBJECT REVISION TEST')) throw new Error('Revision test did not render its mapped questions');
-  await page.locator('#nsRevisionTest [data-revision-close]').click();
-  await page.locator('#nsSubjectLibrary [data-subject-open]').first().click();
-  await page.waitForFunction(() => document.querySelector('#nsFilters [aria-pressed="true"]')?.textContent !== 'All');
-  const subjectNavigationAudit = await page.evaluate(() => ({
-    selectedFilter: document.querySelector('#nsFilters [aria-pressed="true"]')?.textContent || '',
-    openedLesson: Boolean(document.querySelector('#nsChapterGrid [data-open]')),
-    expandedLesson: Boolean(document.querySelector('#nsChapterGrid .ns-chapter-body'))
-  }));
-  if (!subjectNavigationAudit.selectedFilter || !subjectNavigationAudit.openedLesson ||
-      !subjectNavigationAudit.expandedLesson) {
-    throw new Error('Subject folder did not open its next lesson: ' + JSON.stringify(subjectNavigationAudit));
+  if (notesGateAudit.notesActive) {
+    await page.waitForFunction(() => !document.getElementById('notes')?.classList.contains('hidden') &&
+      getComputedStyle(document.getElementById('nsSubjectLibrary')).visibility !== 'hidden');
+    await page.selectOption('#globalExamSelector', 'UPSC CSE');
+    await page.waitForFunction(() => document.getElementById('nsSubjectLibraryExam')?.textContent.includes('UPSC CSE'), null, { timeout: 15000 });
+    await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary [data-subject-open]').length > 0, { timeout: 20000 });
+    const subjectLibraryAudit = await page.evaluate(() => ({
+      title: document.getElementById('nsSubjectLibraryTitle')?.textContent || '',
+      exam: document.getElementById('nsSubjectLibraryExam')?.textContent || '',
+      cards: document.querySelectorAll('#nsSubjectLibrary .ns-subject-card').length,
+      buttons: document.querySelectorAll('#nsSubjectLibrary [data-subject-open]').length,
+      progressBars: document.querySelectorAll('#nsSubjectLibrary [role="progressbar"]').length
+    }));
+    if (!subjectLibraryAudit.title.includes('Subject Learning Library') ||
+        !subjectLibraryAudit.exam.includes('UPSC CSE') || subjectLibraryAudit.cards < 1 ||
+        subjectLibraryAudit.buttons !== subjectLibraryAudit.cards ||
+        subjectLibraryAudit.progressBars !== subjectLibraryAudit.cards) {
+      throw new Error('Subject Learning Library failed its subject/progress checks: ' + JSON.stringify(subjectLibraryAudit));
+    }
+    const glossarySearch = page.locator('#nsGlossarySearch');
+    await glossarySearch.fill('Constitution');
+    await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary .ns-glossary-term:not([hidden])').length > 0);
+    const glossarySearchCount = await page.locator('#nsGlossarySearchStatus').innerText();
+    if (!glossarySearchCount.includes('found')) throw new Error('Glossary search did not report matching terms');
+    await glossarySearch.fill('zz-no-glossary-match-zz');
+    await page.waitForFunction(() => document.querySelectorAll('#nsSubjectLibrary .ns-glossary-term:not([hidden])').length === 0);
+    if ((await page.locator('#nsSubjectLibrary [data-subject-open]').count()) < 1) throw new Error('Glossary filtering must not hide subject navigation');
+    await glossarySearch.fill('');
+    const glossaryAudit = await page.locator('#nsSubjectLibrary [data-subject-glossary]').count();
+    if (glossaryAudit !== subjectLibraryAudit.cards) throw new Error('Every subject folder should expose a glossary section');
+    const firstGlossary = page.locator('#nsSubjectLibrary [data-subject-glossary]').first();
+    await firstGlossary.locator('summary').click();
+    const glossaryTerms = await firstGlossary.locator('.ns-glossary-term').count();
+    if (!glossaryTerms && !(await firstGlossary.innerText()).includes('not yet mapped')) throw new Error('Glossary should show reviewed terms or an honest mapping gap');
+    const revisionButton = page.locator('#nsSubjectLibrary [data-subject-test]').first();
+    if (await revisionButton.isDisabled()) throw new Error('Revision test should be available when mapped recall prompts exist');
+    await revisionButton.click();
+    await page.waitForFunction(() => !document.getElementById('nsRevisionTest')?.hidden && document.getElementById('nsRevisionTest')?.textContent.includes('revision'));
+    const revisionAudit = await page.locator('#nsRevisionTest').innerText();
+    if (!revisionAudit.includes('SELF-CHECK') && !revisionAudit.includes('SUBJECT REVISION TEST')) throw new Error('Revision test did not render its mapped questions');
+    await page.locator('#nsRevisionTest [data-revision-close]').click();
+    await page.locator('#nsSubjectLibrary [data-subject-open]').first().click();
+    await page.waitForFunction(() => document.querySelector('#nsFilters [aria-pressed="true"]')?.textContent !== 'All');
+    const subjectNavigationAudit = await page.evaluate(() => ({
+      selectedFilter: document.querySelector('#nsFilters [aria-pressed="true"]')?.textContent || '',
+      openedLesson: Boolean(document.querySelector('#nsChapterGrid [data-open]')),
+      expandedLesson: Boolean(document.querySelector('#nsChapterGrid .ns-chapter-body'))
+    }));
+    if (!subjectNavigationAudit.selectedFilter || !subjectNavigationAudit.openedLesson ||
+        !subjectNavigationAudit.expandedLesson) {
+      throw new Error('Subject folder did not open its next lesson: ' + JSON.stringify(subjectNavigationAudit));
+    }
+  
+    // Subject lesson should expose published practice-bank MCQs and answer explanations.
+    await page.selectOption('#globalExamSelector', 'UPSC CSE');
+    await page.waitForFunction(() => document.getElementById('nsSubjectLibraryExam')?.textContent.includes('UPSC CSE'), null, { timeout: 15000 });
+    await page.locator('#nsSubjectLibrary [data-subject-open]').first().click();
+    await page.waitForFunction(() => document.querySelector('#nsChapterGrid .ns-chapter-practice'), null, { timeout: 15000 });
+    const practicePanel = await page.locator('#nsChapterGrid .ns-chapter-practice').innerText();
+    if (!practicePanel.includes('Topic practice')) throw new Error('Topic practice panel is missing');
+    const practiceChoices = page.locator('#nsChapterGrid [data-practice-choice]');
+    if (await practiceChoices.count()) {
+      await practiceChoices.first().click();
+      await page.locator('#nsChapterGrid [data-practice-check]').click();
+      if (!(await page.locator('#nsChapterGrid .ns-practice-feedback').count())) throw new Error('Practice answer feedback did not appear');
+    }
+  
+  } else {
+    console.log('Protected Notes interactions skipped in guest mode; sign-in gate verified.');
   }
 
-  // Subject lesson should expose published practice-bank MCQs and answer explanations.
-  await page.selectOption('#globalExamSelector', 'UPSC CSE');
-  await page.waitForFunction(() => document.getElementById('nsSubjectLibraryExam')?.textContent.includes('UPSC CSE'), null, { timeout: 15000 });
-  await page.locator('#nsSubjectLibrary [data-subject-open]').first().click();
-  await page.waitForFunction(() => document.querySelector('#nsChapterGrid .ns-chapter-practice'), null, { timeout: 15000 });
-  const practicePanel = await page.locator('#nsChapterGrid .ns-chapter-practice').innerText();
-  if (!practicePanel.includes('Topic practice')) throw new Error('Topic practice panel is missing');
-  const practiceChoices = page.locator('#nsChapterGrid [data-practice-choice]');
-  if (await practiceChoices.count()) {
-    await practiceChoices.first().click();
-    await page.locator('#nsChapterGrid [data-practice-check]').click();
-    if (!(await page.locator('#nsChapterGrid .ns-practice-feedback').count())) throw new Error('Practice answer feedback did not appear');
-  }
   // Check account recovery, personal reminder controls and the learner note
   // workspace are present in the public app shell. Sending a reset email or
   // requesting browser notification permission requires a real user action,
