@@ -3,6 +3,40 @@
   "policy": "Only exact official UPSC PDF URLs with matching exam year, stage, subject, and paper metadata belong here. This small list is not a complete PYQ bank.",
   "documents": [
     {
+      "id": "cse-mains-2025-botany-paper-ii",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Botany",
+      "paper": "Paper II",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Botany Paper II",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-1-1.pdf",
+      "source": "UPSC official previous question-paper PDF",
+      "verification": {
+        "verified_at": "2026-12-28",
+        "method": "Opened official UPSC PDF; confirmed 2025 CSE Mains, Botany Paper II, code SLPM-B-BTN, English question prompts and marks across the paper."
+      }
+    },
+    {
+      "id": "cse-mains-2025-botany-paper-i",
+      "exam": "Civil Services (Main) Examination",
+      "year": 2025,
+      "stage": "Mains",
+      "subject": "Botany",
+      "paper": "Paper I",
+      "category": "Optional",
+      "status": "verified",
+      "title": "Civil Services (Main) Examination, 2025 — Botany Paper I",
+      "document_url": "https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-1-1.pdf",
+      "source": "UPSC official previous question-paper PDF",
+      "verification": {
+        "verified_at": "2026-12-28",
+        "method": "Opened official UPSC PDF; confirmed 2025 CSE Mains, Botany Paper I, code SLPM-P-BTN, English question prompts and marks across the paper."
+      }
+    },
+    {
       "id": "cse-mains-2024-anthropology-paper-ii",
       "exam": "Civil Services (Main) Examination",
       "year": 2024,
