@@ -81,7 +81,7 @@
     try {
       const db = context.supabase;
       const [profilesResult, dataResult, progressResult, testsResult, attemptsResult, lessonsResult, mentorResult, coursesResult] = await Promise.all([
-        db.from("profiles").select("id,display_name,role,target_exam,created_at").order("display_name"),
+        db.from("profiles").select("id,display_name,role,created_at").order("display_name"),
         db.from("user_data").select("user_id,payload,updated_at").order("updated_at", { ascending: false }),
         db.from("progress").select("user_id,summary,updated_at"),
         db.from("test_results").select("user_id,exam,test_name,score,max_score,correct_count,wrong_count,skipped_count,created_at").order("created_at", { ascending: false }).limit(500),
@@ -129,6 +129,8 @@
         const progressRecord = progressByUser.get(profile.id);
         const progressSummary = progressRecord && progressRecord.summary && typeof progressRecord.summary === "object" ? progressRecord.summary : {};
         const optional = payload.optionalPrep || {};
+        const examPreference = payload.examPreference && typeof payload.examPreference === "object" ? payload.examPreference : {};
+        const selectedExam = profile.target_exam || payload.targetExam || payload.target_exam || examPreference.exam || payload.exam || "Exam not set";
         const tests = testsByUser.get(profile.id) || [];
         const attempts = attemptsByUser.get(profile.id) || [];
         const lessons = lessonsByUser.get(profile.id) || [];
@@ -144,7 +146,7 @@
           ? readableValue(workspace, 'workspace')
           : '<p class="muted">No cloud workspace records have been saved for this account yet.</p>';
         const lastSaved = [record && record.updated_at, tests[0] && tests[0].created_at, attempts[0] && attempts[0].attempted_at, lessons[0] && lessons[0].updated_at, mentor && mentor.updated_at].filter(Boolean).sort().reverse()[0];
-        return '<tr data-role="' + esc(profile.role || "learner") + '"><td><b>' + esc(profile.display_name || "Learner") + '</b><br><small>' + esc(profile.target_exam || "UPSC CSE") + '</small></td>' +
+        return '<tr data-role="' + esc(profile.role || "learner") + '"><td><b>' + esc(profile.display_name || "Learner") + '</b><br><small>' + esc(selectedExam) + '</small></td>' +
           '<td>' + esc(profile.role || "learner") + '</td>' +
           '<td>' + esc(optional.subject || "Not selected") + '</td>' +
           '<td>' + esc([optional.language, optional.level].filter(Boolean).join(" · ") || "—") + '</td>' +
