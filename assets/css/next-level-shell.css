@@ -51,6 +51,7 @@ th{font-size:.76rem;letter-spacing:.045em;text-transform:uppercase;color:var(--m
 .pill{padding:.22rem .68rem;border-radius:8px;letter-spacing:.015em}
 :focus-visible{outline:3px solid #5275e8;outline-offset:3px}
 @media(max-width:960px){
+  :root{--header-h:64px}
   .topbar{height:64px;padding-inline:.8rem}
   .main-wrap{padding:1rem}
   .dash-hero{border-radius:18px}
