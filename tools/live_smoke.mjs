@@ -345,7 +345,8 @@ try {
         filterCounts[exam] = {
           count,
           buildEnabled: !build.disabled,
-          max25Disabled: Boolean(document.getElementById('dtCount')?.querySelector('option[value="25"]')?.disabled)
+          availableCounts: [...(document.getElementById('dtCount')?.options || [])].filter(option => !option.disabled).map(option => Number(option.value)),
+          maxSelectableCount: Math.max(0, ...[...(document.getElementById('dtCount')?.options || [])].filter(option => !option.disabled).map(option => Number(option.value)))
         };
       });
       select.value = '';
@@ -362,8 +363,8 @@ try {
         !otherExamQuestionAudit.filterCounts[exam] ||
         otherExamQuestionAudit.filterCounts[exam].count < 20 ||
         !otherExamQuestionAudit.filterCounts[exam].buildEnabled ||
-        (otherExamQuestionAudit.filterCounts[exam].count < 25 &&
-          !otherExamQuestionAudit.filterCounts[exam].max25Disabled)) ||
+        otherExamQuestionAudit.filterCounts[exam].maxSelectableCount >
+          otherExamQuestionAudit.filterCounts[exam].count) ||
       !otherExamQuestionAudit.disclosurePresent) {
     throw new Error('Other-exam Daily Test question-bank filters are incomplete: ' + JSON.stringify(otherExamQuestionAudit));
   }
