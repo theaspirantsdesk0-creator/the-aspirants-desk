@@ -97,3 +97,32 @@ th{font-size:.76rem;letter-spacing:.045em;text-transform:uppercase;color:var(--m
  .view-sec.active>*,.dash-hero:before,.dash-hero:after,.progress-bar,.progress-fill,[role=progressbar]>*{animation:none!important}
  .card,.nav-link,.btn{transition:none!important}
 }
+
+
+/* Navigation hierarchy: compact, accessible folders instead of a long link wall. */
+.sidebar{scrollbar-width:thin;scrollbar-color:rgba(226,232,240,.28) transparent}
+.nav-folder{margin:.65rem 0 .2rem;padding:0 .12rem}
+.nav-folder>summary{display:flex;align-items:center;justify-content:space-between;gap:.65rem;min-height:38px;padding:.5rem .68rem;border:1px solid rgba(226,232,240,.1);border-radius:10px;color:#cbd5e1;cursor:pointer;list-style:none;font:750 .72rem "Plus Jakarta Sans",sans-serif;letter-spacing:.055em;text-transform:uppercase;transition:background .18s,border-color .18s,color .18s}
+.nav-folder>summary::-webkit-details-marker{display:none}
+.nav-folder>summary:after{content:"+";flex:0 0 auto;color:#f2c94c;font-size:1rem;font-weight:700;line-height:1}
+.nav-folder[open]>summary:after{content:"−"}
+.nav-folder>summary:hover,.nav-folder>summary:focus-visible{background:rgba(255,255,255,.075);border-color:rgba(242,201,76,.4);color:#fff}
+.nav-folder[open]>summary{margin-bottom:.32rem;background:rgba(255,255,255,.045);border-color:rgba(242,201,76,.22);color:#f4d46f}
+.nav-folder>.nav-link{margin:.12rem 0}
+.nav-folder>.nav-link:first-of-type{margin-top:.15rem}
+.nav-folder>.nav-link:last-child{margin-bottom:.35rem}
+.nav-folder[hidden]{display:none!important}
+.nav-folder .nav-link[hidden]{display:none!important}
+.sidebar .brand-box{position:sticky;top:-1rem;z-index:2;background:linear-gradient(180deg,#07142e 0%,#0d2044 100%);padding-top:.8rem}
+.nav-link:focus-visible{outline:2px solid #f2c94c;outline-offset:2px}
+@media(max-width:960px){
+ .sidebar{width:min(88vw,320px);padding:calc(1rem + env(safe-area-inset-top)) .8rem calc(1rem + env(safe-area-inset-bottom))}
+ .nav-folder>summary{min-height:42px;font-size:.7rem}
+ .nav-folder>.nav-link{min-height:44px}
+ .topbar{padding-left:max(.75rem,env(safe-area-inset-left));padding-right:max(.75rem,env(safe-area-inset-right))}
+}
+@media(max-width:420px){
+ .exam-select{max-width:128px;overflow:hidden;text-overflow:ellipsis}
+ .user-pill{max-width:92px;overflow:hidden}
+ .breadcrumb{max-width:34vw}
+}
