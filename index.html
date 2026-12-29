@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' https://gcdn.picsart.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Aspirant’s Desk | UPSC, TNPSC, SSC & Govt Exam Ecosystem</title>
@@ -704,6 +704,22 @@ body {
 <link rel="stylesheet" href="assets/css/weekly-planner.css">
 <link rel="stylesheet" href="assets/css/exam-experience.css">
 <link rel="stylesheet" href="assets/css/reader-first-theme.css">
+
+<style id="opening-story-styles">
+#tadOpeningStory{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:#171b1b;color:#f7f3e9;opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease}
+#tadOpeningStory.tad-story-exit{opacity:0;visibility:hidden;pointer-events:none}
+#tadOpeningStory .tad-story-frame{position:relative;width:100%;height:100%;overflow:hidden;background:#171b1b}
+#tadOpeningStory video{display:block;width:100%;height:100%;object-fit:cover}
+#tadOpeningStory .tad-story-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,15,18,.25),transparent 35%,rgba(10,15,18,.55));pointer-events:none}
+#tadOpeningStory .tad-story-brand{position:absolute;left:clamp(18px,4vw,56px);top:clamp(18px,4vh,42px);font:600 13px/1.3 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;opacity:.9}
+#tadOpeningStory .tad-story-actions{position:absolute;right:clamp(16px,4vw,48px);top:clamp(16px,3vh,32px);display:flex;gap:10px;align-items:center}
+#tadOpeningStory .tad-story-actions button{border:1px solid rgba(255,255,255,.58);border-radius:999px;background:rgba(18,25,25,.5);backdrop-filter:blur(12px);color:#fff;padding:10px 16px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+#tadOpeningStory .tad-story-actions button:focus-visible{outline:3px solid #eab308;outline-offset:3px}
+#tadOpeningStory .tad-story-enter{position:absolute;left:50%;bottom:clamp(22px,6vh,64px);transform:translateX(-50%);border:1px solid rgba(255,255,255,.75);border-radius:999px;background:#eab308;color:#171717;padding:14px 24px;font:700 14px 'Plus Jakarta Sans',sans-serif;box-shadow:0 8px 28px rgba(0,0,0,.25);cursor:pointer;white-space:nowrap}
+#tadOpeningStory .tad-story-enter:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:600px){#tadOpeningStory video{object-fit:contain;background:#171b1b}#tadOpeningStory .tad-story-brand{font-size:11px}#tadOpeningStory .tad-story-actions button{padding:9px 12px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){#tadOpeningStory{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#mainContent">Skip to main content</a>
@@ -5349,5 +5365,43 @@ document.querySelectorAll(".sidebar .nav-link").forEach(function (a) {
 <script src="assets/js/syllabus-tracker.js" defer></script>
 <script src="assets/js/weekly-planner.js" defer></script>
 <script src="assets/js/exam-experience.js" defer></script>
+
+<script id="tad-opening-story">
+(function(){
+  var key="tad_opening_story_seen_v1";
+  try{if(sessionStorage.getItem(key)==="1")return;}catch(_){}
+  function mount(){
+    if(document.getElementById("tadOpeningStory"))return;
+    var overlay=document.createElement("section");
+    overlay.id="tadOpeningStory";
+    overlay.setAttribute("role","dialog");
+    overlay.setAttribute("aria-modal","true");
+    overlay.setAttribute("aria-label","The Journey Begins — opening story");
+    overlay.innerHTML='<div class="tad-story-frame"><video id="tadOpeningStoryVideo" autoplay muted playsinline preload="auto" aria-label="A short ink-wash motivational story"><source src="https://gcdn.picsart.com/media-engine/96056538-cc3b-4e45-a6c2-86d9c3443211.mp4" type="video/mp4"></video><div class="tad-story-shade" aria-hidden="true"></div><div class="tad-story-brand">The Aspirant’s Desk</div><div class="tad-story-actions"><button type="button" id="tadStorySound" aria-pressed="false">Turn sound on</button><button type="button" id="tadStorySkipTop">Skip intro</button></div><button type="button" class="tad-story-enter" id="tadStoryEnter">Enter The Aspirant’s Desk</button></div>';
+    document.body.appendChild(overlay);
+    var video=overlay.querySelector("video");
+    function close(){
+      try{sessionStorage.setItem(key,"1");}catch(_){}
+      video.pause();
+      overlay.classList.add("tad-story-exit");
+      window.setTimeout(function(){overlay.remove();},600);
+    }
+    overlay.querySelector("#tadStoryEnter").addEventListener("click",close);
+    overlay.querySelector("#tadStorySkipTop").addEventListener("click",close);
+    overlay.querySelector("#tadStorySound").addEventListener("click",function(){
+      video.muted=!video.muted;
+      this.textContent=video.muted?"Turn sound on":"Mute sound";
+      this.setAttribute("aria-pressed",String(!video.muted));
+      if(!video.paused)video.play().catch(function(){});
+    });
+    video.addEventListener("ended",close);
+    video.addEventListener("error",function(){overlay.querySelector("#tadStoryEnter").textContent="Enter The Aspirant’s Desk";});
+    document.addEventListener("keydown",function escapeStory(e){if(e.key==="Escape"&&document.getElementById("tadOpeningStory")){close();document.removeEventListener("keydown",escapeStory);}});
+    var play=video.play();if(play&&typeof play.catch==="function")play.catch(function(){});
+    overlay.querySelector("#tadStoryEnter").focus({preventScroll:true});
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount,{once:true});else mount();
+})();
+</script>
 </body>
 </html>
