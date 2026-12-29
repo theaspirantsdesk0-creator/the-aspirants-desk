@@ -1017,7 +1017,10 @@ try {
   // Allow the desktop sidebar's responsive transform to settle after the mobile-layout check.
   await page.waitForTimeout(350);
   const anbuuNav = page.locator('#sidebar a.nav-link[data-nav="anbuu"]');
-  const anbuuFolder = page.locator('#sidebar .nav-folder').filter({ has: anbuuNav });
+  // The `has` locator must be relative to each folder, not repeat #sidebar.
+  const anbuuFolder = page.locator('#sidebar .nav-folder').filter({
+    has: page.locator('a.nav-link[data-nav="anbuu"]')
+  });
   if (await anbuuNav.count() !== 1 || await anbuuFolder.count() !== 1) {
     throw new Error('Anbuu main-navigation tab or its AI Learning Companion folder is missing');
   }
