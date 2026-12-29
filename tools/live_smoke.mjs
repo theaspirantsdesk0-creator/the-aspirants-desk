@@ -67,6 +67,14 @@ try {
         curriculumRegistry: typeof window.TAD_REGISTER_EXAM_CURRICULUM,
         curriculumCount: Object.keys(window.TAD?.EXAM_CURRICULA || {}).length,
         loadedCurricula: Object.keys(window.TAD?.EXAM_CURRICULA || {}),
+        studyDeckExpanded: [...document.querySelectorAll('#sidebar details.nav-folder')].some(folder =>
+          /study deck/i.test(folder.querySelector('summary')?.textContent || '') && folder.open && !folder.hidden),
+        notesNavigationVisible: (() => {
+          const link = document.querySelector('#sidebar a.nav-link[data-nav="notes"]');
+          if (!link || link.hidden || link.closest('[hidden]')) return false;
+          const style = getComputedStyle(link);
+          return style.display !== 'none' && style.visibility !== 'hidden' && link.getClientRects().length > 0;
+        })(),
         pyqInventoryCount: await fetch('data/pyq/documents.json', { cache: 'no-store' })
           .then(result => result.ok ? result.json() : null)
           .then(data => Array.isArray(data?.documents) ? data.documents.length : -1)
@@ -76,6 +84,7 @@ try {
       if (lastDomAudit.mentor === 1 && lastDomAudit.practiceBank === 1 && lastDomAudit.anbuuAnchor === 1 &&
           lastDomAudit.examWorkspaceController && lastDomAudit.readerTheme && lastDomAudit.examUpdatesRenderer &&
           lastDomAudit.curriculumRegistry === 'function' && lastDomAudit.curriculumCount >= 6 &&
+          lastDomAudit.studyDeckExpanded && lastDomAudit.notesNavigationVisible &&
           lastDomAudit.pyqInventoryCount === 2575 && curriculumResponses.length >= 7) {
         publishedVersionReady = true;
         break;
