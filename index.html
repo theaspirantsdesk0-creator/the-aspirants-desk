@@ -642,6 +642,47 @@ input[type="checkbox"]:checked::before, input[type="radio"]:checked::before { tr
 @media(prefers-reduced-motion:reduce){.verified-doc-card,.verified-doc-link{transition:none}.verified-doc-card:hover{transform:none}}
 
 
+
+/* Reading comfort and keyboard accessibility */
+body {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.nbody,
+#libDeep .lib-body {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.nbody p,
+.nbody li,
+#libDeep .lib-body p,
+#libDeep .lib-body li {
+  line-height: 1.7;
+}
+.nbody a,
+#libDeep .lib-body a {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+:where(a, button, input, select, textarea, summary, [role="button"]):focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  body { font-size: 1rem; line-height: 1.65; }
+  .nbody { padding: 1rem; }
+  .nbody p, .nbody li { line-height: 1.75; }
+  button, input, select, textarea, [role="button"] { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 </style>
   <link rel="stylesheet" href="assets/css/ai-desk.css">
   <link rel="stylesheet" href="assets/css/courses.css">
