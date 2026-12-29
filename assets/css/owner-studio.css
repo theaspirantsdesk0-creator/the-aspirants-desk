@@ -1,0 +1,59 @@
+/* Owner Studio — intentionally distinct from the learner-facing product. */
+#admin{max-width:1520px;margin:0 auto;padding-bottom:3rem}
+#admin>.card:first-child{
+ position:relative;isolation:isolate;overflow:hidden;
+ padding:clamp(1.3rem,3vw,2.5rem);margin-bottom:1.35rem!important;
+ border:1px solid rgba(242,201,76,.34);border-top:0;border-radius:24px;
+ color:#f6f8ff;background:linear-gradient(118deg,#07142e 0%,#102650 58%,#1c3c72 100%);
+ box-shadow:0 20px 48px rgba(8,21,47,.17)
+}
+#admin>.card:first-child:after{content:"";position:absolute;z-index:-1;right:-80px;top:-150px;width:390px;height:390px;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 75px rgba(255,255,255,.02)}
+#admin>.card:first-child>.pill{display:inline-flex;background:rgba(242,201,76,.15);border:1px solid rgba(242,201,76,.55);color:#f7d977;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+#admin>.card:first-child>h2{font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.06;letter-spacing:-.04em;color:#fff;max-width:18ch;margin:.9rem 0}
+#admin>.card:first-child>p{max-width:68ch;color:#d1dced!important;line-height:1.75}
+#admin>.card:first-child>.grid-2{position:relative;z-index:1;gap:1rem;margin-top:1.7rem!important}
+#admin>.card:first-child>.grid-2>.card{
+ min-width:0;padding:clamp(1rem,2vw,1.45rem);border:1px solid #e1e7f1;border-radius:17px;
+ color:#14203a;background:rgba(255,255,255,.98);box-shadow:0 12px 28px rgba(0,0,0,.12)
+}
+#admin>.card:first-child>.grid-2>.card h3{font-size:1.12rem;letter-spacing:-.02em;color:#0b1b3c}
+#admin>.card:first-child>.grid-2>.card .btn.primary{background:#f2c94c;color:#211900;border-color:#e5b82e}
+#admin>.mentor-admin-card,#admin>.card:not(:first-child){
+ padding:clamp(1.1rem,2vw,1.7rem);margin-bottom:1.2rem;
+ border:1px solid #dce4f1;border-radius:19px;background:#fff;
+ box-shadow:0 10px 28px rgba(13,31,67,.055)
+}
+#admin>.mentor-admin-card{border-top:4px solid #3456d1}
+#admin>.mentor-admin-card>.mentor-section-head h3{font-size:1.45rem;letter-spacing:-.03em}
+#admin>.mentor-admin-card .grid-2{gap:1rem}
+#admin>.mentor-admin-card .grid-2>.card{border:1px solid #e1e7f0;border-radius:15px;background:#f9fbff;box-shadow:none;padding:1.15rem}
+#admin>.card:not(:first-child) h3{font-size:1.35rem;letter-spacing:-.03em}
+#admin .form-grid{gap:.9rem}
+#admin label{font-size:.8rem;color:#34425d;font-weight:750}
+#admin input:not([type=checkbox]),#admin select,#admin textarea{border:1px solid #d5deec;background:#f8faff;color:#14203a;border-radius:10px;min-height:44px}
+#admin input:focus-visible,#admin select:focus-visible,#admin textarea:focus-visible{outline:3px solid rgba(52,86,209,.25);border-color:#3456d1}
+#admin .btn{min-height:43px;border-radius:10px}
+#admin .btn.primary{background:#f2c94c;color:#211900;border-color:#e5b82e}
+#admin .table-wrap{border:1px solid #dce4f1;border-radius:14px}
+#admin table{min-width:650px}
+#admin th{background:#f1f5fc;color:#4c5d7a;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+#admin th,#admin td{padding:.85rem .95rem;border-bottom:1px solid #e7ecf4}
+#admin tbody tr:hover{background:#f5f8fe}
+#admin .owner-directory-controls{background:#f4f7fd;border:1px solid #dce4f1;border-radius:14px}
+#admin #ownerLearnerWorkspace{margin-top:1.2rem!important;border:1px solid #dce4f1;border-top:4px solid #f2c94c;border-radius:19px;background:#fff;box-shadow:0 10px 28px rgba(13,31,67,.055);padding:clamp(1rem,2vw,1.6rem)}
+#admin #ownerLearnerWorkspace>div:first-child{padding-bottom:.9rem;border-bottom:1px solid #e7ecf4}
+#admin #ownerLearnerWorkspace h3{font-size:1.35rem;letter-spacing:-.03em;color:#10234a}
+#admin .owner-workspace-details summary{cursor:pointer;color:#2349bd;font-weight:750}
+#admin .owner-workspace-content{margin-top:.8rem;padding:1rem;background:#f6f8fc;border:1px solid #e2e8f1;border-radius:12px;max-height:460px;overflow:auto}
+#admin .owner-workspace-fields{display:grid;gap:.55rem}
+#admin .owner-workspace-fields>div{display:grid;grid-template-columns:minmax(120px,.7fr) minmax(0,1.5fr);gap:.8rem;padding:.55rem;border-bottom:1px solid #e3e9f2}
+#admin .owner-workspace-fields dt{font-weight:750;color:#34425d}
+#admin .owner-workspace-fields dd{margin:0;overflow-wrap:anywhere}
+#admin .owner-workspace-list{padding-left:1.3rem}
+@media(max-width:760px){
+ #admin>.card:first-child{border-radius:18px}
+ #admin>.card:first-child>.grid-2{grid-template-columns:minmax(0,1fr)}
+ #admin>.mentor-admin-card .grid-2{grid-template-columns:minmax(0,1fr)}
+ #admin .owner-workspace-fields>div{grid-template-columns:1fr;gap:.15rem}
+}
+@media(prefers-reduced-motion:reduce){#admin *{transition:none!important;animation:none!important}}

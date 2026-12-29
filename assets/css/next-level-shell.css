@@ -1,0 +1,71 @@
+/* The Aspirant's Desk — refreshed public learning interface.
+   Deliberately separate from owner administration styling. */
+:root{
+  --header-h:68px;
+  --bg:#f3f5fb;--surface:#fff;--surface-alt:#f7f9fd;--ink:#101a33;--muted:#53617b;
+  --line:#e0e6f0;--navy:#08152f;--navy-2:#10234a;--accent:#3456d1;--gold:#f2c94c;
+  --gold-ink:#211900;--radius:16px;--shadow:0 8px 26px rgba(20,35,70,.055);
+  --shadow-lg:0 20px 48px rgba(9,24,55,.14);
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 1rem)}
+body{font-size:16px;line-height:1.65;background:radial-gradient(ellipse at 90% 0%,rgba(52,86,209,.055),transparent 34%),var(--bg)}
+.sidebar{padding:1.15rem .9rem;background:linear-gradient(180deg,#07142e 0%,#0d2044 100%);border-right:1px solid rgba(242,201,76,.22);box-shadow:8px 0 30px rgba(8,21,47,.08)}
+.brand-box{padding:.55rem .55rem 1.1rem;gap:.85rem}
+.brand-badge{width:44px;height:44px;border-radius:13px;box-shadow:0 6px 16px rgba(242,201,76,.2)}
+.brand-box b{font-size:1.06rem;letter-spacing:-.02em}
+.brand-box small{font-size:.67rem;letter-spacing:.1em}
+.nav-grp{margin:1.25rem .65rem .5rem;font-size:.65rem;color:#f4d46f}
+.nav-link{position:relative;min-height:42px;padding:.62rem .8rem;border:1px solid transparent;border-radius:11px;color:#d3dced;font-size:.88rem;transition:background .18s,border-color .18s,transform .18s}
+.nav-link:hover{background:rgba(255,255,255,.085);border-color:rgba(255,255,255,.1);transform:translateX(2px)}
+.nav-link.active{background:linear-gradient(100deg,#f5d66f,#f2c94c);color:#201900;box-shadow:0 5px 14px rgba(242,201,76,.17)}
+.side-footer{padding-top:1rem}
+.side-btn{min-height:40px;border-radius:10px}
+.topbar{height:68px;background:rgba(255,255,255,.88);border-bottom:1px solid rgba(214,222,236,.9);box-shadow:0 5px 20px rgba(15,30,65,.035);padding-inline:clamp(1rem,2.3vw,2rem)}
+.breadcrumb{font-size:1.08rem;letter-spacing:-.02em}
+.exam-select{min-height:40px;padding:.45rem .95rem;border:1px solid #d9c16a;background:#fffdf5}
+.user-pill{min-height:38px;border-radius:12px}
+.main-wrap{max-width:1360px;padding:clamp(1rem,2.3vw,2rem)}
+.view-sec.active{animation:desk-enter .24s ease both}
+@keyframes desk-enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.card{padding:clamp(1rem,2vw,1.5rem);border-radius:18px;border-color:var(--line);box-shadow:var(--shadow);transition:box-shadow .18s,border-color .18s}
+.card:hover{border-color:#cbd5e8;box-shadow:0 12px 30px rgba(20,35,70,.075)}
+.card.gold-top{border-top:3px solid var(--gold)}
+.grid-2,.grid-3,.grid-4{gap:clamp(.8rem,1.5vw,1.2rem)}
+.dash-hero{position:relative;overflow:hidden;border:1px solid rgba(242,201,76,.45);border-radius:24px;padding:clamp(1.4rem,3vw,2.6rem);background:linear-gradient(115deg,#07142e 0%,#102957 58%,#244c91 100%);box-shadow:var(--shadow-lg)}
+.dash-hero:after{content:"";position:absolute;right:-70px;top:-115px;width:330px;height:330px;border:1px solid rgba(255,255,255,.13);border-radius:50%;box-shadow:0 0 0 28px rgba(255,255,255,.025),0 0 0 58px rgba(255,255,255,.02);pointer-events:none}
+.dash-hero>*{position:relative;z-index:1}
+.dash-hero h1{max-width:19ch;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.045em;line-height:1.08}
+.dash-hero p{font-size:1rem;line-height:1.75;max-width:58ch}
+.dash-hero .eyebrow{border-radius:8px;letter-spacing:.09em}
+.btn{min-height:42px;padding:.62rem 1rem;border-radius:11px;transition:transform .16s,box-shadow .16s,border-color .16s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 16px rgba(15,30,65,.1)}
+.btn.primary{box-shadow:0 5px 12px rgba(242,201,76,.2)}
+input,select,textarea{min-height:43px;border-radius:11px;padding:.65rem .8rem}
+textarea{line-height:1.65}
+label{font-size:.82rem;letter-spacing:.005em}
+.kpi-val{font-size:clamp(1.8rem,3vw,2.25rem);letter-spacing:-.04em}
+.table-wrap{border-radius:14px}
+th,td{padding:.78rem .9rem}
+th{font-size:.76rem;letter-spacing:.045em;text-transform:uppercase;color:var(--muted)}
+.item-list li{border-radius:12px;padding:.85rem 1rem}
+.pill{padding:.22rem .68rem;border-radius:8px;letter-spacing:.015em}
+:focus-visible{outline:3px solid #5275e8;outline-offset:3px}
+@media(max-width:960px){
+  :root{--header-h:64px}
+  .topbar{height:64px;padding-inline:.8rem}
+  .main-wrap{padding:1rem}
+  .dash-hero{border-radius:18px}
+}
+@media(max-width:600px){
+  .top-right{gap:.35rem}
+  .exam-select{max-width:145px;min-height:38px;font-size:.76rem}
+  .user-pill{padding:.3rem .5rem;font-size:.72rem}
+  .breadcrumb{font-size:.95rem}
+  .main-wrap{padding:.8rem}
+  .card{border-radius:15px}
+  .dash-hero h1{font-size:1.9rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
