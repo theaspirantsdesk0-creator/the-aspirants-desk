@@ -1002,18 +1002,56 @@ try {
   await page.waitForTimeout(350);
   const anbuuNav = page.locator('#sidebar a.nav-link[data-nav="anbuu"]');
   const anbuuFolder = page.locator('#sidebar .nav-folder').filter({ has: anbuuNav });
-  if (await anbuuFolder.count() === 1 && !(await anbuuFolder.evaluate(el => el.open))) {
-    await anbuuFolder.locator(':scope > summary').click();
+  if (await anbuuNav.count() !== 1 || await anbuuFolder.count() !== 1) {
+    throw new Error('Anbuu main-navigation tab or its AI Learning Companion folder is missing');
   }
-  if (await anbuuNav.count() !== 1) {
-    throw new Error('Anbuu main-navigation tab is missing from the sidebar');
-  }
-  await anbuuNav.scrollIntoViewIfNeeded();
+  // Set the native details state directly so the check is deterministic even
+  // after responsive sidebar scrolling and route changes.
+  await anbuuFolder.evaluate(el => { el.open = true; });
+  await anbuuNav.evaluate(el => el.scrollIntoView({ block: 'nearest', inline: 'nearest' }));
+  await page.waitForFunction(() => {
+    const link = document.querySelector('#sidebar a.nav-link[data-nav="anbuu"]');
+    const sidebar = document.querySelector('#sidebar');
+    const folder = link?.closest('details.nav-folder');
+    if (!link || !sidebar || !folder?.open || link.hidden) return false;
+    const rect = link.getBoundingClientRect();
+    const side = sidebar.getBoundingClientRect();
+    const style = getComputedStyle(link);
+    const sideStyle = getComputedStyle(sidebar);
+    return style.display !== 'none' && style.visibility !== 'hidden' &&
+      sideStyle.display !== 'none' && sideStyle.visibility !== 'hidden' &&
+      rect.width > 0 && rect.height > 0 &&
+      rect.bottom > side.top && rect.top < side.bottom &&
+      rect.right > side.left && rect.left < side.right;
+  }, null, { timeout: 8000 });
   const anbuuNavState = await anbuuNav.evaluate(el => {
     const sidebar = document.querySelector('#sidebar');
+    const folder = el.closest('details.nav-folder');
     const rect = el.getBoundingClientRect();
+    const side = sidebar?.getBoundingClientRect();
     const style = getComputedStyle(el);
     const sidebarStyle = sidebar ? getComputedStyle(sidebar) : null;
+    let ancestor = el.parentElement;
+    const ancestors = [];
+    let ancestorsVisible = true;
+    while (ancestor && ancestor !== sidebar) {
+      const ancestorStyle = getComputedStyle(ancestor);
+      const state = {
+        tag: ancestor.tagName.toLowerCase(),
+        className: typeof ancestor.className === 'string' ? ancestor.className : '',
+        hidden: Boolean(ancestor.hidden),
+        display: ancestorStyle.display,
+        visibility: ancestorStyle.visibility,
+        detailsOpen: ancestor instanceof HTMLDetailsElement ? ancestor.open : null,
+      };
+      ancestors.push(state);
+      if (state.hidden || state.display === 'none' || state.visibility === 'hidden' ||
+          (ancestor instanceof HTMLDetailsElement && !ancestor.open)) ancestorsVisible = false;
+      ancestor = ancestor.parentElement;
+    }
+    const insideSidebar = Boolean(side && rect.width > 0 && rect.height > 0 &&
+      rect.bottom > side.top && rect.top < side.bottom &&
+      rect.right > side.left && rect.left < side.right);
     return {
       viewportWidth: document.documentElement.clientWidth,
       display: style.display,
@@ -1023,11 +1061,18 @@ try {
       sidebarDisplay: sidebarStyle?.display ?? 'missing',
       sidebarVisibility: sidebarStyle?.visibility ?? 'missing',
       sidebarTransform: sidebarStyle?.transform ?? 'missing',
+      folderOpen: Boolean(folder?.open),
+      linkHidden: Boolean(el.hidden),
+      ancestorsVisible,
+      insideSidebar,
+      rendered: style.display !== 'none' && style.visibility !== 'hidden' &&
+        ancestorsVisible && insideSidebar,
+      ancestors,
       loginGate: Boolean(el.querySelector('.lock-tag')),
       requiresAuth: el.classList.contains('requires-auth'),
     };
   });
-  if (!(await anbuuNav.isVisible()) || !anbuuNavState.requiresAuth || !anbuuNavState.loginGate) {
+  if (!anbuuNavState.rendered || !anbuuNavState.requiresAuth || !anbuuNavState.loginGate) {
     throw new Error('Anbuu main-navigation tab must be visible with a login gate for guest visitors: ' + JSON.stringify(anbuuNavState));
   }
   const anbuuPage = page.locator('#tadAiPanel');
