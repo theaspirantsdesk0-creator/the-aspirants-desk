@@ -880,7 +880,17 @@ try {
     throw new Error('Push reminder device diagnostics controls are missing');
   }
   // The device controls are inside the collapsed dashboard details panel.
-  // Expand it explicitly before testing the learner-facing diagnostics.
+  // A previous guest-only feature check may have opened the expected sign-in
+  // gate. Close that overlay before using public dashboard navigation.
+  const authOverlay = page.locator('#authModal');
+  if (await authOverlay.isVisible()) {
+    const gateText = await page.locator('#authFeedback').innerText().catch(() => '');
+    if (!/sign in|log in|account|authentication/i.test(gateText)) {
+      throw new Error('Unexpected auth overlay before public home navigation: ' + gateText);
+    }
+    await page.locator('#closeAuthModal').click();
+    await authOverlay.waitFor({ state: 'hidden' });
+  }
   await page.locator('.brand-box[data-nav="home"]').click();
   const extraTools = page.locator('#home > details.exam-more-details');
   if (await extraTools.count() === 1 && !(await extraTools.evaluate(el => el.open))) await extraTools.locator(':scope > summary').click();
