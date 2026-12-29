@@ -77,3 +77,32 @@
  #admin>.card:first-child:after,#admin>.card:not(:first-child),#admin>.mentor-admin-card{animation:none!important}
  #admin .btn,#admin .owner-directory-controls,#admin tbody tr{transition:none!important}
 }
+
+
+/* Owner Studio overview dashboard */
+#admin .owner-overview{margin:0 0 1.2rem;padding:1.25rem 1.35rem;background:linear-gradient(135deg,#fff 0%,#f6f8ff 100%);border:1px solid #dbe3f3;box-shadow:0 12px 32px rgba(14,29,65,.07)}
+#admin .owner-overview-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#admin .owner-overview-head h3{margin:.45rem 0 .2rem;color:#101a39;font-size:1.35rem}
+#admin .owner-overview-head p{margin:0}
+#admin .owner-live-mark{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .65rem;border:1px solid #dbe5f6;border-radius:999px;background:#fff;color:#33466f;font-size:.75rem;font-weight:700}
+#admin .owner-live-mark i{width:7px;height:7px;border-radius:50%;background:#16a36a;box-shadow:0 0 0 4px rgba(22,163,106,.12)}
+#admin .owner-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:1.1rem 0}
+#admin .owner-overview-grid article{min-width:0;padding:1rem;border:1px solid #e2e8f3;border-radius:14px;background:rgba(255,255,255,.92);display:flex;flex-direction:column;gap:.28rem}
+#admin .owner-overview-grid article>span{color:#52617e;font-size:.78rem;font-weight:650}
+#admin .owner-overview-grid strong{font:800 1.8rem 'Bricolage Grotesque',sans-serif;letter-spacing:-.04em;color:#13234b}
+#admin .owner-overview-grid small{color:#71809a;font-size:.72rem}
+#admin .owner-activity{display:grid;grid-template-columns:minmax(150px,.7fr) minmax(0,1.6fr);gap:1rem;padding-top:1rem;border-top:1px solid #e5eaf3}
+#admin .owner-activity h4{margin:.1rem 0 .25rem;color:#18264a}
+#admin .owner-activity p{margin:0;font-size:.8rem}
+#admin .owner-activity-list{display:grid;gap:.5rem}
+#admin .owner-activity-list article{display:flex;align-items:center;gap:.65rem;padding:.65rem .75rem;border:1px solid #e8edf5;border-radius:10px;background:#fff}
+#admin .owner-activity-list article>div{display:grid;gap:.12rem;min-width:0}
+#admin .owner-activity-list b{font-size:.82rem;color:#172443;overflow-wrap:anywhere}
+#admin .owner-activity-list small{font-size:.72rem;color:#6b7890;text-transform:capitalize}
+#admin .owner-activity-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#94a3b8}
+#admin .owner-activity-dot.status-published{background:#16a36a}
+#admin .owner-activity-dot.status-pending_review{background:#d69a16}
+#admin .owner-activity-dot.status-draft{background:#64748b}
+@media(max-width:700px){#admin .owner-overview{padding:1rem}#admin .owner-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#admin .owner-activity{grid-template-columns:1fr}}
+@media(max-width:380px){#admin .owner-overview-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#admin .owner-overview-grid article{animation:none!important}}
