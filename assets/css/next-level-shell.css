@@ -1,6 +1,7 @@
 /* The Aspirant's Desk — refreshed public learning interface.
    Deliberately separate from owner administration styling. */
 :root{
+  --header-h:68px;
   --bg:#f3f5fb;--surface:#fff;--surface-alt:#f7f9fd;--ink:#101a33;--muted:#53617b;
   --line:#e0e6f0;--navy:#08152f;--navy-2:#10234a;--accent:#3456d1;--gold:#f2c94c;
   --gold-ink:#211900;--radius:16px;--shadow:0 8px 26px rgba(20,35,70,.055);
