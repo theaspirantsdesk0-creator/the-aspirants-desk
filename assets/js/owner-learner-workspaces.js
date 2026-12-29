@@ -30,9 +30,28 @@
     panel.className = "card";
     panel.id = "ownerLearnerWorkspace";
     panel.style.marginTop = "1rem";
-    panel.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap"><div><span class="pill bad">OWNER ONLY · PRIVATE DATA</span><h3 style="margin:.45rem 0">Learner workspaces</h3><p class="muted">Read-only access to each account’s saved optional subject, study state, test history, paper attempts and Anbuu learning records. Learners and mentors cannot access this owner view.</p></div><button type="button" class="btn" id="ownerLearnerRefresh">Refresh data</button></div><div id="ownerLearnerWorkspaceStatus" class="muted" role="status">Waiting for owner sign-in…</div><div class="table-wrap"><table><thead><tr><th>Account</th><th>Role</th><th>Optional subject</th><th>Language / level</th><th>Test / paper activity</th><th>Last saved</th><th>Private workspace</th></tr></thead><tbody id="ownerLearnerWorkspaceRows"></tbody></table></div>';
+    panel.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap"><div><span class="pill bad">OWNER ONLY · PRIVATE DATA</span><h3 style="margin:.45rem 0">Learner workspaces</h3><p class="muted">Read-only access to each account’s saved optional subject, study state, test history, paper attempts and Anbuu learning records. Learners and mentors cannot access this owner view.</p></div><button type="button" class="btn" id="ownerLearnerRefresh">Refresh data</button></div><div id="ownerLearnerWorkspaceStatus" class="muted" role="status">Waiting for owner sign-in…</div><div class="owner-directory-controls"><label for="ownerLearnerSearch">Search accounts</label><input id="ownerLearnerSearch" type="search" placeholder="Search name, exam, subject or role" autocomplete="off"><label for="ownerLearnerRoleFilter">Role</label><select id="ownerLearnerRoleFilter"><option value="all">All roles</option><option value="learner">Learners</option><option value="mentor">Mentors</option><option value="admin">Admins</option></select><span id="ownerLearnerFilterStatus" class="muted" aria-live="polite">Showing all accounts</span></div><div class="table-wrap"><table><thead><tr><th>Account</th><th>Role</th><th>Optional subject</th><th>Language / level</th><th>Test / paper activity</th><th>Last saved</th><th>Private workspace</th></tr></thead><tbody id="ownerLearnerWorkspaceRows"></tbody></table></div>';
     admin.appendChild(panel);
     document.getElementById("ownerLearnerRefresh").addEventListener("click", load);
+    document.getElementById("ownerLearnerSearch").addEventListener("input", filterRows);
+    document.getElementById("ownerLearnerRoleFilter").addEventListener("change", filterRows);
+  }
+
+  function filterRows() {
+    const panel = document.getElementById("ownerLearnerWorkspace");
+    if (!panel) return;
+    const query = (document.getElementById("ownerLearnerSearch")?.value || "").trim().toLocaleLowerCase();
+    const role = document.getElementById("ownerLearnerRoleFilter")?.value || "all";
+    const rows = Array.from(panel.querySelectorAll("#ownerLearnerWorkspaceRows tr"));
+    let visible = 0;
+    rows.forEach(row => {
+      const matchesText = !query || row.textContent.toLocaleLowerCase().includes(query);
+      const matchesRole = role === "all" || row.dataset.role === role;
+      row.hidden = !(matchesText && matchesRole);
+      if (!row.hidden) visible += 1;
+    });
+    const summary = document.getElementById("ownerLearnerFilterStatus");
+    if (summary) summary.textContent = "Showing " + visible + " of " + rows.length + " account(s)";
   }
 
   async function load() {
@@ -57,7 +76,7 @@
     try {
       const db = context.supabase;
       const [profilesResult, dataResult, progressResult, testsResult, attemptsResult, lessonsResult, mentorResult] = await Promise.all([
-        db.from("profiles").select("id,display_name,role,created_at").order("display_name"),
+        db.from("profiles").select("id,display_name,role,target_exam,created_at").order("display_name"),
         db.from("user_data").select("user_id,payload,updated_at").order("updated_at", { ascending: false }),
         db.from("progress").select("user_id,summary,updated_at"),
         db.from("test_results").select("user_id,exam,test_name,score,max_score,correct_count,wrong_count,skipped_count,created_at").order("created_at", { ascending: false }).limit(500),
@@ -104,7 +123,7 @@
           ? readableValue(workspace, 'workspace')
           : '<p class="muted">No cloud workspace records have been saved for this account yet.</p>';
         const lastSaved = [record && record.updated_at, tests[0] && tests[0].created_at, attempts[0] && attempts[0].attempted_at, lessons[0] && lessons[0].updated_at, mentor && mentor.updated_at].filter(Boolean).sort().reverse()[0];
-        return '<tr><td><b>' + esc(profile.display_name || "Learner") + '</b><br><small>' + esc(profile.target_exam || "UPSC CSE") + '</small></td>' +
+        return '<tr data-role="' + esc(profile.role || "learner") + '"><td><b>' + esc(profile.display_name || "Learner") + '</b><br><small>' + esc(profile.target_exam || "UPSC CSE") + '</small></td>' +
           '<td>' + esc(profile.role || "learner") + '</td>' +
           '<td>' + esc(optional.subject || "Not selected") + '</td>' +
           '<td>' + esc([optional.language, optional.level].filter(Boolean).join(" · ") || "—") + '</td>' +
@@ -112,6 +131,7 @@
           '<td>' + esc(lastSaved ? new Date(lastSaved).toLocaleString() : "Not synced") + '</td>' +
           '<td><details class="owner-workspace-details"><summary>View saved workspace</summary><div class="owner-workspace-content">' + details + '</div></details></td></tr>';
       }).join("") || '<tr><td colspan="7">No learner accounts found.</td></tr>';
+      filterRows();
       status.textContent = profiles.length + " account(s) · owner-only read view · recent activity capped at 500 rows per activity table.";
     } catch (error) {
       status.textContent = "Could not load learner workspaces: " + esc(error && error.message ? error.message : "Unknown error");
