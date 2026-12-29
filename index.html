@@ -5026,7 +5026,15 @@ Only publish after verifying every question, key and source.</p>
     const subject = $("dtSubj").value, exam = $("dtExam").value, difficulty = $("dtDiff").value;
     const matches = BANKQ.filter(x => (!subject || x.t === subject) && (!exam || x.x === exam) && (!difficulty || x.d === difficulty));
     const counts = ["easy","medium","hard"].map(level => level[0].toUpperCase()+level.slice(1)+": "+matches.filter(x => x.d === level).length);
-    $("dtBankSummary").textContent = matches.length+" practice questions match your filters · "+counts.join(" · ")+". These are practice questions, not official previous-year papers.";
+    const countSelect = $("dtCount");
+    [...countSelect.options].forEach(option => {
+      option.disabled = Number(option.value) > matches.length;
+    });
+    if (Number(countSelect.value) > matches.length) {
+      const available = [...countSelect.options].filter(option => !option.disabled);
+      countSelect.value = available.length ? available[available.length - 1].value : "5";
+    }
+    $("dtBankSummary").textContent = matches.length+" practice questions match your filters · "+counts.join(" · ")+". Maximum test size: "+Math.min(matches.length, 25)+". These are practice questions, not official previous-year papers.";
     $("dtBuild").disabled = matches.length === 0;
   };
   ["dtSubj","dtExam","dtDiff"].forEach(id => $(id).addEventListener("change", renderBankSummary));
