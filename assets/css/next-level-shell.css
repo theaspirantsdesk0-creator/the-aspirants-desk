@@ -69,3 +69,31 @@ th{font-size:.76rem;letter-spacing:.045em;text-transform:uppercase;color:var(--m
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* Motion layer — restrained, purposeful feedback; no perpetual motion on content. */
+@keyframes tad-rise-in{from{opacity:0;transform:translate3d(0,12px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes tad-soft-glow{0%,100%{opacity:.45;transform:scale(.96)}50%{opacity:.8;transform:scale(1.04)}}
+@keyframes tad-sheen{0%{transform:translateX(-120%) skewX(-18deg)}100%{transform:translateX(180%) skewX(-18deg)}}
+@keyframes tad-progress-in{from{transform:scaleX(.0)}to{transform:scaleX(1)}}
+.view-sec.active>*{animation:tad-rise-in .42s cubic-bezier(.2,.7,.2,1) both}
+.view-sec.active>*:nth-child(2){animation-delay:.045s}
+.view-sec.active>*:nth-child(3){animation-delay:.09s}
+.view-sec.active>*:nth-child(4){animation-delay:.13s}
+.card{transform:translateZ(0);transition:transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(20,35,70,.095)}
+.nav-link{overflow:hidden}
+.nav-link:before{content:"";position:absolute;left:0;top:20%;bottom:20%;width:3px;border-radius:0 4px 4px 0;background:var(--gold);transform:scaleY(0);transition:transform .2s}
+.nav-link.active:before{transform:scaleY(1)}
+.dash-hero{isolation:isolate}
+.dash-hero:before{content:"";position:absolute;z-index:0;top:0;bottom:0;left:-35%;width:24%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.09),transparent);transform:skewX(-18deg);animation:tad-sheen 8s ease-in-out infinite;pointer-events:none}
+.dash-hero:after{animation:tad-soft-glow 9s ease-in-out infinite}
+.dash-hero>*{z-index:1}
+.btn{position:relative;overflow:hidden}
+.btn:active{transform:translateY(0) scale(.98)}
+.kpi-val{transition:color .2s}
+.progress-bar,.progress-fill,[role=progressbar]>*{transform-origin:left center;animation:tad-progress-in .7s cubic-bezier(.2,.7,.2,1) both}
+@media(hover:none){.card:hover{transform:none}.btn:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){
+ .view-sec.active>*,.dash-hero:before,.dash-hero:after,.progress-bar,.progress-fill,[role=progressbar]>*{animation:none!important}
+ .card,.nav-link,.btn{transition:none!important}
+}

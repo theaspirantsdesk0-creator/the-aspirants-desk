@@ -57,3 +57,23 @@
  #admin .owner-workspace-fields>div{grid-template-columns:1fr;gap:.15rem}
 }
 @media(prefers-reduced-motion:reduce){#admin *{transition:none!important;animation:none!important}}
+
+/* Owner Studio motion — deliberate, quiet feedback for administration workflows. */
+@keyframes owner-panel-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes owner-orbit{0%,100%{transform:scale(.98);opacity:.35}50%{transform:scale(1.035);opacity:.68}}
+#admin>.card:first-child:after{animation:owner-orbit 11s ease-in-out infinite}
+#admin>.card:not(:first-child),#admin>.mentor-admin-card{animation:owner-panel-in .38s ease both}
+#admin>.card:nth-child(3){animation-delay:.04s}
+#admin>.card:nth-child(4){animation-delay:.08s}
+#admin>.card:nth-child(5){animation-delay:.12s}
+#admin .owner-directory-controls{transition:background .2s,border-color .2s,box-shadow .2s}
+#admin .owner-directory-controls:focus-within{background:#fff;border-color:#aabbe8;box-shadow:0 0 0 4px rgba(52,86,209,.08)}
+#admin tbody tr{transition:background .16s}
+#admin .owner-workspace-details[open] .owner-workspace-content{animation:owner-panel-in .22s ease both}
+#admin .btn{transition:transform .16s,box-shadow .16s,background .16s}
+#admin .btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(13,31,67,.12)}
+@media(hover:none){#admin .btn:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){
+ #admin>.card:first-child:after,#admin>.card:not(:first-child),#admin>.mentor-admin-card{animation:none!important}
+ #admin .btn,#admin .owner-directory-controls,#admin tbody tr{transition:none!important}
+}
