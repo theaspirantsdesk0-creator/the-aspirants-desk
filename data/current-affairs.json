@@ -1,6 +1,788 @@
 {
- "updated": "2026-12-28T23:41:08+00:00",
+ "updated": "2026-12-29T21:05:26+00:00",
  "items": [
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Bhopal Metro pillars being demolished, rebuilt over alignment error; Congress slams Govt",
+   "link": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The pillars, found to be two to three inches off the designated alignment, were being demolished and rebuilt behind barricades erected around the construction sites, a metro official said"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
+   "link": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The agency has found that investors had paid about 1,59,660 Bitcoins into the wallets examined, while only about 36,334 Bitcoins were mined"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
+   "link": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "He was summoned in relation to the municipal corporation recruitment scam"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Karnataka: No end to crushers’ strike; construction and civil works affected",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The strike has already affected civil works and private construction projects across the State. Many roadworks have slowed down in Bengaluru and several construction projects have come to a standstill, because of shortage of jelly stones and manufactured sand (M-sand)."
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "LDF alleges disruption in Kochi Corporation’s bulk waste collection",
+   "link": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Opposition alleges that commercial establishments are being forced to make alternative arrangements for waste disposal; says the disruption is denying the Corporation revenue from user fees; Mayor V.K. Minimol and health wing officials deny any disruption, saying the agency’s service has been extended by three months"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur",
+   "link": "https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
+   "topic": "Polity",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Work on bitumen road atop Alleri hillock commences in Vellore",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/work-on-bitumen-road-atop-alleri-hillock-commences-in-vellore/article71869040.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "It will link Varadalampattu and Nelli Marakollai villages"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Govt appoints Sunil Kumar Singh as CBDT chief",
+   "link": "https://www.thehindu.com/news/national/govt-appoints-sunil-kumar-singh-as-cbdt-chief/article71870123.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Mr. Singh, currently a member of the CBDT, will replace Ravi Agrawal, who retires on December 31"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Amit Shah chairs security review meeting on Manipur",
+   "link": "https://www.thehindu.com/news/national/amit-shah-chairs-security-review-meeting-on-manipur/article71870069.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The meeting discusses recent spate of violence involving Naga and Kuki communities and deployment of security forces in areas witnessing fresh violence"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Innovation, enterprise and tradition come together at Saras mela",
+   "link": "https://www.thehindu.com/news/national/kerala/innovation-enterprise-and-tradition-come-together-at-saras-mela/article71869326.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Alongside the shopping stalls and food outlets, the fair offers visitors lessons in health and nutrition, while giving women entrepreneurs and young students a platform to explore new opportunities."
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "22 patients sans family support shifted from Medical College to care home in Keralam",
+   "link": "https://www.thehindu.com/news/national/kerala/22-patients-sans-family-support-shifted-from-medical-college-to-care-home-in-keralam/article71870189.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The patients had recovered from their illnesses but continued to remain in the hospital as they had no relatives to take them home or look after them"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "‘Poopoli’ flower show opens in Wayanad",
+   "link": "https://www.thehindu.com/news/national/kerala/poopoli-flower-show-opens-in-wayanad/article71869381.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "One of the major attractions at ‘Poopoli 2027’ is a wave-themed garden designed to capture the movement and rhythmic patterns of ocean waves."
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "ECI directs agencies to keep strict vigilance against flow of money, drugs, other inducements during Punjab polls",
+   "link": "https://www.thehindu.com/news/national/punjab/eci-directs-agencies-to-keep-strict-vigilance-against-flow-of-money-drugs-other-inducements-during-punjab-polls/article71870121.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Chief Election Commissioner Gyanesh Kumar, accompanied by Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi, arrived in Chandigarh on Tuesday (December 29, 2026) on a two-day visit to review Punjab poll preparedness"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+   "link": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Arappor Iyakkam urges TNCSC to relax paddy transportation tender conditions",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/arappor-iyakkam-urges-tncsc-to-relax-paddy-transportation-tender-conditions/article71869675.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Hoardings blocking footpaths draw citizen ire and action in Tellapur and Panjagutta",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/hoardings-blocking-footpaths-draw-citizen-ire-and-action-in-tellapur-and-panjagutta/article71869271.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Tamil Nadu SC/ST Commission writes to State Government on seniority for SC/ST candidates",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-scst-commission-writes-to-state-government-on-seniority-for-scst-candidates/article71870160.ece",
+   "topic": "Schemes and society",
+   "ai_status": "pending",
+   "source_summary": "In its letter, the Commission pointed out that the Deputy Collectors recruited against 2007-08 against backlog vacancies ought to get seniority over general category candidates"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
+   "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "Wheat, mustard and lentil crops may be hit this Rabi season with very strong El Niño conditions likely to persist till March-May 2027, the government informed Parliament"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Avalanche reported in Niti Valley; biting cold in Uttarakhand as snow, rain continue",
+   "link": "https://www.thehindu.com/news/national/uttarakhand/avalanche-reported-in-niti-valley-biting-cold-in-uttarakhand-as-snow-rain-continue/article71870118.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "No loss of life was reported as the region is largely vacated during winter, with residents migrating to lower-altitude settlements"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Settlement between accused, survivor in POCSO case no ground to quash criminal proceedings: Kerala High Court",
+   "link": "https://www.thehindu.com/news/national/kerala/settlement-between-accused-survivor-in-pocso-case-no-ground-to-quash-criminal-proceedings-kerala-high-court/article71869269.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "Permitting termination of proceedings involving serious allegations merely on the basis of a settlement would send an undesirable message to society and may undermine public confidence in the criminal justice system, says court"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Rajya Sabha clears Bill on protecting GI products against imitation",
+   "link": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-on-protecting-gi-products-against-imitation/article71870082.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "Trinamool Congress MP Menaka Guruswamy said that the bill has no provision on quality control and the country’s farmers and producers will lose the premium on GI tag products"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Plea in Supreme Court for Sabarimala master plan to contain pilgrim surge",
+   "link": "https://www.thehindu.com/news/national/kerala/plea-in-supreme-court-for-sabarimala-master-plan-to-contain-pilgrim-surge/article71869868.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "The petition filed by Hindu Dharma Parishad sought a direction to authorities to establish scientifically determined daily carrying capacities and mandatory pilgrim registration systems"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Palaniswami criticises TVK-led government for announcing drought relief without doing proper homework",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-criticises-tvk-led-government-for-announcing-drought-relief-without-doing-proper-homework/article71869154.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "He says the funds allocated are inadequate and asks the government to come out with a district-wise allocation"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "DRDO successfully tests advanced Pinaka long-range guided rocket at maximum range",
+   "link": "https://www.thehindu.com/news/national/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket-at-maximum-range/article71869755.ece",
+   "topic": "Science and technology",
+   "ai_status": "pending",
+   "source_summary": "Major step towards Aatmanirbharta: Defence Minister Rajnath Singh congratulates DRDO, the Indian Army, and the industry on the successful demonstration"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Congress neglected tribals and their leaders, says Minister Jual Oram",
+   "link": "https://www.thehindu.com/news/national/congress-neglected-tribals-and-their-leaders-says-minister-jual-oram/article71870054.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Opposition walks out protesting Minister’s ‘unparliamentary’ words in Rajya Sabha"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Keralam govt. approves new Compressed Biogas policy",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The policy aims to enable local bodies, either individually or through regional clusters, to establish CBG plants on a voluntary basis as a complementary component to existing biodegradable waste management measures"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Ladakh L-G nominates eight hill council members; first meetings on January 2",
+   "link": "https://www.thehindu.com/news/national/ladakh/ladakh-l-g-nominates-eight-hill-council-members-first-meetings-on-january-2/article71869540.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The L-G administration said January 2, 2027, was the common date for holding the first meetings of the hill councils of Kargil, Nubra, and Drass"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Three workers killed as granite block falls on them in Prakasam quarry",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/three-workers-killed-as-granite-block-falls-on-them-in-prakasam-quarry/article71869681.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Three others sustain serious injuries in the accident which happened during night shift at A.P. Mid West quarry in Chimakurthy mandal; Joint Collector inspects the accident site and orders probe"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Weather improves, rescue efforts gain pace in snowbound Jammu and Kashmir",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Driver trapped under snow rescued after four days; five bodies recovered in Gurez; helicopters airdrop relief in 10 snowbound areas; additional snow-cutting machinery deployed in Sonamarg"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "43 tourists from Karnataka stranded in Jammu and Kashmir to return safely to New Delhi",
+   "link": "https://www.thehindu.com/news/national/karnataka/43-tourists-from-karnataka-stranded-in-jammu-and-kashmir-to-return-safely-to-new-delhi/article71869863.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Speaking to The Hindu, KSDMA Commissioner S. Honnamba said that the tourists had travelled to Jammu and Kashmir as part of a group tour arranged through a travel agency"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Telangana government to restore State museum with ₹27 crore",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-government-to-restore-state-museum-with-27-crore/article71869954.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Shankar Prathisthan to honour achievers, award scholarships on Friday",
+   "link": "https://www.thehindu.com/news/national/karnataka/shankar-prathisthan-to-honour-achievers-award-scholarships-on-friday/article71869352.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "BMTC to operate special bus services for New Year celebrations in Bengaluru",
+   "link": "https://www.thehindu.com/news/national/karnataka/bmtc-to-operate-special-bus-services-for-new-year-celebrations-in-bengaluru/article71869971.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The services will be operated based on traffic requirements to ensure convenient and affordable transportation for people returning home after the celebrations."
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+   "link": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "According to data presented to the committee by the Indian Bureau of Mines (IBM), twelve states cumulatively detected 62,960 cases of illegal mining in fiscal year 2025-26"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Private defence is a right, revenge is not, Supreme Court on ‘encounter’ deaths",
+   "link": "https://www.thehindu.com/news/national/private-defence-is-a-right-revenge-is-not-supreme-court-on-encounter-deaths/article71869661.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "A 2022 report by the apex court-appointed Justice V.S. Sirpurkar Commission of Inquiry into the fatal shooting of four suspects in the rape and murder of a young veterinarian near Hyderabad had compared extrajudicial killings to “mob-lynchings”; the report said “any idea of instant justice” was unacceptable"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "SEC orders GBA polls in ballot papers",
+   "link": "https://www.thehindu.com/news/national/karnataka/sec-orders-gba-polls-in-ballot-papers/article71869939.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Drone policing helps Eluru police detect 935 cases in 2026",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/drone-policing-helps-eluru-police-detect-935-cases-in-2026/article71869635.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "District records a 33.4% decline in crime; police conduct over 300 raids against gambling and illicit liquor activities, says SP"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+   "link": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
+   "topic": "Polity",
+   "ai_status": "pending",
+   "source_summary": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance..."
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Minor boys hung from tree, stripped and assaulted in Madhya Pradesh; two held",
+   "link": "https://www.thehindu.com/news/national/madhya-pradesh/minor-boys-hung-from-tree-stripped-and-assaulted-in-madhya-pradesh-two-held/article71869883.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "According to the police, the incident took place on December 25 in Semalia village when two boys, around 14 years old, were caught and assaulted by some men on suspicion of stealing soybean"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Congress sets up coordination panel in Karnataka for healthy government-party relations",
+   "link": "https://www.thehindu.com/news/national/karnataka/congress-sets-up-coordination-panel-in-karnataka-for-healthy-government-party-relations/article71869818.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Panel to discuss policies, recommend political appointments and monitor manifesto implementation"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Officials inspect preparations for Vettri Tamil Nadu Thiruvizha",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/officials-inspect-preparations-for-vettri-tamil-nadu-thiruvizha/article71869981.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Turning 80, Institution of Engineers (India) -Kerala State Centre seeks to rejuvenate Amayizhanjan canal, end waterlogging in Thiruvananthapuram city",
+   "link": "https://www.thehindu.com/news/cities/Thiruvananthapuram/turning-80-institution-of-engineers-india-kerala-state-centre-seeks-to-rejuvenate-amayizhanjan-canal-end-waterlogging-in-thiruvananthapuram-city/article71869399.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "IEI Kerala State Centre was established in 1947. Year-long 80th anniversary celebrations to kick off on January 1"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Bengaluru suburban rail: ICF invites tenders for coach design consultancy",
+   "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-suburban-rail-icf-invites-tenders-for-coach-design-consultancy/article71869577.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Samajwadi Party, Congress trade blame over delay in U.P. seat-sharing talks",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/samajwadi-party-congress-trade-blame-over-delay-in-up-seat-sharing-talks/article71869398.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Both parties reiterate their commitment to the alliance, but differences persist over the Congress’s refusal to share its list of candidates"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "AICC constitutes eight-member coordination committee for Telangana",
+   "link": "https://www.thehindu.com/news/national/telangana/aicc-constitutes-eight-member-coordination-committee-for-telangana/article71869935.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "B.M. Sandeep named convener; Revanth Reddy, Bhatti Vikramarka among members"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "AICC sets up eight-member committee led by Deepa Dasmunshi for party-Keralam govt. coordination",
+   "link": "https://www.thehindu.com/news/national/kerala/aicc-sets-up-eight-member-committee-led-by-deepa-dasmunshi-for-party-keralam-govt-coordination/article71869912.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Similar committees have also been formed in other Congress-ruled States such as Himachal Pradesh, Karnataka and Telangana"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "‘Shastriya Patha’ captures literary journey of scholar T.V. Venkatachala Sastry",
+   "link": "https://www.thehindu.com/news/national/karnataka/shastriya-patha-captures-literary-journey-of-scholar-tv-venkatachala-sastry/article71869796.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Telangana to establish separate commissions for SCs and STs",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-to-establish-separate-commissions-for-scs-and-sts/article71869862.ece",
+   "topic": "Schemes and society",
+   "ai_status": "pending",
+   "source_summary": "Welfare Minister Adluri Lakshman Kumar introduces two key Bills in Assembly to strengthen protection of rights and welfare measures"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "M.A. Baby, Left leaders protest U.S. military strike on Cuba in Delhi; several detained",
+   "link": "https://www.thehindu.com/news/cities/Delhi/left-parties-student-groups-protest-alleged-us-attack-on-cuba-at-delhis-teen-murti-several-detained/article71868297.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "More than 100 protesters from Left parties and student and youth organisations gathered at Teen Murti Gol Chakkar, demanding an end to U.S. aggression and urging the Indian government to take a stronger stand in support of Cuba"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Cardamom market shows positive trend as auctions resume amid El Niño threat",
+   "link": "https://www.thehindu.com/news/national/kerala/cardamom-market-shows-positive-trend-as-auctions-resume-amid-el-nino-threat/article71869699.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Due to the absence of rain and El Niño effect, drought-like conditions are emerging, which is also prompting vendors to purchase larger quantities, says Cardamom Dealers Chamber president"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Residents demand construction of road to village near Kotagiri",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/residents-demand-construction-of-road-to-village-near-kotagiri/article71868211.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Aspirants protest in Prayagraj over TGT-PGT paper; police resort to lathi charge",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-protest-in-prayagraj-over-tgt-pgt-paper-accuses-police-of-lathi-charge/article71868679.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "The aspirants are demanding re-examination citing the question paper was generated using AI and was of very poor standard; UPESSC Chairman Prashant Kumar denies the charge"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Revenue officials begin two-day protest",
+   "link": "https://www.thehindu.com/news/cities/Madurai/revenue-officials-begin-two-day-protest/article71869809.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Speaker raps Rahul over ‘unsubstantiated’ charges in House; Congress walks out",
+   "link": "https://www.thehindu.com/news/national/om-birla-urges-mps-to-avoid-allegations-counter-allegations-during-question-hour/article71867722.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Speaker’s reprimand came a day after Rahul accused govt. of handing over vast tracts of tribal land to Adani; Venugopal asks why Speaker didn’t censure Tribal Affairs Minister for ‘abusing’ Rahul"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Keralam faces double whammy of failed monsoons, harsher summer as it heads into 2027",
+   "link": "https://www.thehindu.com/news/national/kerala/keralam-faces-double-whammy-of-failed-monsoons-harsher-summer-as-it-heads-into-2027/article71869594.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "While the northeast monsoon recorded a rain deficit of around 26%, the southwest monsoon has dealt a bigger blow, with a 28% shortfall during the four-month season"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Kannur airport plans expansion with new flights, aviation complex",
+   "link": "https://www.thehindu.com/news/national/kerala/kannur-airport-plans-expansion-with-new-flights-aviation-complex/article71868748.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Air India Express will introduce a Kannur-Thiruvananthapuram service from January 1, 2027, while IndiGo will commence direct flights between Kannur and Dubai from January 8"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Singur water reserves may last only till January 15: Ponguleti",
+   "link": "https://www.thehindu.com/news/national/telangana/singur-water-reserves-may-last-only-till-january-15-ponguleti/article71869776.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Structural transformation key to India achieving developed-nation status: economist Pulin Nayak",
+   "link": "https://www.thehindu.com/news/national/telangana/structural-transformation-key-to-india-achieving-developed-nation-status-economist-pulin-nayak/article71869598.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Devaraj Urs Bhavan to come up in Mysuru at ₹5 crore",
+   "link": "https://www.thehindu.com/news/national/karnataka/devaraj-urs-bhavan-to-come-up-in-mysuru-at-5-crore/article71869685.ece",
+   "topic": "General",
+   "ai_status": "pending",
+   "source_summary": "Facility to serve as a common platform for backward classes to organise programmes and discuss issues"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "The Hindu: National",
+   "title": "Telangana’s three-year energy snapshot: El Nino triggers record consumption in 2026, DISCOMs plan infra expansion",
+   "link": "https://www.thehindu.com/news/national/telangana/telanganas-three-year-energy-snapshot-el-nino-triggers-record-consumption-in-2026-discoms-plan-infra-expansion/article71869073.ece",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "भारत की राष्ट्रपति राउरकेला में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356811",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "खान मंत्रालय ने जम्मू और कश्मीर में चूना पत्थर ब्लॉक नीलामी का तीसरा चरण शुरू किया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356810",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "सीएक्यूएम के चेयरपर्सन ने सुवास संचालन समिति की बैठक की अध्यक्षता की; दिल्ली-एनसीआर में वायु गुणवत्ता सुधारने के लिए वैज्ञानिक ज्ञान को जमीनी स्तर पर प्रभावी कार्रवाई में बदलने का आह्वान किया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356801",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "अटल पेंशन योजना ने 10 करोड़ से अधिक कुल नामांकन के साथ एक ऐतिहासिक मील का पत्थर हासिल किया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356779",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "मणिपुर के कामजोंग जिले में उग्रवादी हमले में सात लोगों की मौत और दो अन्य के घायल होने की खबर पर राष्ट्रीय मानवाधिकार आयोग (एनएचआरसी), भारत ने स्वतः संज्ञान लिया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356757",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "केंद्रीय मंत्री श्री मनोहर लाल ने प्रधानमंत्री आवास योजना–शहरी पर संसदीय परामर्शदात्री समिति की बैठक की अध्यक्षता की",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356780",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "लोक सभा अध्यक्ष ने श्री के. आर. मलकानी की स्मृति में स्मारक डाक टिकट जारी किया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356695",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "एनआईएफटीईएम-कुंडली और बीकाजी फूड्स ने खाद्य प्रसंस्करण क्षेत्र में कौशल विकास एवं रोजगार के अवसरों को बढ़ावा देने के लिए साझेदारी की",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356775",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "प्रधानमंत्री श्री नरेन्द्र मोदी द्वारा शुरू किए गए ‘अटल इनोवेशन मिशन’ ने देश की स्कूली शिक्षा प्रणाली को एक नई दिशा दी है; ‘अटल टिंकरिंग लैब्स’ ने बच्चों में नवाचार की ललक को प्रेरित किया है: डॉ. जितेंद्र सिंह",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356773",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "संसद में राष्ट्रीय डोपिंग-रोधी (संशोधन) विधेयक 2026 पारित; डॉ. मनसुख मांडविया ने स्वच्छ खेलों के प्रति मोदी सरकार की प्रतिबद्धता दोहराई",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356747",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "वीबी-जी राम-जी के लिए अनिवार्य निधि",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356730",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "वीबी-जी राम जी का प्रभाव",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356729",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "वीबी-जी राम जी के अंतर्गत संपर्क सड़कें",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356727",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "ग्रामीण अवसंरचना को सुदृढ़ करना",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356726",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने वरिष्ठ नागरिकों की देखभाल की बढ़ती मांग को पूरा करने के लिए बुजुर्गों की देखभाल वाली पारिस्थितिकी तंत्र को मजबूत किया",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356732",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "वीबी-जी राम जी के अंतर्गत शामिल अतिरिक्त कार्य",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356723",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "राष्ट्रीय सरस मेला",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356722",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "भारतीय व्यवसायों को बाजार तक पहुँच के अवसरों का लाभ उठाने में सहायता के लिए एफटीए उपयोग पुस्तिका का शुभारंभ",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356728",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional press releases",
+   "title": "भारत में लगभग 50 करोड़ लोग गरीबी से बाहर आए; सड़क अवसंरचना से रोजगार, आर्थिक वृद्धि और समावेशी विकास को मिला बढ़ावा",
+   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356760",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "शहरी बदलाव: ज्यादा हरे-भरे और टिकाऊ शहर बनाना",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160302&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "पहली बरसात से स्वच्छ सड़कों तक",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160286&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "अपशिष्ट में नये उपयोग की तलाश",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160271&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "एआई से लेकर ईवी तक: कैसे तकनीक बदल रही है शहरी स्वच्छता",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160266&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "साफ-सफाई से आगे: स्वच्छता लाने वाली महिलाएँ और ट्रांसजेंडर",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160250&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "वेस्टवॉटर से आगे: इस्तेमाल किए गए पानी को संसाधन में बदलना",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160248&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "जब स्वच्छता साझा विश्वास बन जाये",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160240&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "जब त्योहार मनाये जाएं पर्यावरण-अनुकूल तरीकों से",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160216&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "फैब से आगे",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160211&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "कचरे से ऊर्जा",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160192&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "कचरे से लक्ष्‍य तक: प्लास्टिक की कहानी को फिर से लिख रहे हैं भारतीय शहर",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160168&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
+  {
+   "date": "2026-12-29",
+   "source": "PIB: Regional features",
+   "title": "भारत अंतर्राष्ट्रीय जल सप्ताह 2026",
+   "link": "https://pib.gov.in/FeaturesDeatils.aspx?NoteId=160158&ModuleId=2",
+   "topic": "General",
+   "ai_status": "pending"
+  },
   {
    "date": "2026-12-28",
    "source": "The Hindu: National",
@@ -7778,799 +8560,6 @@
    "source": "The Hindu: National",
    "title": "B-SMILE invites tenders for white-topping 158 km of roads across Bengaluru",
    "link": "https://www.thehindu.com/news/cities/bangalore/b-smile-invites-tenders-for-white-topping-158-km-of-roads-across-bengaluru/article71828204.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "SRM School of Law announces 400 scholarships worth ₹3 crore",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/srm-school-of-law-announces-400-scholarships-worth-3-crore/article71827828.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The institute’s diversity scholarships will have 140 students from outside Tamil Nadu and Puducherry"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Quarrying, stone crusher operations to stop across Karnataka over OTS notices",
-   "link": "https://www.thehindu.com/news/cities/bangalore/quarrying-stone-crusher-operations-to-stop-across-karnataka-over-ots-notices/article71828198.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Hyderabad police seize liquor, gutka and vehicles in searches across three localities",
-   "link": "https://www.thehindu.com/news/national/telangana/hyderabad-police-seize-liquor-gutka-and-vehicles-in-searches-across-three-localities/article71828041.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Around 250 personnel take part in operation at Rajiv Gandhi Nagar, while joint community contact drives in Noor Colony and Handicapped Colony lead to seizure of Chinese manja and detection of illegal gas refilling"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Karnataka: BJP to launch three agitations against Congress government in January",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-bjp-to-take-up-three-agitations-against-congress-government-in-january/article71828289.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Tribal activist’s murder: four men held for abduction, killing over objection to illegal mining in Madhya Pradesh’s Panna",
-   "link": "https://www.thehindu.com/news/national/madhya-pradesh/tribal-activists-murder-four-men-held-for-abduction-killing-over-objection-to-illegal-mining-in-madhya-pradeshs-panna/article71828234.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "According to the police, Mahipal Singh Maravi, a resident of Kalda village under Saleha police station, had been forcibly abducted on December 15 when he was returning from Panna district court and brutally assaulted"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "SIT arrests man for alleged bid to kill woman in Gajuwaka",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sit-arrests-neighbour-for-attempting-to-kill-woman-in-gajuwaka/article71827421.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Sarpanches have key role in transforming rural areas: ZP chairperson",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/sarpanches-have-key-role-in-transforming-rural-areas-zp-chairperson/article71827682.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Keralam gets ₹43.62 crore as grant for establishing 236 EV chargers under PM E-DRIVE Phase-II",
-   "link": "https://www.thehindu.com/news/national/kerala/keralam-gets-4362-crore-as-grant-for-establishing-236-ev-chargers-under-pm-e-drive-phase-ii/article71827323.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Ganta pushes for better infrastructure in government schools",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ganta-pushes-for-better-infrastructure-in-government-schools/article71827709.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Update curriculum in higher education sector: KSHEC V-C",
-   "link": "https://www.thehindu.com/news/national/kerala/update-curriculum-in-higher-education-sector-kshec-v-c/article71828032.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "War of words over fire at building housing West Bengal CEO office",
-   "link": "https://www.thehindu.com/news/national/west-bengal/mamata-alleges-bid-to-destroy-electoral-evidence-in-fire-at-bengal-ceos-office/article71827165.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "While Mamata Banerjee alleges conspiracy to destroy crucial records linked to Assembly elections and SIR, Chief Minister Suvendu Adhikari says all data relating to ECI are digitally stored"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Rights panel directs Kazhakuttam ACP to take over pet dog-bite case involving minor girl",
-   "link": "https://www.thehindu.com/news/national/kerala/rights-panel-directs-kazhakuttam-acp-to-take-over-pet-dog-bite-case-involving-minor-girl/article71828207.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Zelenskyy meets PM Modi in Brussels, says ‘ready for de-escalation and appropriate reciprocal steps’",
-   "link": "https://www.thehindu.com/news/national/pm-modi-ukrainian-president-zelenskyy-meet-in-brussels-updates/article71826799.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Volodymyr Zelenskyy announced that all member states of the European Union have agreed to “open negotiating clusters 4 and 5"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Jain Tales of Moksha, a translation of the 10th-century Vaddaradhane, launched",
-   "link": "https://www.thehindu.com/news/national/karnataka/jain-tales-of-moksha-a-translation-of-the-10th-century-vaddaradhane-launched/article71828014.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Brahmapuram land debt takes a toll on Kochi Corporation’s Plan fund",
-   "link": "https://www.thehindu.com/news/national/kerala/brahmapuram-land-debt-takes-a-toll-on-kochi-corporations-plan-fund/article71826555.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Corporation gets no allocation under the second Plan fund instalment, with little prospect of a substantial final allotment; annual deductions of nearly ₹17 crore towards Brahmapuram land purchase leave the civic body with just over ₹6 crore from its reduced Plan fund allocation; Corporation seeks waiver of deductions as outstanding dues on the land purchase stand at ₹50 crore"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Khelo India archery competitions begin in Khammam, 64 archers, including five from Telangana in action",
-   "link": "https://www.thehindu.com/news/national/telangana/khelo-india-archery-competitions-begin-in-khammam-64-archers-including-five-from-telangana-in-action/article71827844.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Satheesan, Sudheeran lock horns over Keralam govt.’s liquor policy at Congress PAC meeting",
-   "link": "https://www.thehindu.com/news/national/kerala/satheesan-sudheeran-lock-horns-over-keralam-govts-liquor-policy-at-congress-pac-meeting/article71828185.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Sudheeran expresses concern over reports of the State government going back on its stance on liquor. Satheesan rubbishes reports of deliberations to do away with ‘dry day’ on the first day of every month"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Five arrested over alleged abduction of Aluva businessman",
-   "link": "https://www.thehindu.com/news/national/kerala/five-arrested-over-alleged-abduction-of-aluva-businessman/article71827142.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The police also seized three cars allegedly used for the abduction"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Congress leader’s 65-km walk to Arasavilli temple for Rahul Gandhi",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/congress-leaders-65-km-walk-to-arasavilli-temple-for-rahul-gandhi/article71827102.ece",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "BJP suffers defeat in panchayat polls in remaining four districts of Rajasthan",
-   "link": "https://www.thehindu.com/news/national/rajasthan/bjp-suffers-defeat-in-panchayat-polls-in-remaining-four-districts-of-rajasthan/article71827868.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Congress secured a majority in Sriganganagar, Kota and Karauli, while the BSP sprang a surprise by winning 17 of the 29 seats in Baran district"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Boy dies in accident on eve of 12th birthday at Kalady",
-   "link": "https://www.thehindu.com/news/national/kerala/boy-dies-in-accident-on-eve-of-12th-birthday-at-kalady/article71827234.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The incident occurred at his father’s costume rental shop"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Bengaluru teen innovators showcase their research",
-   "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-teen-innovators-showcase-their-research/article71827232.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The programme also marked the beginning of a series of science-related engagements in Bengaluru centred around Natarajan’s visit to the city"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Telangana, Maryland explore strategic partnership in key sectors",
-   "link": "https://www.thehindu.com/news/national/telangana/telangana-maryland-explore-strategic-partnership-in-key-sectors/article71828184.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Aruna Miller meets Revanth Reddy; CM to lead high-level delegation to US soon"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Congress, SP must fight U.P. Assembly polls together to defeat BJP: Venugopal",
-   "link": "https://www.thehindu.com/news/national/congress-sp-must-fight-up-assembly-polls-together-to-defeat-bjp-venugopal/article71827554.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Congress, according to sources, wants the 2024 Lok Sabha formula to be applied for seat-sharing in the 2027 Assembly elections, which makes Congress’ claim to 85 seats while the Samajwadi Party is ready to accommodate only up to 60 seats; disagreement over the choice of constituencies also complicates negotiations"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "Former NITI Aayog member Vinod Kumar Paul to lead UGC panel reviewing 2026 equity regulations",
-   "link": "https://www.thehindu.com/news/national/former-niti-aayog-member-vinod-kumar-paul-to-lead-ugc-panel-reviewing-2026-equity-regulations/article71826876.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The committee will also consider the use of the term segregation in the regulations, particularly in provisions concerning the allocation of hostels, classrooms and mentorship groups"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "The Hindu: National",
-   "title": "President visit: Drones, paragliders banned across 20-km radius of Secretariat on Dec. 21",
-   "link": "https://www.thehindu.com/news/national/telangana/president-visit-drones-paragliders-banned-across-20-km-radius-of-secretariat-on-dec-21/article71827972.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Restriction imposed for a day in view of President Droupadi Murmu’s visit to Hyderabad"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "इंजीननयररंग सेवा परीक्षा, 2026",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351144",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "श्री शिवराज सिंह चौहान ने 'नक्शा' के कार्यान्वयन को मजबूत करने के लिए केंद्र और राज्यों के बीच बेहतर समन्वय पर जोर दिया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351175",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "केंद्रीय जल शक्ति मंत्री श्री सी. आर. पाटिल ने जल संबंधी विभागीय शिखर सम्मेलन की प्रगति की समीक्षा के लिए राज्यों और केंद्र शासित प्रदेशों के साथ आभासीय सम्मेलन की अध्यक्षता की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351157",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "केंद्रीय वस्त्र मंत्री श्री गिरिराज सिंह ने नई दिल्ली में निर्यात संवर्धन परिषदों की समन्वय समिति की पहली बैठक का उद्घाटन किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351153",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "डकार में ऐतिहासिक प्रदर्शन के बाद भारत के यूथ ओलंपिक पदक विजेताओं को डॉ. मनसुख मांडविया ने सम्मानित किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351171",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "दिशा 2.0 योजना के अंतर्गत राष्ट्रीय विधि विश्वविद्यालय, जोधपुर में क्षेत्रीय कार्यशाला आयोजित",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351123",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "विज्ञान एवं प्रौद्योगिकी की पहलों ने 50 करोड़ भारतीयों को गरीबी से बाहर निकालने में बहुत मदद की है; प्रधानमंत्री नरेन्द्र मोदी की दूरदृष्टि ने गरीबी के खिलाफ भारत की लड़ाई में बदलाव लाया है: डॉ. जितेंद्र सिंह",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351174",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "कौशल विकास और उद्यमिता मंत्रालय ने गरीबी उन्मूलन में भारत की उपलब्धि का उत्सव मनाया; अधिकारियों, कर्मचारियों, हितधारकों और लाभार्थियों के योगदान को सराहा",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351146",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने नई दिल्ली में नेफेड के नवीनीकृत मुख्यालय का उद्घाटन किया तथा दिल्ली, गुजरात और हरियाणा में तीन सहकारी परियोजनाओं का भूमिपूजन एवं शिलान्यास किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351095",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "लगभग 50 करोड़ भारतीय गरीबी से बाहर निकले, जो कल्याण से सशक्तीकरण की दिशा में निर्णायक बदलाव को दर्शाता है: सर्बानंद सोनोवाल",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351140",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "एम्स मदुरै वर्ष 2027 में अपनी प्रमुख परिचालन उपलब्धियों के लिए तैयार: इसकी ओपीडी सेवाएँ पोंगल पर और आईपीडी सेवाएँ तमिल नववर्ष पर शुरू होंगी — केंद्रीय स्वास्थ्य मंत्री श्री जे.पी. नड्डा",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "एपीडा (एपीईडीए) ने पश्चिम बंगाल से अमेरिका को 5 मीट्रिक टन -टैग वाले तुलाईपंजी चावल और 8 मीट्रिक टन गोबिंदभोग चावल के पहले निर्यात की सुविधा प्रदान की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351104",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "भारतीय नौसेना विशाखापत्तनम में पनडुब्बी रोधी उथले जल के युद्धपोत अमीनी और गोताखोरी सहायता पोत डीएससी ए22 को नौसेना में शामिल करेगी",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "केंद्रीय रेल मंत्री श्री अश्विनी वैष्णव और राज्य मंत्री श्री जितेंद्र सिंह ने जम्मू तवी-श्रीनगर मार्ग पर तीसरी वंदे भारत रेलगाड़ियों को हरी झंडी दिखाकर रवाना किया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "प्रधानमंत्री ने बेल्जियम के महामहिम किंग फिलिप से मुलाकात की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "भारत की राष्ट्रपति चेन्नई में ब्रह्माकुमारीज की एक पहल, ‘वैल्यू-बेस्ड सोसाइटी फॉर गोल्डन एरा ऑफ तमिलनाडु’ के राज्यस्तरीय उद्घाटन समारोह में शामिल हुईं",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351044",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "नीति आयोग ने भारत के डिजिटल विश्वास और क्वांटम लचीलेपन को मजबूत करने के लिए क्वांटम जोखिम मूल्यांकन रूपरेखा जारी की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351101",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "जनजातीय कार्य मंत्रालय 18 दिसंबर, 2026 को नई दिल्ली के भारत मंडपम में रानी दुर्गावती महिला सम्मेलन आयोजित करेगा",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351107",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "डीएफएस ने नवंबर 2026 के लिए सीपीजीआरएएमएस शिकायत निवारण मूल्यांकन में सर्वोच्च श्रेणी हासिल की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351073",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-17",
-   "source": "PIB: Regional press releases",
-   "title": "व्यय विभाग - 2026 वर्षांत समीक्षा:",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351173",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Over 15,000 students visited ‘Science Park’ in Suvarna Vidhana Soudha",
-   "link": "https://www.thehindu.com/news/national/karnataka/over-15000-students-visited-science-park-in-suvarna-vidhana-soudha-during-winter-session-of-karnataka-legislature-to-learn-science-and-mathematics-through-games/article71821336.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Learn science and mathematics through games"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Islamic scholar Kadakkal Abdul Azeez Moulavi passes away",
-   "link": "https://www.thehindu.com/news/national/kerala/islamic-scholar-kadakkal-abdul-azeez-moulavi-passes-away/article71821371.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Widely known as Kadakkal Moulavi, he is considered the last surviving founder-leader of Dakshina Kerala Jamiyyathul Ulama"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "PM Modi four-nation tour LIVE: PM heads to Brussels after concluding U.S. visit",
-   "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "In Belgium, Mr. Modi is scheduled to sign a landmark trade deal with the European Union"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Gorkhaland activist on 15-day hunger strike calls indefinite bandh in Darjeeling; BJP opposes",
-   "link": "https://www.thehindu.com/news/national/gorkhaland-activist-on-15-day-hunger-strike-calls-indefinite-bandh-in-darjeeling-bjp-opposes/article71821324.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The shutdown has brought the BJP's long-standing promise of a permanent political solution to the centre of the political debate in the hills, with the party opposing the very form of agitation"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-   "link": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-   "topic": "International relations",
-   "upsc_angle": "Potential relevance — GS Paper II: bilateral and multilateral relations, international institutions and India's foreign policy. Use the source article to establish the countries, agreement and developments involved.",
-   "ai_status": "template",
-   "source_summary": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean-Eric Paquet"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Rahul Gandhi 'perpetual rudali' of Indian politics, spreading misinformation on India-U.S. deal: BJP",
-   "link": "https://www.thehindu.com/news/national/rahul-gandhi-perpetual-rudali-of-indian-politics-spreading-misinformation-on-india-us-deal-bjp/article71821339.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Sambit Patra asserted that India secured the deal at a tariff rate lower than those of its neighbouring countries, which shows India has presented itself on the world stage today as an \"emerging leader\""
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "G-20 Doral Declaration reflects Indian positions: Foreign Secretary",
-   "link": "https://www.thehindu.com/news/national/doral-declaration-reflects-indian-positions-foreign-secretary/article71821022.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Foreign Secretary Vikram Misri pointed out that the Declaration condemned terrorism in all its forms and underlined the sovereign right of member countries to choose their suitable energy mix, which is in line with India’s approach"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Bengal mine explosion LIVE updates: Death toll rises to 18 as rescue efforts continue; unease grows among families",
-   "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Family members demand to see bodies and seek a list of those deceased; seven recovered bodies sent to the Burdwan Medical College and Hospital, officials said"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Sita-Ravana ad row: Kerala Police issue lookout notice against furniture brand owner, influencers who acted",
-   "link": "https://www.thehindu.com/news/national/kerala/sita-ravana-ad-row-kerala-police-issue-lookout-notice-against-furniture-brand-owner-influencers-who-acted/article71821313.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Brand proprietor Zakkeer Hussain and influencers Mukesh M. Nair and Prarthana R., who played the roles of Ravana and Sita, were booked on charges of hurting religious feelings and promoting enmity. Police said all three went into hiding after case registration"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Telangana announces online registration for tenant farmers to get farmers ID",
-   "link": "https://www.thehindu.com/news/national/telangana/telangana-announces-online-registration-for-tenant-farmers-to-get-farmers-id/article71817969.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The process will enable farmers avail crop loan, fertilisers and other services, it will not affect the land titles, says official"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "From Operation Blue Star to CEPA: The changing course of India-Canada ties",
-   "link": "https://www.thehindu.com/news/national/india-canada-relationship-timeline-history/article71817762.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "From the fallout of Operation Blue Star in 1984 to a renewed strategic partnership, here are the key milestones in India-Canada relations."
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "District Collector sexual harassment case: Madras High Court grants bail to TVK MLA",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/district-collector-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla/article71820990.ece",
-   "topic": "Polity",
-   "ai_status": "pending",
-   "source_summary": "Justice V. Lakshminarayanan directs the accused to stay in Tiruppur town for a period of eight weeks"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "CJP’s Abhijeet Dipke appears before Mumbai Police for questioning over October 2 protest",
-   "link": "https://www.thehindu.com/news/national/maharashtra/cjps-abhijeet-dipke-appears-before-mumbai-police-for-questioning-over-october-2-protest/article71821205.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The summons comes amid the party’s ongoing ‘Kya Bolti Public’ outreach campaign across Maharashtra, highlighting the drought crisis and the challenges faced by farmers in the State"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Andhra Pradesh data centres designed for clean air: Lokesh on MIT study of pollution seen from space",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-data-centres-designed-for-clean-air-lokesh-on-mit-study-of-pollution-seen-from-space/article71820859.ece",
-   "topic": "Environment",
-   "ai_status": "pending",
-   "source_summary": "Andhra Pradesh HRD and IT Minister Nara Lokesh says Indian data centres are connected to the grid and run on renewable energy, not on captive gas plants like the one in the study"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "‘Dimagi Naxals’ won't succeed: CM Sai after protestors vandalise Chhattisgarh Assembly",
-   "link": "https://www.thehindu.com/news/national/dimagi-naxals-wont-succeed-cm-sai-after-protestors-vandalise-chhattisgarh-assembly/article71821163.ece",
-   "topic": "Internal security",
-   "ai_status": "pending",
-   "source_summary": "Sarv Adivasi Samaj leaders warn the government of stronger agitations if punitive action is taken against the protesters"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Telangana oocyte racket probe: ₹6.71 crore transactions traced; associate accused of helping prime suspect escape",
-   "link": "https://www.thehindu.com/news/national/telangana/telangana-oocyte-racket-probe-671-crore-transactions-traced-associate-accused-of-helping-prime-suspect-escape/article71819774.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Police question businessman over financial dealings with absconding accused, while his wife was released after High Court intervention and granted interim protection for a week."
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Water supply from Singur, Manjeera reservoirs may halt from January first week: Hyderabad Water Board MD",
-   "link": "https://www.thehindu.com/news/cities/Hyderabad/water-supply-from-singur-manjeera-reservoirs-may-halt-from-january-first-week-hyderabad-water-board-md/article71819818.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Officials were asked to map agriculture borewells and other alternative water sources within 10 to 15 kilometres of Outer Ring Road (ORR). Plan to utilise private borewells would be formulated"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Responsible pharmacy practices, ethical healthcare key to a healthy India: Karnataka Governor",
-   "link": "https://www.thehindu.com/news/national/karnataka/responsible-pharmacy-practices-ethical-healthcare-key-to-a-healthy-india-karnataka-governor/article71818910.ece",
-   "topic": "Polity",
-   "ai_status": "pending",
-   "source_summary": "Sudha Yadav urged pharmacists to discourage self-medication, educate patients on completing prescribed courses of treatment and create widespread awareness about the dangers of antimicrobial resistance"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Ciguatoxin found in fish consumed by man in Keralam who died in November",
-   "link": "https://www.thehindu.com/news/national/kerala/ciguatoxin-found-in-fish-consumed-by-varkala-man-who-died-in-november/article71818242.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Sudheer, 40, died after consuming the fish that was bought from the Perumathura-Muthalapozhi area; more clarity expected on cause of death once post-mortem report is made available from Government MCH"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Professionals providing consensual healthcare to transgenders must not face coercive action: SC",
-   "link": "https://www.thehindu.com/news/national/professionals-providing-consensual-healthcare-to-transgenders-must-not-face-coercive-action-sc/article71817055.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The petitioners, who include transgender rights activists, said the 2026 Amendment Act veered away from the Supreme Court’s own 2014 NALSA judgement that identity was determined by the person"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Karnataka CM, ministers will keep visiting Maharashtra to convince them of our need for water, says PWD Minister Satish Jarkiholi",
-   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-ministers-will-keep-visiting-maharashtra-to-convince-them-of-our-need-for-water-says-pwd-minister-satish-jarkiholi/article71821146.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "We can manage even if they release around four tmcft, says Satish Jarkiholi"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Naidu and Pralhad Joshi to open Green Hydrogen Summit  on December 17",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-and-pralhad-joshi-to-open-green-hydrogen-summit-on-december-17/article71818752.ece",
-   "topic": "International relations",
-   "ai_status": "pending",
-   "source_summary": "The summit aims to move Andhra Pradesh closer to a Green Hydrogen Valley by spurring research, investment and industry-academia ties"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "A year of power and political shift in Bihar",
-   "link": "https://www.thehindu.com/news/national/bihar/a-year-of-power-and-political-shift-in-bihar/article71803748.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The undercurrent of tensions among allies in NDA and MGB kept reappearing in 2026"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "‘Trump ko surrender, kar diya Narendra’: Congress slams PM on India-U.S. trade deal talks",
-   "link": "https://www.thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Congress general secretary in-charge communications Jairam Ramesh said this is \"not a deal but an ordeal that the PM has, in his desperation, inflicted on our country\""
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "FIR against Lokayukta DSP, four others over ₹1-crore extortion bid; DSP suspended",
-   "link": "https://www.thehindu.com/news/cities/bangalore/fir-against-lokayukta-dsp-four-others-over-1-crore-extortion-bid-dsp-suspended/article71819216.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Lokayukta Justice B.S. Patil has initiated disciplinary proceedings against the DSP, Putta Obala Reddy, and placed him under suspension pending an enquiry in connection with the incident"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Bus carrying pilgrims from T.N. to Sabarimala meets with accident in Kottayam; 17 injured",
-   "link": "https://www.thehindu.com/news/national/kerala/bus-carrying-pilgrims-from-tn-to-sabarimala-meets-with-accident-in-kottayam-17-injured/article71821015.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "In the visuals of the accident, the vehicle, a mini bus, can be seen veering off the road while trying to avoid another vehicle in front of it. The mini bus then slightly tilted to one side, resting on the wall"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "India sees focus on tech, energy in U.S. ties after concluding trade deal talks",
-   "link": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The trade pact will take effect after the ‌signing of the final text and completion of domestic legal procedures, which could last ​up to 2-and-a-half months"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "As India and Canada ambitiously target doubling of bilateral trade by 2030, what are the prospects and hurdles",
-   "link": "https://www.thehindu.com/data/as-india-and-canada-ambitiously-target-doubling-of-bilateral-trade-by-2030-what-are-the-prospects-and-hurdles/article71821001.ece",
-   "topic": "International relations",
-   "ai_status": "pending",
-   "source_summary": "Prime Minister Narendra Modi and his Canadian counterpart Mark Carney have reaffirmed their ambition to increase bilateral trade to 70 billion Canadian dollars in four years through CEPA. If India rises up to the occasion, the target could unlock huge potential, as the charts in this article show"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Congress hits back at H.D. Kumaraswamy over sting operation remarks, lists contribution of Kharges to north Karnataka",
-   "link": "https://www.thehindu.com/news/national/karnataka/congress-hits-back-at-hd-kumaraswamy-over-sting-operation-remarks-lists-contribution-of-kharges-to-north-karnataka/article71818397.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Union Minister H.D. Kumaraswamy had alleged that AICC president Mallikarjun Kharge, Home Minister Priyank Kharge and Chief Minister D.K. Shivakumar were attempting to politically finish off former chief minister Siddaramaiah"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "International conference of librarians in Belagavi on February 5-6",
-   "link": "https://www.thehindu.com/news/national/karnataka/international-conference-of-librarians-in-belagavi-on-february-5-6/article71819037.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "It will be the first such conference to be held in north Karnataka"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Vijay Diwas: President, PM Modi lead nation in lauding valour of soldiers",
-   "link": "https://www.thehindu.com/news/national/vijay-diwas-president-pm-modi-lead-nation-in-lauding-valour-of-soldiers/article71820951.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Vijay Diwas marks India's victory over Pakistan in the 1971 war. The historic victory led to the liberation of Bangladesh"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Kidney transplant at CentraCare hospital in Belagavi",
-   "link": "https://www.thehindu.com/news/national/karnataka/kidney-transplant-at-centracare-hospital-in-belagavi/article71820920.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "Fourth such transplant in less than 10 months of launching the procedure in Belagavi hospital"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "India’s deadliest coal mine disasters: Major tragedies since 1936",
-   "link": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "India’s long history of deadly coal mine disasters is further driven by aging infrastructure, weak safety enforcement, and limited training, with a 2026 government report showing deaths rising from 28 in 2022 to 54 in 2025 across the sector."
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Gaganyaan: ISRO conducts new test to validate design of main parachute",
-   "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece",
-   "topic": "Science and technology",
-   "ai_status": "pending",
-   "source_summary": "The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Arohanam and avarohanam of a row over ragas",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/a-row-over-carnatic-music-ragas-in-tamil-nadu/article71817764.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "In the late 70s, the sabha circuit witnessed a clash of the titans between ‘Veena’ Balachander and M. Balamuralikrishna over what constitutes a new raga. Balamuralikrishna even went to the extent filing a defamation suit against Semmangudi Srinivasa Aiyar."
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "India agrees to spend $500 billion to buy American products: Trump",
-   "link": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "India and the U.S. issued a joint statement on December 14, announcing “substantial conclusion” of the negotiations"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "PM Modi leaves for Brussels after concluding U.S. visit",
-   "link": "https://www.thehindu.com/news/national/pm-modi-leaves-for-brussels-after-concluding-us-visit/article71820797.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "In Brussels, Mr. Modi is scheduled to sign a landmark trade deal with the European Union. Negotiations for the agreement began in 2022 and were concluded in January this year"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
-   "link": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
-   "topic": "International relations",
-   "ai_status": "pending",
-   "source_summary": "“I believe that Putin wants to make a deal; I don’t believe that Zelenskyy wants to make a deal. Now, I may be wrong, but I just don’t believe it,” says Donald Trump"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Bacteria can talk to each other and are multilingual, says biologist",
-   "link": "https://www.thehindu.com/sci-tech/science/bacteria-can-talk-to-each-other-and-are-multilingual-says-biologist/article70621029.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The award winning scientist believes our understanding of bacterial behaviour can help in creating new therapies"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
-   "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-cm-inaugurates-tn-inspired-karthik-mahadeepam-ritual-on-kraunch-parvat/article71819082.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "The ceremonial lamp was lit amid Vedic chants and traditional rituals, marking what the State government described as “a confluence of the spiritual traditions of north and south India”"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "The Hindu: National",
-   "title": "Trade unions demand strict action against guilty in Asansol mine blast issue",
-   "link": "https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece",
-   "topic": "General",
-   "ai_status": "pending",
-   "source_summary": "AITUC said the Asansol mine blast revealed the “profit-hungry privatisation” merchants exploiting contract workers and ignoring minimum safety conditions"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "PIB: Regional press releases",
-   "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने मियामी में जी-20 नेताओं के शिखर सम्मेलन के दूसरे दिन पूर्ण सत्रों में भाग लिया",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350148",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "PIB: Regional press releases",
-   "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
-   "topic": "International relations",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "PIB: Regional press releases",
-   "title": "वायु गुणवत्ता प्रबंधन आयोग (सीएक्यूएम) ने वायु प्रदूषण को कम करने के लिए फरीदाबाद, पलवल और नूंह के नगर निगमों और शहरी स्थानीय निकायों (यूएलबी) को और अधिक जवाबदेही के साथ काम करने को कहा है",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350142",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "PIB: Regional press releases",
-   "title": "संयुक्त वक्तव्य : नेताओं के स्तर पर एसीआईटीआई त्रिपक्षीय बैठक",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350140",
-   "topic": "General",
-   "ai_status": "pending"
-  },
-  {
-   "date": "2026-12-16",
-   "source": "PIB: Regional press releases",
-   "title": "भारत ने मियामी में पहली एसीआईटीआई लीडर्स समिट की मेजबानी की",
-   "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350141",
    "topic": "General",
    "ai_status": "pending"
   }
