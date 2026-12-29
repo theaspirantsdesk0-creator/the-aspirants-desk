@@ -69,6 +69,21 @@ try {
         loadedCurricula: Object.keys(window.TAD?.EXAM_CURRICULA || {}),
         studyDeckExpanded: [...document.querySelectorAll('#sidebar details.nav-folder')].some(folder =>
           /study deck/i.test(folder.querySelector('summary')?.textContent || '') && folder.open && !folder.hidden),
+        aiCompanionExpanded: [...document.querySelectorAll('#sidebar details.nav-folder')].some(folder =>
+          /ai learning companion/i.test(folder.querySelector('summary')?.textContent || '') && folder.open && !folder.hidden),
+        anbuuNavigationVisible: (() => {
+          const link = document.querySelector('#sidebar a.nav-link[data-nav="anbuu"]');
+          const sidebar = document.querySelector('#sidebar');
+          const folder = link?.closest('details.nav-folder');
+          if (!link || !sidebar || !folder?.open || link.hidden) return false;
+          const rect = link.getBoundingClientRect();
+          const side = sidebar.getBoundingClientRect();
+          const style = getComputedStyle(link);
+          return style.display !== 'none' && style.visibility !== 'hidden' &&
+            rect.width > 0 && rect.height > 0 &&
+            rect.bottom > side.top && rect.top < side.bottom &&
+            rect.right > side.left && rect.left < side.right;
+        })(),
         notesNavigationVisible: (() => {
           const link = document.querySelector('#sidebar a.nav-link[data-nav="notes"]');
           if (!link || link.hidden || link.closest('[hidden]')) return false;
@@ -85,6 +100,7 @@ try {
           lastDomAudit.examWorkspaceController && lastDomAudit.readerTheme && lastDomAudit.examUpdatesRenderer &&
           lastDomAudit.curriculumRegistry === 'function' && lastDomAudit.curriculumCount >= 6 &&
           lastDomAudit.studyDeckExpanded && lastDomAudit.notesNavigationVisible &&
+          lastDomAudit.aiCompanionExpanded && lastDomAudit.anbuuNavigationVisible &&
           lastDomAudit.pyqInventoryCount === 2575 && curriculumResponses.length >= 7) {
         publishedVersionReady = true;
         break;
