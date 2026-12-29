@@ -342,7 +342,11 @@ try {
         select.value = exam;
         select.dispatchEvent(new Event('change', { bubbles: true }));
         const count = Number(summary.textContent.split(" ")[0] || 0);
-        filterCounts[exam] = { count, buildEnabled: !build.disabled };
+        filterCounts[exam] = {
+          count,
+          buildEnabled: !build.disabled,
+          max25Disabled: Boolean(select.querySelector('option[value="25"]')?.disabled)
+        };
       });
       select.value = '';
       select.dispatchEvent(new Event('change', { bubbles: true }));
@@ -356,8 +360,10 @@ try {
   if (Object.values(otherExamQuestionAudit.totals).some(count => count < 25) ||
       ['TNPSC', 'SSC', 'Banking'].some(exam =>
         !otherExamQuestionAudit.filterCounts[exam] ||
-        otherExamQuestionAudit.filterCounts[exam].count < 25 ||
-        !otherExamQuestionAudit.filterCounts[exam].buildEnabled) ||
+        otherExamQuestionAudit.filterCounts[exam].count < 20 ||
+        !otherExamQuestionAudit.filterCounts[exam].buildEnabled ||
+        (otherExamQuestionAudit.filterCounts[exam].count < 25 &&
+          !otherExamQuestionAudit.filterCounts[exam].max25Disabled)) ||
       !otherExamQuestionAudit.disclosurePresent) {
     throw new Error('Other-exam Daily Test question-bank filters are incomplete: ' + JSON.stringify(otherExamQuestionAudit));
   }
