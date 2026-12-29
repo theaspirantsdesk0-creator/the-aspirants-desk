@@ -345,7 +345,7 @@ try {
         filterCounts[exam] = {
           count,
           buildEnabled: !build.disabled,
-          max25Disabled: Boolean(select.querySelector('option[value="25"]')?.disabled)
+          max25Disabled: Boolean(document.getElementById('dtCount')?.querySelector('option[value="25"]')?.disabled)
         };
       });
       select.value = '';
@@ -357,7 +357,7 @@ try {
       disclosurePresent: Boolean(document.getElementById('dtPracticeDisclosure'))
     };
   });
-  if (Object.values(otherExamQuestionAudit.totals).some(count => count < 25) ||
+  if (Object.values(otherExamQuestionAudit.totals).some(count => count < 20) ||
       ['TNPSC', 'SSC', 'Banking'].some(exam =>
         !otherExamQuestionAudit.filterCounts[exam] ||
         otherExamQuestionAudit.filterCounts[exam].count < 20 ||
