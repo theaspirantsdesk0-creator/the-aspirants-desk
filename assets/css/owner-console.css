@@ -47,3 +47,16 @@
   #admin .btn{max-width:100%;white-space:normal}
 }
 @media(prefers-reduced-motion:reduce){#admin *{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+#admin .owner-directory-controls{
+  display:grid;grid-template-columns:minmax(220px,2fr) minmax(150px,1fr) minmax(150px,auto);
+  align-items:end;gap:.65rem 1rem;margin:1rem 0;padding:1rem;
+  border:1px solid var(--line);border-radius:14px;background:var(--surface-alt)
+}
+#admin .owner-directory-controls label{margin:0}
+#admin .owner-directory-controls #ownerLearnerFilterStatus{grid-column:1/-1;font-size:.85rem}
+#admin #ownerLearnerWorkspaceRows tr[hidden]{display:none}
+@media(max-width:620px){
+  #admin .owner-directory-controls{grid-template-columns:minmax(0,1fr)}
+  #admin .owner-directory-controls #ownerLearnerFilterStatus{grid-column:auto}
+}
