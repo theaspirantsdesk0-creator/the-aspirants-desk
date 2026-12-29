@@ -122,6 +122,12 @@ try {
   if (!notesGateAudit.notesActive && !notesGateAudit.authModalVisible) {
     throw new Error('Protected Notes workspace neither opened nor displayed its sign-in gate: ' + JSON.stringify(notesGateAudit));
   }
+  // A guest Notes gate may leave the sign-in modal open. Close it before
+  // continuing with public navigation and the separate password-recovery check.
+  if (notesGateAudit.authModalVisible) {
+    await page.locator('#closeAuthModal').click();
+    await page.locator('#authModal').waitFor({ state: 'hidden' });
+  }
   if (notesGateAudit.notesActive) {
     await page.waitForFunction(() => !document.getElementById('notes')?.classList.contains('hidden') &&
       getComputedStyle(document.getElementById('nsSubjectLibrary')).visibility !== 'hidden');
