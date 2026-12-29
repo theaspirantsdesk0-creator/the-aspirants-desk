@@ -179,7 +179,7 @@
     groups.forEach((heading,index)=>{
       const folder=document.createElement("details");
       folder.className="nav-folder";
-      folder.open=index===0||index===1||/study deck/i.test(heading.textContent);
+      folder.open=index===0;
       const summary=document.createElement("summary");
       summary.textContent=heading.textContent.trim();
       folder.append(summary);
@@ -248,7 +248,7 @@
     });
     const aiNav=$("#sidebar .nav-link[data-nav='anbuu']");
     const aiFolder=aiNav&&aiNav.closest(".nav-folder");
-    if(aiFolder)aiFolder.open=true;
+    if(aiFolder && aiNav.classList.contains("active"))aiFolder.open=true;
     const roadmap=$("upsc-2027");if(roadmap)roadmap.hidden=!isUpsc;
     const mains=$("mains");if(mains)mains.hidden=!isUpsc;
     const concept=$("concept-map");if(concept)concept.hidden=!isUpsc;
@@ -324,6 +324,8 @@
   function applyExam(){
     const selected=exam();
     document.body.dataset.exam=selected;
+    const sideBadge=$("sideExamBadge");if(sideBadge)sideBadge.textContent=selected+" Edition";
+    const chapterCount=$("chapterNoteCount");if(chapterCount){chapterCount.hidden=true;const chapterLink=chapterCount.closest(".nav-link");if(chapterLink){for(const node of chapterLink.childNodes){if(node.nodeType===Node.TEXT_NODE&&node.textContent.includes("Chapter Notes")){node.textContent="📚 Chapter Notes ";break;}}}}
     const updateCategory=$("admUpdCat");
     if(updateCategory&&[...updateCategory.options].some(option=>option.value===selected))updateCategory.value=selected;
     const tag=$("heroExamTag");if(tag)tag.textContent=(window.TAD&&window.TAD.OTHER_EXAM_CONTENT_META&&window.TAD.OTHER_EXAM_CONTENT_META.tracks&&selected==="UPSC CSE")?"UPSC CIVIL SERVICES PREPARATION":selected+" PREPARATION";
