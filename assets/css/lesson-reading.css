@@ -1,0 +1,144 @@
+/* Lesson reading experience: clear hierarchy, examples, revision cues and mobile tables. */
+.nbody {
+  width: 100%;
+  overflow-wrap: anywhere;
+  font-size: clamp(1rem, .96rem + .16vw, 1.08rem);
+  line-height: 1.82;
+}
+.nbody > * + * { margin-top: .8rem; }
+.nbody h3 {
+  font-size: clamp(1.45rem, 1.2rem + .8vw, 1.8rem);
+  line-height: 1.25;
+  letter-spacing: -.02em;
+  padding-bottom: .55rem;
+  border-bottom: 1px solid var(--line);
+}
+.nbody h4 {
+  margin-top: 1.55rem;
+  margin-bottom: .45rem;
+  font-size: 1.08rem;
+  line-height: 1.4;
+  font-weight: 800;
+}
+.nbody h5 {
+  margin: 1rem 0 .35rem;
+  font-size: .96rem;
+  line-height: 1.4;
+}
+.nbody p { margin: .7rem 0; max-width: 76ch; }
+.nbody ul, .nbody ol { padding-left: 1.35rem; margin: .55rem 0 1rem; }
+.nbody li { padding-left: .12rem; margin: .42rem 0; }
+.nbody li::marker { color: var(--accent); font-weight: 800; }
+.nbody strong { color: var(--ink); font-weight: 800; }
+.nbody hr { border: 0; border-top: 1px solid var(--line); margin: 1.35rem 0; }
+
+/* Definitions and short concept explanations. */
+.nbody dl {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, .32fr) minmax(0, 1fr);
+  gap: .45rem .9rem;
+  margin: .85rem 0;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface-alt);
+}
+.nbody dt { font-weight: 800; color: var(--ink); }
+.nbody dd { margin: 0; color: var(--muted); }
+
+/* Worked examples, key ideas and revision callouts. */
+.nbody .tipbox {
+  margin: 1rem 0;
+  padding: .9rem 1rem;
+  border-left: 4px solid var(--gold);
+  border-radius: 7px;
+  background: var(--surface-alt);
+  line-height: 1.7;
+}
+.nbody .pic {
+  margin: 1.15rem 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface-alt);
+}
+.nbody .pic > :first-child { margin-top: 0; }
+.nbody .pic > :last-child { margin-bottom: 0; }
+.nbody .bx {
+  min-width: 0;
+  padding: .8rem .9rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  border-radius: 8px;
+  line-height: 1.6;
+}
+.nbody .ar { font-weight: 800; color: var(--accent); }
+.nbody .deep { margin: 1rem 0; }
+.nbody .deep > summary { min-height: 44px; display: flex; align-items: center; }
+.nbody .rv {
+  margin-top: 1.35rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  background: var(--surface-alt);
+}
+
+/* Tables stay readable without forcing the whole lesson wider than the screen. */
+.nbody .vt-wrap, .nbody .table-wrap {
+  max-width: 100%;
+  margin: 1rem 0;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.nbody table, .nbody .vt {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: .88rem;
+  line-height: 1.55;
+}
+.nbody th, .nbody td {
+  padding: .7rem .8rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+.nbody th { background: var(--surface-alt); font-weight: 800; }
+.nbody tr:last-child td { border-bottom: 0; }
+
+/* Guided optional lessons use the same readable teaching rhythm. */
+.guided-lesson, .optional-guided-added, .optional-notes-body {
+  line-height: 1.75;
+}
+.guided-lesson h4, .guided-lesson h5,
+.optional-guided-added h4, .optional-guided-added h5 {
+  line-height: 1.35;
+  margin-top: 1rem;
+}
+.guided-lesson article { padding: .8rem 0; }
+.optional-notes-body p { max-width: 78ch; margin: .7rem 0; }
+.optional-guided-added fieldset { line-height: 1.65; }
+
+@media (max-width: 640px) {
+  .nbody {
+    max-width: 100%;
+    padding: 1rem .85rem 1.1rem 1rem;
+    font-size: 1rem;
+    line-height: 1.78;
+  }
+  .nbody dl { grid-template-columns: 1fr; gap: .15rem; padding: .8rem; }
+  .nbody dd { margin-bottom: .45rem; }
+  .nbody .dg { align-items: stretch; }
+  .nbody .bx { flex-basis: 100%; }
+  .nbody table, .nbody .vt { min-width: 500px; font-size: .82rem; }
+  .nbody th, .nbody td { padding: .62rem .65rem; }
+  .nbody .pic, .nbody .rv { padding: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nbody * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
